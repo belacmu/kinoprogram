@@ -499,23 +499,6 @@
 "tmdbChecked": "2026-11-26",
 "tv": 3
 },
-"cl-clayface": {
-"imdb": "tt34890576",
-"imdbAll": [
-"tt34890576"
-],
-"lb": "clayface",
-"rt": "m/clayface",
-"mc": null,
-"en": "Clayface",
-"v": 4,
-"checked": "2026-10-10",
-"tmdbChecked": "2026-10-10",
-"tv": 2,
-"tmdb": 1400940,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "cl-club-kid": {
 "v": 4,
 "checked": "2026-11-24",
@@ -1577,12 +1560,6 @@
 "tmdb": 1315772,
 "enFrom": "tmdb"
 },
-"dm-15675283": {
-"v": 4,
-"checked": "2026-11-28",
-"tmdbChecked": "2026-11-28",
-"tv": 3
-},
 "dm-1609958980": {
 "imdb": "tt39368552",
 "imdbAll": [
@@ -2039,7 +2016,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "tmdb": 1702761,
 "lang": "en",
 "imdb": null,
@@ -2205,12 +2182,6 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-04"
-},
-"fw-EDI20251106": {
-"v": 4,
-"checked": "2026-11-24",
-"tmdbChecked": "2026-11-24",
-"tv": 3
 },
 "fw-EDI20251212": {
 "tmdbChecked": "2026-10-01",
@@ -3210,17 +3181,6 @@
 "v": 4,
 "checked": "2026-10-05"
 },
-"fw-EDI20260975": {
-"v": 4,
-"checked": "2026-11-24",
-"tmdbChecked": "2026-11-24",
-"tv": 3,
-"tmdb": 1781923,
-"lang": "sv",
-"imdb": "tt43714599",
-"en": "Little Ghost Laban Goes on Pranking",
-"enFrom": "tmdb"
-},
 "fw-EDI20261027": {
 "imdb": "tt34384661",
 "imdbAll": [
@@ -3683,7 +3643,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-21"
+"checked": "2026-11-29"
 },
 "fw-EDI20261525": {
 "v": 4,
@@ -4049,7 +4009,7 @@
 },
 "fw-EDI20261831": {
 "v": 4,
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "tmdbChecked": "2026-11-13",
 "tv": 2,
 "tmdb": 1773511,
@@ -4059,7 +4019,7 @@
 },
 "fw-EDI20261832": {
 "v": 4,
-"checked": "2026-11-21",
+"checked": "2026-11-29",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1793219,
@@ -5463,23 +5423,6 @@
 "lang": "en",
 "imdb": "tt0033045",
 "en": "The Shop Around the Corner",
-"enFrom": "tmdb"
-},
-"mk-el-gato-con-sombrero3": {
-"imdb": "tt2321555",
-"imdbAll": [
-"tt2321555"
-],
-"lb": "the-cat-in-the-hat-2026",
-"rt": "m/the_cat_in_the_hat",
-"mc": null,
-"en": "The Cat in the Hat",
-"v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
-"tmdb": 1117898,
-"lang": "en",
 "enFrom": "tmdb"
 },
 "mk-fargo": {
