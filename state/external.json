@@ -396,7 +396,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "cl-apartamento": {
 "tmdbChecked": "2026-11-17",
@@ -1533,21 +1533,6 @@
 "tmdb": 336884,
 "lang": "no"
 },
-"fw-AWE20220356": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 545611,
-"imdb": "tt6710474",
-"en": "Everything Everywhere All at Once",
-"imdbAll": [
-"tt6710474"
-],
-"lb": "everything-everywhere-all-at-once",
-"rt": "m/everything_everywhere_all_at_once",
-"mc": "movie/everything-everywhere-all-at-once",
-"v": 4,
-"checked": "2026-10-03"
-},
 "fw-AWE20230421": {
 "imdb": "tt27546190",
 "imdbAll": [
@@ -1630,13 +1615,13 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20240550": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20240689": {
 "tmdbChecked": "2026-10-25",
@@ -1843,7 +1828,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20250728": {
 "tmdbChecked": "2026-10-01",
@@ -1879,13 +1864,13 @@
 "en": "Det nye museet",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20250783": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22",
+"checked": "2026-11-30",
 "tmdb": 1842310,
 "lang": "nb",
 "imdb": null,
@@ -2031,6 +2016,12 @@
 "v": 4,
 "checked": "2026-10-04"
 },
+"fw-EDI20251106": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
 "fw-EDI20251212": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -2097,7 +2088,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20251555": {
 "checked": "2026-10-03",
@@ -2114,7 +2105,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20251646": {
 "tmdbChecked": "2026-10-01",
@@ -2160,7 +2151,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20251759": {
 "tmdbChecked": "2026-10-01",
@@ -2213,7 +2204,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260077": {
 "imdb": "tt13868840",
@@ -2286,7 +2277,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260236": {
 "tmdbChecked": "2026-10-01",
@@ -2421,7 +2412,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22",
+"checked": "2026-11-30",
 "tmdb": 1829496,
 "lang": "nb",
 "imdb": null,
@@ -2431,7 +2422,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260562": {
 "tmdbChecked": "2026-10-01",
@@ -2495,7 +2486,7 @@
 "imdb": null,
 "en": null,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260574": {
 "tmdbChecked": "2026-10-01",
@@ -2677,7 +2668,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260755": {
 "tmdbChecked": "2026-11-25",
@@ -2751,7 +2742,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260840": {
 "tmdbChecked": "2026-11-25",
@@ -2965,7 +2956,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20260920": {
 "imdb": "tt33095251",
@@ -3028,6 +3019,17 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20260975": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3,
+"tmdb": 1781923,
+"lang": "sv",
+"imdb": "tt43714599",
+"en": "Little Ghost Laban Goes on Pranking",
+"enFrom": "tmdb"
 },
 "fw-EDI20261027": {
 "imdb": "tt34384661",
@@ -3469,7 +3471,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20261524": {
 "tmdbChecked": "2026-11-25",
@@ -3544,7 +3546,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-EDI20261615": {
 "tmdbChecked": "2026-10-02",
@@ -3686,24 +3688,6 @@
 "tmdbChecked": "2026-10-28",
 "tv": 2,
 "tmdb": 1765072,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261755": {
-"imdb": "tt36629665",
-"imdbAll": [
-"tt36629665",
-"tt36629891"
-],
-"lb": "her-private-hell-2026",
-"rt": "m/her_private_hell",
-"mc": "movie/her-private-hell",
-"en": "Her Private Hell",
-"v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
-"tv": 3,
-"tmdb": 1469342,
 "lang": "en",
 "enFrom": "tmdb"
 },
@@ -4013,6 +3997,24 @@
 "en": "Tears of Neon",
 "enFrom": "tmdb"
 },
+"fw-EDI20261877": {
+"imdb": "tt36629665",
+"imdbAll": [
+"tt36629665",
+"tt36629891"
+],
+"lb": "her-private-hell-2026",
+"rt": "m/her_private_hell",
+"mc": "movie/her-private-hell",
+"en": "Her Private Hell",
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3,
+"tmdb": 1469342,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-EDI20261878": {
 "v": 4,
 "checked": "2026-11-26",
@@ -4079,13 +4081,49 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
+},
+"fw-KUL20260943": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
+"fw-KUL20260944": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
+"fw-KUL20260945": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
+"fw-KUL20260946": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
+"fw-KUL20260947": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
+},
+"fw-KUL20260948": {
+"v": 4,
+"checked": "2026-11-30",
+"tmdbChecked": "2026-11-30",
+"tv": 3
 },
 "fw-LIV20200059": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-MER20240096": {
 "imdb": "tt37496603",
@@ -4106,13 +4144,13 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-MMF20210053": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-MMF20220064": {
 "v": 4,
@@ -4172,7 +4210,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-NOR20230682": {
 "checked": "2026-10-03",
@@ -4240,7 +4278,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-OKI20171302": {
 "imdb": "tt0099785",
@@ -4490,7 +4528,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "fw-UAV20248442": {
 "imdb": "tt4772188",
@@ -4507,23 +4545,6 @@
 "tv": 3,
 "tmdb": 823219,
 "lang": "lv"
-},
-"fw-UIP20030473": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "fw-UIP20060085": {
 "imdb": "tt0457939",
@@ -4606,6 +4627,22 @@
 "v": 4,
 "checked": "2026-10-04"
 },
+"fw-UIP20241749": {
+"imdb": "tt32890033",
+"imdbAll": [
+"tt32890033"
+],
+"lb": "minions-monsters-2026",
+"rt": "m/minions_and_monsters",
+"mc": "movie/minions-and-monsters",
+"en": "Minions & Monsters",
+"v": 4,
+"checked": "2026-10-01",
+"tmdbChecked": "2026-10-01",
+"tv": 2,
+"tmdb": 1315772,
+"enFrom": "tmdb"
+},
 "fw-UIP20241768": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -4659,7 +4696,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "https-moviescout-ca-movies-10002913": {
 "tmdbChecked": "2026-11-29",
@@ -5109,7 +5146,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-11-30"
 },
 "mk-blade-runner": {
 "tmdbChecked": "2026-11-17",
@@ -5271,22 +5308,6 @@
 "tv": 2,
 "tmdb": 13485,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"sr-brunsj-filmklassiker-10-it-s-a-wonderful-life-1946": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1585,
 "enFrom": "tmdb"
 },
 "sr-brunsj-filmklassiker-10-love-actually-2003": {
