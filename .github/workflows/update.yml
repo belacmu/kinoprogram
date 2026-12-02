@@ -135,6 +135,13 @@ jobs:
           TEST_EMAIL: ${{ inputs.test_email }}
         run: python scraper/digest.py --to "$TEST_EMAIL"
 
+      - name: Check source health
+        if: always() && steps.build.outcome == 'success'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python scraper/health.py
+
       - name: Save state
         if: always() && steps.build.outcome == 'success'
         run: |
