@@ -424,20 +424,20 @@
 "source": "moviescout"
 },
 "cl-ahora-suegros-son-ellos": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
-"cl-apartamento": {
+"cl-bazar-sorpresas": {
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-13",
-"tmdb": 284,
+"tmdb": 20334,
 "lang": "en",
-"imdb": "tt0053604",
-"en": "The Apartment",
+"imdb": "tt0033045",
+"en": "The Shop Around the Corner",
 "enFrom": "tmdb"
 },
 "cl-blade-runner": {
@@ -467,11 +467,15 @@
 "tmdb": 1422041,
 "lang": "es"
 },
-"cl-cascanueces-26-27": {
+"cl-burundanga": {
 "v": 4,
-"checked": "2026-11-26",
-"tmdbChecked": "2026-11-26",
-"tv": 3
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1498050,
+"lang": "ca",
+"imdb": "tt38999949",
+"en": null
 },
 "cl-club-kid": {
 "v": 4,
@@ -494,6 +498,16 @@
 "en": "Heart of the Beast",
 "enFrom": "tmdb",
 "v": 4
+},
+"cl-desposados": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1648071,
+"lang": "es",
+"imdb": null,
+"en": null
 },
 "cl-director": {
 "imdb": "tt38454494",
@@ -537,6 +551,17 @@
 "lang": "en",
 "imdb": "tt15239678",
 "en": "Dune: Part Two",
+"enFrom": "tmdb"
+},
+"cl-dune-parte-tres": {
+"tmdbChecked": "2026-11-17",
+"tv": 3,
+"v": 4,
+"checked": "2026-11-13",
+"tmdb": 1170608,
+"lang": "en",
+"imdb": "tt31378509",
+"en": "Dune: Part Three",
 "enFrom": "tmdb"
 },
 "cl-fargo": {
@@ -601,6 +626,34 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
+"cl-momonsters-pelicula": {
+"imdb": "tt30328017",
+"imdbAll": [
+"tt30328017"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Momonsters: The Movie",
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1211836,
+"lang": "es",
+"enFrom": "tmdb"
+},
+"cl-noche-paz-2": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1078446,
+"lang": "en",
+"imdb": "tt32432428",
+"en": "Violent Night 2",
+"enFrom": "tmdb"
+},
 "cl-oro-ley": {
 "v": 4,
 "checked": "2026-11-25",
@@ -635,10 +688,10 @@
 "enFrom": "tmdb"
 },
 "cl-scrooge-fantasmas-navidad": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-24"
+"checked": "2026-12-03"
 },
 "cl-spider-man-brand-new-day": {
 "imdb": "tt22084616",
@@ -657,8 +710,18 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
+"cl-trinidad": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1489182,
+"lang": "es",
+"imdb": "tt37063545",
+"en": null
+},
 "cm-2026-troll-i-eske-desember": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-27"
@@ -689,21 +752,6 @@
 "tt0179068"
 ],
 "lb": "nothing-but-troubles",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-angst": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 452481,
-"imdb": "tt0185882",
-"en": null,
-"imdbAll": [
-"tt0185882"
-],
-"lb": "angst-1976",
 "rt": null,
 "mc": null,
 "v": 4,
@@ -842,7 +890,7 @@
 "checked": "2026-10-03"
 },
 "cm-fra-nrk-arkivet-julekalender-spesial": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
@@ -1093,7 +1141,7 @@
 "checked": "2026-11-28"
 },
 "cm-small-roads": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
@@ -1419,12 +1467,6 @@
 "tmdb": 1595346,
 "lang": "en"
 },
-"dm-1051553638": {
-"tmdbChecked": "2026-11-25",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-01"
-},
 "dm-127862487": {
 "imdb": "tt33077003",
 "imdbAll": [
@@ -1609,13 +1651,13 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20240549": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
 "fw-EDI20240550": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -1694,7 +1736,7 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20250084": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
@@ -1822,7 +1864,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20250681": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2071,7 +2113,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20251442": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2088,7 +2130,7 @@
 "v": 4
 },
 "fw-EDI20251576": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2134,7 +2176,7 @@
 "en": null
 },
 "fw-EDI20251749": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2187,7 +2229,7 @@
 "checked": "2026-10-04"
 },
 "fw-EDI20260041": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2260,7 +2302,7 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20260207": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2405,7 +2447,7 @@
 "en": null
 },
 "fw-EDI20260560": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -2651,16 +2693,16 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20260748": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
 "fw-EDI20260755": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-25"
+"checked": "2026-12-03"
 },
 "fw-EDI20260767": {
 "tmdbChecked": "2026-10-01",
@@ -2692,23 +2734,6 @@
 "v": 4,
 "checked": "2026-10-05"
 },
-"fw-EDI20260811": {
-"imdb": "tt14129116",
-"imdbAll": [
-"tt14129116"
-],
-"lb": "switzerland-1",
-"rt": "m/a_talent_for_murder_2026",
-"mc": "movie/a-talent-for-murder",
-"en": "A Talent for Murder",
-"v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 1084409,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20260828": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -2725,13 +2750,13 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20260830": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
 "fw-EDI20260840": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
@@ -2904,25 +2929,8 @@
 "en": "Joe's Assignment",
 "enFrom": "tmdb"
 },
-"fw-EDI20260913": {
-"imdb": "tt34587446",
-"imdbAll": [
-"tt34587446"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Bloody Men",
-"v": 4,
-"checked": "2026-10-04",
-"tmdbChecked": "2026-10-04",
-"tv": 2,
-"tmdb": 1481789,
-"lang": "sv",
-"enFrom": "tmdb"
-},
 "fw-EDI20260919": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -3142,7 +3150,7 @@
 },
 "fw-EDI20261164": {
 "v": 4,
-"checked": "2026-11-25",
+"checked": "2026-12-03",
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "tmdb": 1635569,
@@ -3407,13 +3415,13 @@
 "checked": "2026-10-03"
 },
 "fw-EDI20261520": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
 "fw-EDI20261524": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-29"
@@ -3454,6 +3462,24 @@
 "v": 4,
 "checked": "2026-10-05"
 },
+"fw-EDI20261555": {
+"imdb": "tt1764551",
+"imdbAll": [
+"tt1764551"
+],
+"lb": "psycho-killer-2026",
+"rt": "m/psycho_killer",
+"mc": "movie/psycho-killer",
+"en": "Psycho Killer",
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"conflict": [
+"tt1764551",
+"tt37740247"
+]
+},
 "fw-EDI20261558": {
 "imdb": "tt0208502",
 "imdbAll": [
@@ -3482,7 +3508,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261614": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -3683,23 +3709,6 @@
 "imdb": "tt43638234",
 "en": null
 },
-"fw-EDI20261780": {
-"imdb": "tt1798709",
-"imdbAll": [
-"tt1798709"
-],
-"lb": "her",
-"rt": "m/her",
-"mc": "movie/her",
-"en": "Her",
-"v": 4,
-"checked": "2026-11-06",
-"tmdbChecked": "2026-11-06",
-"tv": 2,
-"tmdb": 152601,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20261798": {
 "tmdbChecked": "2026-11-13",
 "tv": 2,
@@ -3743,12 +3752,6 @@
 "tmdb": 1437981,
 "lang": "fr"
 },
-"fw-EDI20261813": {
-"tmdbChecked": "2026-11-25",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-25"
-},
 "fw-EDI20261829": {
 "v": 4,
 "checked": "2026-11-12",
@@ -3790,7 +3793,7 @@
 "en": null
 },
 "fw-EDI20261840": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-02"
@@ -3818,10 +3821,10 @@
 "lang": "hi"
 },
 "fw-EDI20261847": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-25"
+"checked": "2026-12-03"
 },
 "fw-EDI20261848": {
 "imdb": "tt38840418",
@@ -3909,8 +3912,8 @@
 "mc": "movie/project-hail-mary",
 "en": "Project Hail Mary",
 "v": 4,
-"checked": "2026-12-02",
-"tmdbChecked": "2026-12-02",
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "conflict": [
 "tt12042730",
@@ -3989,6 +3992,23 @@
 "imdb": "tt36840995",
 "en": null
 },
+"fw-EDI20261882": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1658835,
+"lang": "uk",
+"imdb": "tt40378088",
+"en": "A December Tale 2: The Lost Letter",
+"enFrom": "tmdb"
+},
+"fw-EDI20261883": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3
+},
 "fw-EUR20000181": {
 "imdb": "tt0268509",
 "imdbAll": [
@@ -4024,19 +4044,19 @@
 "enFrom": "tmdb"
 },
 "fw-KUL20182847": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
 },
 "fw-KUL20260648": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-01"
 },
 "fw-KUL20260879": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4078,7 +4098,7 @@
 "tv": 3
 },
 "fw-LIV20200059": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4099,13 +4119,13 @@
 "tmdb": 1261032
 },
 "fw-MMF20210051": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
 },
 "fw-MMF20210053": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4165,7 +4185,7 @@
 "enFrom": "tmdb"
 },
 "fw-NOR20230680": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4233,7 +4253,7 @@
 "enFrom": "tmdb"
 },
 "fw-NOR20240728": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4428,7 +4448,7 @@
 "checked": "2026-10-03"
 },
 "fw-UAV20190694": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-28"
@@ -4483,7 +4503,7 @@
 "checked": "2026-10-03"
 },
 "fw-UAV20237568": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -4635,7 +4655,7 @@
 "enFrom": "tmdb"
 },
 "fw-YME20240132": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -5090,7 +5110,7 @@
 "source": "moviescout"
 },
 "mk-ahora-los-suegros-son-ellos": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
@@ -5107,10 +5127,14 @@
 "enFrom": "tmdb"
 },
 "mk-bts-world-tour-arirang-in-jakarta": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-11-28",
+"tmdb": 1820088,
+"lang": "ko",
+"imdb": "tt50488328",
+"en": null
 },
 "mk-club-kid": {
 "v": 4,
@@ -5132,17 +5156,6 @@
 "lang": "en",
 "imdb": "tt31378509",
 "en": "Dune: Part Three",
-"enFrom": "tmdb"
-},
-"mk-el-apartamento-cine": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 284,
-"lang": "en",
-"imdb": "tt0053604",
-"en": "The Apartment",
 "enFrom": "tmdb"
 },
 "mk-el-bazar-de-las-sorpresas": {
@@ -5212,6 +5225,17 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
+"mk-noche-de-paz-2": {
+"v": 4,
+"checked": "2026-12-03",
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"tmdb": 1078446,
+"lang": "en",
+"imdb": "tt32432428",
+"en": "Violent Night 2",
+"enFrom": "tmdb"
+},
 "mk-oro-sin-ley": {
 "v": 4,
 "checked": "2026-11-25",
@@ -5224,10 +5248,10 @@
 "enFrom": "tmdb"
 },
 "mk-scrooge-y-los-fantasmas-de-la-navidad": {
-"tmdbChecked": "2026-11-25",
+"tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-24"
+"checked": "2026-12-03"
 },
 "mk-vengadores-doomsday4": {
 "tmdbChecked": "2026-11-17",
