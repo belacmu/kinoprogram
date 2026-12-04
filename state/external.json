@@ -829,21 +829,6 @@
 "v": 4,
 "checked": "2026-10-03"
 },
-"cm-everything-everywhere-all-at-once": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 545611,
-"imdb": "tt6710474",
-"en": "Everything Everywhere All at Once",
-"imdbAll": [
-"tt6710474"
-],
-"lb": "everything-everywhere-all-at-once",
-"rt": "m/everything_everywhere_all_at_once",
-"mc": "movie/everything-everywhere-all-at-once",
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-eyes-wide-shut": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -1131,15 +1116,6 @@
 "tmdb": 60767,
 "enFrom": "tmdb"
 },
-"cm-resilience": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1446201,
-"imdb": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-28"
-},
 "cm-small-roads": {
 "tmdbChecked": "2026-12-03",
 "tv": 3,
@@ -1214,21 +1190,6 @@
 "tmdb": 788734,
 "lang": "no",
 "enFrom": "tmdb"
-},
-"cm-taxi-driver": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 103,
-"imdb": "tt0075314",
-"en": "Taxi Driver",
-"imdbAll": [
-"tt0075314"
-],
-"lb": "taxi-driver",
-"rt": "m/taxi_driver",
-"mc": "movie/taxi-driver-1976",
-"v": 4,
-"checked": "2026-10-03"
 },
 "cm-tillitsmannen": {
 "tmdbChecked": "2026-10-01",
@@ -1587,6 +1548,23 @@
 "lang": "en",
 "imdb": "tt45368240",
 "en": "You Can See Everything",
+"enFrom": "tmdb"
+},
+"fw-ART20180008": {
+"imdb": "tt0097814",
+"imdbAll": [
+"tt0097814"
+],
+"lb": "kikis-delivery-service",
+"rt": "m/kikis_delivery_service",
+"mc": "movie/kikis-delivery-service",
+"en": "Kiki's Delivery Service",
+"v": 4,
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
+"tv": 3,
+"tmdb": 16859,
+"lang": "ja",
 "enFrom": "tmdb"
 },
 "fw-BVI20190482": {
@@ -2571,17 +2549,6 @@
 "v": 4,
 "checked": "2026-10-05"
 },
-"fw-EDI20260606": {
-"v": 4,
-"checked": "2026-11-27",
-"tmdbChecked": "2026-11-27",
-"tv": 3,
-"tmdb": 1729736,
-"lang": "no",
-"imdb": "tt41993578",
-"en": "This is Not An Apple",
-"enFrom": "tmdb"
-},
 "fw-EDI20260620": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -2611,23 +2578,6 @@
 "tmdbChecked": "2026-10-01",
 "tv": 2,
 "tmdb": 1616153,
-"enFrom": "tmdb"
-},
-"fw-EDI20260641": {
-"imdb": "tt35866986",
-"imdbAll": [
-"tt35866986"
-],
-"lb": "how-to-rob-a-bank-2026",
-"rt": "m/how_to_rob_a_bank_2026",
-"mc": "movie/how-to-rob-a-bank-2026",
-"en": "How to Rob a Bank",
-"v": 4,
-"checked": "2026-11-05",
-"tmdbChecked": "2026-11-05",
-"tv": 2,
-"tmdb": 1437511,
-"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20260645": {
@@ -3472,8 +3422,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -3677,7 +3627,7 @@
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-26",
+"checked": "2026-12-04",
 "tmdb": 1601776,
 "lang": "pl",
 "imdb": null,
@@ -3792,17 +3742,11 @@
 "imdb": null,
 "en": null
 },
-"fw-EDI20261840": {
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-02"
-},
 "fw-EDI20261841": {
-"tmdbChecked": "2026-11-26",
+"tmdbChecked": "2026-12-04",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-26"
+"checked": "2026-12-04"
 },
 "fw-EDI20261844": {
 "imdb": "tt27610832",
@@ -3912,8 +3856,8 @@
 "mc": "movie/project-hail-mary",
 "en": "Project Hail Mary",
 "v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
 "tv": 3,
 "conflict": [
 "tt12042730",
@@ -4007,6 +3951,12 @@
 "v": 4,
 "checked": "2026-12-03",
 "tmdbChecked": "2026-12-03",
+"tv": 3
+},
+"fw-EDI20261885": {
+"v": 4,
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
 "tv": 3
 },
 "fw-EUR20000181": {
@@ -4189,17 +4139,6 @@
 "tv": 3,
 "v": 4,
 "checked": "2026-11-30"
-},
-"fw-NOR20230682": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1653383,
-"lang": "no",
-"imdb": "tt36726913",
-"en": "The Murder of Benjamin",
-"enFrom": "tmdb",
-"v": 4
 },
 "fw-NOR20240691": {
 "checked": "2026-10-03",
