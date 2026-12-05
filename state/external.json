@@ -751,22 +751,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-27"
-},
-"cm-a-better-tomorrow": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 11471,
-"imdb": "tt0092263",
-"en": "A Better Tomorrow",
-"imdbAll": [
-"tt0092263"
-],
-"lb": "a-better-tomorrow",
-"rt": "m/better_tomorrow",
-"mc": "movie/a-better-tomorrow",
-"v": 4,
-"checked": "2026-10-03"
+"checked": "2026-12-05"
 },
 "cm-aldri-annet-enn-brak": {
 "tmdbChecked": "2026-10-02",
@@ -886,21 +871,6 @@
 "v": 4,
 "checked": "2026-10-03"
 },
-"cm-fire-eventyr-med-reinette-mirabelle": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 37189,
-"imdb": "tt0090565",
-"en": null,
-"imdbAll": [
-"tt0090565"
-],
-"lb": "four-adventures-of-reinette-and-mirabelle",
-"rt": "m/four_adventures_of_reinette_and_mirabelle",
-"mc": "movie/four-adventures-of-reinette-and-mirabelle",
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-fra-nrk-arkivet-julekalender-spesial": {
 "tmdbChecked": "2026-12-03",
 "tv": 3,
@@ -921,23 +891,6 @@
 "mc": "movie/full-moon-in-paris",
 "v": 4,
 "checked": "2026-10-03"
-},
-"cm-ghost-world": {
-"imdb": "tt0162346",
-"imdbAll": [
-"tt0162346"
-],
-"lb": "ghost-world",
-"rt": "m/ghost_world",
-"mc": "movie/ghost-world",
-"en": "Ghost World",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1548,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "cm-gubben-og-katten-og-nissemaskinen": {
 "tmdbChecked": "2026-10-01",
@@ -1070,15 +1023,6 @@
 "lb": "mongoland",
 "rt": "m/573759462",
 "mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-of-mud-and-blood": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1108782,
-"imdb": "tt24801574",
-"en": null,
 "v": 4,
 "checked": "2026-10-03"
 },
@@ -3405,8 +3349,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-04",
-"tmdbChecked": "2026-12-04",
+"checked": "2026-12-05",
+"tmdbChecked": "2026-12-05",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -3839,8 +3783,8 @@
 "mc": "movie/project-hail-mary",
 "en": "Project Hail Mary",
 "v": 4,
-"checked": "2026-12-04",
-"tmdbChecked": "2026-12-04",
+"checked": "2026-12-05",
+"tmdbChecked": "2026-12-05",
 "tv": 3,
 "conflict": [
 "tt12042730",
@@ -3882,7 +3826,7 @@
 },
 "fw-EDI20261874": {
 "v": 4,
-"checked": "2026-11-27",
+"checked": "2026-12-05",
 "tmdbChecked": "2026-11-27",
 "tv": 3,
 "tmdb": 1046771,
@@ -3908,16 +3852,6 @@
 "tmdb": 1469342,
 "lang": "en",
 "enFrom": "tmdb"
-},
-"fw-EDI20261878": {
-"v": 4,
-"checked": "2026-11-26",
-"tmdbChecked": "2026-11-26",
-"tv": 3,
-"tmdb": 1318824,
-"lang": "el",
-"imdb": "tt36840995",
-"en": null
 },
 "fw-EDI20261882": {
 "v": 4,
