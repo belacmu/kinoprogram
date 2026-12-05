@@ -3373,17 +3373,6 @@
 "tmdb": 15916,
 "lang": "ja"
 },
-"fw-EDI20261593": {
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 656908,
-"lang": "hi",
-"imdb": "tt27988879",
-"en": "Ramayana",
-"enFrom": "tmdb"
-},
 "fw-EDI20261614": {
 "tmdbChecked": "2026-12-03",
 "tv": 3,
@@ -3774,22 +3763,20 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261861": {
-"imdb": "tt12042730",
+"imdb": "tt44090225",
 "imdbAll": [
-"tt12042730"
+"tt44090225"
 ],
-"lb": "project-hail-mary",
-"rt": "m/project_hail_mary",
-"mc": "movie/project-hail-mary",
-"en": "Project Hail Mary",
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Hail Mary",
 "v": 4,
 "checked": "2026-12-05",
 "tmdbChecked": "2026-12-05",
 "tv": 3,
-"conflict": [
-"tt12042730",
-"tt44090225"
-]
+"tmdb": 1704200,
+"lang": "ml"
 },
 "fw-EDI20261866": {
 "imdb": "tt34966562",
@@ -4444,22 +4431,6 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-04"
-},
-"fw-UIP20241749": {
-"imdb": "tt32890033",
-"imdbAll": [
-"tt32890033"
-],
-"lb": "minions-monsters-2026",
-"rt": "m/minions_and_monsters",
-"mc": "movie/minions-and-monsters",
-"en": "Minions & Monsters",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1315772,
-"enFrom": "tmdb"
 },
 "fw-UIP20241768": {
 "tmdbChecked": "2026-10-01",
