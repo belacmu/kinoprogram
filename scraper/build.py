@@ -32,6 +32,7 @@ import mk2  # noqa: E402
 import deichman  # noqa: E402
 import external  # noqa: E402
 import filmids  # noqa: E402
+import health  # noqa: E402
 import revier  # noqa: E402
 import sommerro  # noqa: E402
 import sources  # noqa: E402
@@ -330,6 +331,7 @@ def track(films, now, state_path):
 def fetch_oslo(now):
     print("Fetching Filmweb …")
     fw = sources.fetch_filmweb("Oslo")
+    health.record("Filmweb", len(fw))
     print(f"  {len(fw)} films, {sum(len(f['shows']) for f in fw)} showings")
     print("Fetching Cinemateket …")
     try:
@@ -339,14 +341,20 @@ def fetch_oslo(now):
         # Don't let one source failing wipe its films from the "seen" record: records are
         # only pruned after OFF_SALE_DAYS, so a short outage won't make films look new.
         print(f"  ! Cinemateket failed: {e}", file=sys.stderr)
+        health.record("Cinemateket", 0, str(e))
         cm = []
+    else:
+        health.record("Cinemateket", len(cm))
     print("Fetching Revier Film Club …")
     try:
         rv = revier.fetch_all(now)
         print(f"  {len(rv)} films, {sum(len(f['shows']) for f in rv)} showings")
     except Exception as e:
         print(f"  ! Revier failed: {e}", file=sys.stderr)
+        health.record("Revier Film Club", 0, str(e))
         rv = []
+    else:
+        health.record("Revier Film Club", len(rv))
     films = merge(merge(fw, cm), rv)
     for name, mod in (("Deichman Bjørvika", deichman), ("Sommerro", sommerro)):
         print(f"Fetching {name} …")
@@ -356,6 +364,9 @@ def fetch_oslo(now):
             films = merge(films, got)
         except Exception as e:
             print(f"  ! {name} failed: {e}", file=sys.stderr)
+            health.record(name, 0, str(e))
+        else:
+            health.record(name, len(got))
     return films
 
 
@@ -364,6 +375,7 @@ def fetch_westman(now):
     films = []
     for f in westman.fetch_all(now):
         films = merge(films, [f])
+    health.record("Westman cinemas", len(films))
     return films
 
 
@@ -372,18 +384,22 @@ def fetch_winnipeg(now):
     films = []
     for f in winnipeg.fetch_all(now):
         films = merge(films, [f])
+    health.record("Winnipeg cinemas", len(films))
     return films
 
 
 def fetch_costadelsol(now):
     print("Fetching Costa del Sol cinemas …")
     films = costadelsol.fetch_all(now)
+    health.record("CarteleraCines", len(films))
     # mk2's own site is ahead of the aggregator, so its VOSE sessions replace CarteleraCines' for Miramar (dubbed ones stay).
     try:
         own = mk2.fetch_all(now)
     except Exception as e:  # keep CarteleraCines' Miramar sessions if mk2's site is down or changed
         print(f"  ! {mk2.CINEMA}: {e}", file=sys.stderr)
+        health.record(mk2.CINEMA, 0, str(e))
         return films
+    health.record(mk2.CINEMA, len(own))
     for f in films:
         f["shows"] = [s for s in f["shows"] if not (s["cinema"] == mk2.CINEMA and s["en"])]
     return merge(films, own)
@@ -529,6 +545,7 @@ def main(regions=None):
                 live.add(fid)
     filmids.sync(reg, [(r, now.strftime(FMT), films) for r, cfg, now, films in built], live, complete, since)
     details.flush(pending)  # where to watch, now that films created this run are in the database
+    health.save(datetime.now(ZoneInfo("Europe/Oslo")).replace(tzinfo=None))
     github_output(regions=" ".join(b[0] for b in built), failed=" ".join(failed))
     if failed:
         print(f"Kept the last data for: {', '.join(REGIONS[r]['name'] for r in failed)}", file=sys.stderr)
