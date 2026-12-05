@@ -13,7 +13,7 @@ newly announced. See [SPEC.md](SPEC.md).
 | Path | What |
 | --- | --- |
 | `scraper/sources.py` | Fetches Filmweb (GraphQL) and Cinemateket (HTML) |
-| `scraper/revier.py` | Fetches Revier Film Club (Eventbrite organizer page) |
+| `scraper/revier.py` | Fetches Revier Film Club (members-only program with the `REVIER_COOKIE` secret; Eventbrite as the fallback) |
 | `scraper/deichman.py` | Fetches the library's film screenings (Hoopla API) |
 | `scraper/sommerro.py` | Fetches Sommerro's dinner + film evenings (HTML) |
 | `scraper/build.py` | Merges by film, tracks what's new and logs feed events, writes `site/data/films.json` and `state/seen.json` |
