@@ -670,22 +670,15 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"cl-momonsters-pelicula": {
-"imdb": "tt30328017",
-"imdbAll": [
-"tt30328017"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Momonsters: The Movie",
+"cl-momonsters-pelicula-navidad": {
 "v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
+"checked": "2026-12-06",
+"tmdbChecked": "2026-12-06",
 "tv": 3,
-"tmdb": 1211836,
+"tmdb": 1855050,
 "lang": "es",
-"enFrom": "tmdb"
+"imdb": null,
+"en": null
 },
 "cl-noche-paz-2": {
 "v": 4,
@@ -892,7 +885,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "cm-fullmanenetter": {
 "tmdbChecked": "2026-10-01",
@@ -1108,7 +1101,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "cm-snekker-andersen-og-julenissen": {
 "tmdbChecked": "2026-10-01",
@@ -1630,7 +1623,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "fw-EDI20250142": {
 "tmdbChecked": "2026-10-01",
@@ -1795,22 +1788,6 @@
 "imdb": null,
 "en": null
 },
-"fw-EDI20250794": {
-"imdb": "tt36841161",
-"imdbAll": [
-"tt36841161"
-],
-"lb": "shaun-the-sheep-the-beast-of-mossy-bottom",
-"rt": "m/shaun_the_sheep_the_beast_of_mossy_bottom",
-"mc": "movie/shaun-the-sheep-the-beast-of-mossy-bottom",
-"en": "Shaun the Sheep: The Beast of Mossy Bottom",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1477104,
-"enFrom": "tmdb"
-},
 "fw-EDI20250797": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -1934,12 +1911,6 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-04"
-},
-"fw-EDI20251106": {
-"v": 4,
-"checked": "2026-11-30",
-"tmdbChecked": "2026-11-30",
-"tv": 3
 },
 "fw-EDI20251212": {
 "tmdbChecked": "2026-10-01",
@@ -2622,7 +2593,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "fw-EDI20260846": {
 "tmdbChecked": "2026-10-01",
@@ -3302,8 +3273,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-05",
-"tmdbChecked": "2026-12-05",
+"checked": "2026-12-06",
+"tmdbChecked": "2026-12-06",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -3573,7 +3544,7 @@
 },
 "fw-EDI20261830": {
 "v": 4,
-"checked": "2026-11-28",
+"checked": "2026-12-06",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1764175,
@@ -3828,7 +3799,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "fw-KUL20260648": {
 "tmdbChecked": "2026-12-03",
@@ -4221,7 +4192,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-28"
+"checked": "2026-12-06"
 },
 "fw-UAV20192209": {
 "imdb": "tt0104431",
