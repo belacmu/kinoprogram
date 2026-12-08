@@ -1,6 +1,6 @@
 {
  "baseline": "2026-10-02T17:44",
- "lastDigest": "2026-12-06T16:54",
+ "lastDigest": "2026-12-07T22:34",
  "films": {
   "cc-70-syaal-2026": {
    "since": "2026-11-25T18:06",
@@ -8,15 +8,15 @@
   },
   "cc-andre-rieu-s-2026-christmas-concert-let-it-snow-2026": {
    "since": "2026-11-29T16:45",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-ballet-the-nutcracker-event": {
    "since": "2026-11-27T17:42",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-chakkven-2026": {
    "since": "2026-11-18T05:05",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-cosmic-samson-2026": {
    "since": "2026-11-26T17:59",
@@ -28,23 +28,27 @@
   },
   "cc-george-michael-the-faith-tour-2026": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-god-with-us-2026": {
    "since": "2026-12-06T16:53",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-hadoota-2026": {
    "since": "2026-11-11T13:17",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
-  "cc-mission-noel-2011": {
-   "since": "2026-11-25T18:06",
-   "last": "2026-11-27T17:42"
+  "cc-ima-event": {
+   "since": "2026-12-07T22:32",
+   "last": "2026-12-07T22:32"
+  },
+  "cc-national-lampoon-s-christmas-vacation-1989": {
+   "since": "2026-12-07T22:32",
+   "last": "2026-12-07T22:32"
   },
   "cc-om-chapter-one-the-blood-wood-2026": {
    "since": "2026-11-20T16:50",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-prince-3121-las-vegas-live-event": {
    "since": "2026-11-27T17:42",
@@ -52,7 +56,7 @@
   },
   "cc-project-hail-mary-2026": {
    "since": "2026-12-05T16:54",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-sanjog-2026": {
    "since": "2026-11-25T18:06",
@@ -60,15 +64,19 @@
   },
   "cc-the-four-no-one-fights-alone-2026": {
    "since": "2026-12-01T23:27",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-the-metropolitan-opera-samson-et-dalila-2026": {
    "since": "2026-11-30T23:42",
    "last": "2026-12-04T11:59"
   },
+  "cc-the-metropolitan-opera-the-magic-flute-event": {
+   "since": "2026-12-07T22:32",
+   "last": "2026-12-07T22:32"
+  },
   "cc-yeh-prem-mol-liya-2026": {
    "since": "2026-11-25T18:06",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-clayface": {
    "since": "2026-10-08T12:47",
@@ -84,23 +92,23 @@
   },
   "cl-gato-sombrero": {
    "since": "2026-10-20T13:19",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-hechizo-bienvenidos-hexe": {
    "since": "2026-10-24T12:12",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "since": "2026-10-28T12:00",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-spider-man-brand-new-day": {
    "since": "2026-11-28T16:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-wild-horse-nine": {
    "since": "2026-10-19T09:58",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-mares-nest": {
    "since": "2026-10-21T10:47",
@@ -112,19 +120,19 @@
   },
   "db-rex-a-dinosaurs-story": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-saigon-story-two-shootings-in-the-forest-kingdom": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-best-way-is-by-accident": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-changeling": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-cook-the-thief-his-wife-her-lover": {
    "since": "2026-11-17T17:30",
@@ -132,35 +140,31 @@
   },
   "db-the-day-she-returns": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-two-cuckolds-go-swimming": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
-  },
-  "db-vinyl-25th-anniversary-re-release": {
-   "since": "2026-10-21T10:47",
-   "last": "2026-11-26T17:59"
+   "last": "2026-12-07T22:32"
   },
   "fw-BVI20200545": {
    "since": "2026-10-03T10:10",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20250806": {
    "since": "2026-11-05T13:31",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251026": {
    "since": "2026-10-03T10:10",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251380": {
    "since": "2026-11-17T17:30",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251675": {
    "since": "2026-10-27T11:14",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260565": {
    "since": "2026-11-17T17:30",
@@ -168,31 +172,27 @@
   },
   "fw-EDI20260578": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260881": {
    "since": "2026-11-25T18:06",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261027": {
    "since": "2026-10-07T12:43",
-   "last": "2026-12-06T16:53"
-  },
-  "fw-EDI20261155": {
-   "since": "2026-11-13T13:19",
-   "last": "2026-11-27T17:42"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261230": {
    "since": "2026-11-27T17:42",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261256": {
    "since": "2026-11-13T13:19",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261496": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261580": {
    "since": "2026-11-17T17:30",
@@ -200,19 +200,15 @@
   },
   "fw-EDI20261593": {
    "since": "2026-10-29T12:18",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261746": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261752": {
    "since": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
-  },
-  "fw-EDI20261808": {
-   "since": "2026-11-17T17:30",
-   "last": "2026-11-26T17:59"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261827": {
    "since": "2026-11-25T18:06",
@@ -220,39 +216,31 @@
   },
   "fw-EDI20261844": {
    "since": "2026-12-01T23:27",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261848": {
    "since": "2026-12-01T23:27",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-UIP20060085": {
    "since": "2026-12-05T16:54",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-UIP20241680": {
    "since": "2026-12-05T16:54",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-UIP20241718": {
    "since": "2026-11-12T13:46",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003203": {
    "since": "2026-11-04T13:26",
    "last": "2026-12-01T23:27"
   },
-  "https-moviescout-ca-movies-10003336": {
-   "since": "2026-10-21T10:47",
-   "last": "2026-11-26T17:59"
-  },
-  "https-moviescout-ca-movies-10003375": {
-   "since": "2026-10-02T17:44",
-   "last": "2026-11-26T17:59"
-  },
   "https-moviescout-ca-movies-10003471": {
    "since": "2026-11-11T13:17",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003472": {
    "since": "2026-10-29T12:18",
@@ -268,31 +256,27 @@
   },
   "https-moviescout-ca-movies-10003552": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003593": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003598": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-06T16:53"
-  },
-  "https-moviescout-ca-movies-10003621": {
-   "since": "2026-11-25T18:06",
-   "last": "2026-11-27T17:42"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-23692": {
    "since": "2026-11-29T16:45",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-403590": {
    "since": "2026-11-09T16:18",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "rv-elf-2003": {
    "since": "2026-12-06T16:53",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   }
  },
  "dated": {
@@ -322,7 +306,7 @@
   },
   "cc-andre-rieu-s-2026-christmas-concert-let-it-snow-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-angel-and-the-badman-1947": {
    "first": "2026-10-02T17:44",
@@ -342,7 +326,7 @@
   },
   "cc-ballet-the-nutcracker-event": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-baththa-2026": {
    "first": "2026-10-02T17:44",
@@ -366,7 +350,7 @@
   },
   "cc-chakkven-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-coraline-2009": {
    "first": "2026-10-02T17:44",
@@ -454,15 +438,15 @@
   },
   "cc-george-michael-the-faith-tour-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-god-with-us-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-hadoota-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-hanuman-ansh-2026": {
    "first": "2026-10-02T17:44",
@@ -483,6 +467,10 @@
   "cc-hybe-cheering-party-2026": {
    "first": "2026-10-17T11:54",
    "last": "2026-10-27T11:14"
+  },
+  "cc-ima-event": {
+   "first": "2026-10-02T17:44",
+   "last": "2026-12-07T22:32"
   },
   "cc-insidious-out-of-the-further-2026": {
    "first": "2026-10-02T17:44",
@@ -544,6 +532,10 @@
    "first": "2026-10-02T17:44",
    "last": "2026-11-09T16:18"
   },
+  "cc-national-lampoon-s-christmas-vacation-1989": {
+   "first": "2026-10-02T17:44",
+   "last": "2026-12-07T22:32"
+  },
   "cc-national-theatre-golden-boy-2026": {
    "first": "2026-10-02T17:44",
    "last": "2026-11-15T12:32"
@@ -558,7 +550,7 @@
   },
   "cc-om-chapter-one-the-blood-wood-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-once-upon-a-time-in-the-middle-east-2026": {
    "first": "2026-10-02T17:44",
@@ -614,7 +606,7 @@
   },
   "cc-project-hail-mary-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-queen-budapest-event": {
    "first": "2026-10-02T17:44",
@@ -698,7 +690,7 @@
   },
   "cc-the-four-no-one-fights-alone-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-the-irregular-at-magic-high-school-2026": {
    "first": "2026-10-02T17:44",
@@ -715,6 +707,10 @@
   "cc-the-metropolitan-opera-samson-et-dalila-2026": {
    "first": "2026-10-02T17:44",
    "last": "2026-12-04T11:59"
+  },
+  "cc-the-metropolitan-opera-the-magic-flute-event": {
+   "first": "2026-10-02T17:44",
+   "last": "2026-12-07T22:32"
   },
   "cc-the-nightmare-before-christmas-1993": {
    "first": "2026-10-16T12:48",
@@ -762,7 +758,7 @@
   },
   "cc-yeh-prem-mol-liya-2026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cc-your-mother-your-mother-your-mother-2026": {
    "first": "2026-10-02T17:44",
@@ -790,23 +786,23 @@
   },
   "cl-gato-sombrero": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-hechizo-bienvenidos-hexe": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-spider-man-brand-new-day": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-wild-horse-nine": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "cl-wildwood-bosque-salvaje": {
    "first": "2026-10-02T17:44",
@@ -894,11 +890,11 @@
   },
   "db-rex-a-dinosaurs-story": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-saigon-story-two-shootings-in-the-forest-kingdom": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-screamplay-4k-restoration": {
    "first": "2026-10-02T17:44",
@@ -926,11 +922,11 @@
   },
   "db-the-best-way-is-by-accident": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-changeling": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-cook-the-thief-his-wife-her-lover": {
    "first": "2026-10-02T17:44",
@@ -938,7 +934,7 @@
   },
   "db-the-day-she-returns": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-the-devils-4k-restoration": {
    "first": "2026-10-02T17:44",
@@ -970,7 +966,7 @@
   },
   "db-two-cuckolds-go-swimming": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "db-unzipped-4k-restoration": {
    "first": "2026-10-02T17:44",
@@ -986,31 +982,31 @@
   },
   "fw-BVI20200545": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20240689": {
    "first": "2026-10-08T12:47",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20240731": {
    "first": "2026-10-15T13:04",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20250047": {
    "first": "2026-10-08T12:47",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20250146": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20250282": {
    "first": "2026-10-20T13:19",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20250806": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251018": {
    "first": "2026-10-02T17:44",
@@ -1018,23 +1014,23 @@
   },
   "fw-EDI20251026": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251380": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20251675": {
    "first": "2026-10-24T12:12",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260132": {
    "first": "2026-10-15T13:04",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260432": {
    "first": "2026-10-08T12:47",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260565": {
    "first": "2026-10-02T17:44",
@@ -1042,7 +1038,7 @@
   },
   "fw-EDI20260578": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260642": {
    "first": "2026-10-02T17:44",
@@ -1050,7 +1046,7 @@
   },
   "fw-EDI20260881": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20260986": {
    "first": "2026-10-02T17:44",
@@ -1058,11 +1054,11 @@
   },
   "fw-EDI20261027": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261052": {
    "first": "2026-10-15T13:04",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261155": {
    "first": "2026-10-02T17:44",
@@ -1070,15 +1066,15 @@
   },
   "fw-EDI20261230": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261256": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261496": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261518": {
    "first": "2026-10-02T17:44",
@@ -1090,7 +1086,7 @@
   },
   "fw-EDI20261593": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261734": {
    "first": "2026-10-02T17:44",
@@ -1098,15 +1094,15 @@
   },
   "fw-EDI20261746": {
    "first": "2026-11-12T13:46",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261747": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261752": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261808": {
    "first": "2026-10-02T17:44",
@@ -1118,11 +1114,11 @@
   },
   "fw-EDI20261844": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-EDI20261848": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-SFN20191100": {
    "first": "2026-10-30T11:55",
@@ -1138,15 +1134,15 @@
   },
   "fw-UIP20060085": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-UIP20241680": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "fw-UIP20241718": {
    "first": "2026-10-08T12:47",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10002980": {
    "first": "2026-10-02T17:44",
@@ -1278,7 +1274,7 @@
   },
   "https-moviescout-ca-movies-10003355": {
    "first": "2026-10-08T12:47",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003375": {
    "first": "2026-10-02T17:44",
@@ -1326,7 +1322,7 @@
   },
   "https-moviescout-ca-movies-10003471": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003472": {
    "first": "2026-10-02T17:44",
@@ -1354,7 +1350,7 @@
   },
   "https-moviescout-ca-movies-10003552": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003556": {
    "first": "2026-11-06T12:48",
@@ -1366,7 +1362,7 @@
   },
   "https-moviescout-ca-movies-10003558": {
    "first": "2026-11-12T13:46",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003559": {
    "first": "2026-10-02T17:44",
@@ -1382,11 +1378,11 @@
   },
   "https-moviescout-ca-movies-10003593": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003598": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-10003621": {
    "first": "2026-10-02T17:44",
@@ -1414,7 +1410,7 @@
   },
   "https-moviescout-ca-movies-23692": {
    "first": "2026-11-14T10:14",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-315543": {
    "first": "2026-10-02T17:44",
@@ -1426,7 +1422,7 @@
   },
   "https-moviescout-ca-movies-403590": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   },
   "https-moviescout-ca-movies-42160": {
    "first": "2026-10-02T17:44",
@@ -1450,10 +1446,10 @@
   },
   "rv-elf-2003": {
    "first": "2026-10-02T17:44",
-   "last": "2026-12-06T16:53"
+   "last": "2026-12-07T22:32"
   }
  },
- "lastRun": "2026-12-06T16:53",
+ "lastRun": "2026-12-07T22:32",
  "lastWeekly": "2026-12-04T12:01",
  "shows": {
   "cc-70-syaal-2026": {
@@ -1465,25 +1461,25 @@
    }
   },
   "cc-andre-rieu-s-2026-christmas-concert-let-it-snow-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-09T19:00|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-09T19:00|Cineplex McGillivray": "2026-12-04T11:59",
     "2026-12-11T19:00|Cineplex McGillivray": "2026-12-05T16:54",
-    "2026-12-12T16:00|Cineplex McGillivray": "2026-12-06T16:53"
+    "2026-12-12T16:00|Cineplex McGillivray": "2026-12-06T16:53",
+    "2026-12-13T16:30|Cineplex McGillivray": "2026-12-07T22:32"
    }
   },
   "cc-ballet-the-nutcracker-event": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-10T19:00|Cineplex McGillivray": "2026-12-04T11:59"
+    "2026-12-10T19:00|Cineplex McGillivray": "2026-12-04T11:59",
+    "2026-12-13T13:30|Cineplex McGillivray": "2026-12-07T22:32"
    }
   },
   "cc-chakkven-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:20|Cinema City Northgate": "2026-12-01T23:27",
-    "2026-12-07T19:15|Cinema City Northgate": "2026-12-01T23:27",
     "2026-12-08T19:15|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T19:15|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T19:15|Cinema City Northgate": "2026-12-05T16:54"
@@ -1506,35 +1502,39 @@
    }
   },
   "cc-george-michael-the-faith-tour-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-09T19:00|Scotiabank Theatre": ""
    }
   },
   "cc-god-with-us-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-12T14:30|Scotiabank Theatre": ""
    }
   },
   "cc-hadoota-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:15|Cinema City Northgate": "2026-12-01T23:27",
-    "2026-12-07T18:40|Cinema City Northgate": "2026-12-01T23:27",
     "2026-12-08T18:40|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:40|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T18:40|Cinema City Northgate": "2026-12-05T16:54"
    }
   },
-  "cc-mission-noel-2011": {
-   "last": "2026-11-27T17:42",
+  "cc-ima-event": {
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-11-28T10:30|SilverCity St. Vital": ""
+    "2026-12-13T17:00|Landmark Grant Park": ""
+   }
+  },
+  "cc-national-lampoon-s-christmas-vacation-1989": {
+   "last": "2026-12-07T22:32",
+   "shows": {
+    "2026-12-12T21:30|Cineplex McGillivray": ""
    }
   },
   "cc-om-chapter-one-the-blood-wood-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-08T21:45|Garden City Cinemas": "2026-12-06T16:53"
    }
@@ -1546,12 +1546,14 @@
    }
   },
   "cc-project-hail-mary-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-11T21:40|Landmark Grant Park": "",
     "2026-12-11T22:10|Scotiabank Theatre": "",
     "2026-12-12T21:40|Landmark Grant Park": "2026-12-06T16:53",
-    "2026-12-12T22:10|Scotiabank Theatre": "2026-12-06T16:53"
+    "2026-12-12T22:10|Scotiabank Theatre": "2026-12-06T16:53",
+    "2026-12-13T21:40|Landmark Grant Park": "2026-12-07T22:32",
+    "2026-12-13T22:10|Scotiabank Theatre": "2026-12-07T22:32"
    }
   },
   "cc-sanjog-2026": {
@@ -1562,14 +1564,8 @@
    }
   },
   "cc-the-four-no-one-fights-alone-2026": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:20|Landmark Grant Park": "2026-12-04T11:59",
-    "2026-12-06T21:40|Landmark Grant Park": "2026-12-04T11:59",
-    "2026-12-07T11:55|Landmark Grant Park": "2026-12-04T11:59",
-    "2026-12-07T15:00|Landmark Grant Park": "2026-12-04T11:59",
-    "2026-12-07T18:20|Landmark Grant Park": "2026-12-04T11:59",
-    "2026-12-07T21:40|Landmark Grant Park": "2026-12-04T11:59",
     "2026-12-08T21:40|Landmark Grant Park": "2026-12-04T11:59",
     "2026-12-09T15:00|Landmark Grant Park": "2026-12-04T11:59",
     "2026-12-09T18:20|Landmark Grant Park": "2026-12-04T11:59",
@@ -1586,11 +1582,16 @@
     "2026-12-05T12:00|Cineplex McGillivray": ""
    }
   },
-  "cc-yeh-prem-mol-liya-2026": {
-   "last": "2026-12-06T16:53",
+  "cc-the-metropolitan-opera-the-magic-flute-event": {
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:55|Cinema City Northgate": "2026-12-01T23:27",
-    "2026-12-07T18:55|Cinema City Northgate": "2026-12-01T23:27",
+    "2026-12-12T13:00|Scotiabank Theatre": "",
+    "2026-12-12T13:00|Cineplex McGillivray": ""
+   }
+  },
+  "cc-yeh-prem-mol-liya-2026": {
+   "last": "2026-12-07T22:32",
+   "shows": {
     "2026-12-08T18:55|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:55|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T18:55|Cinema City Northgate": "2026-12-05T16:54"
@@ -1621,14 +1622,8 @@
    }
   },
   "cl-gato-sombrero": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:35|Cineplex Kildonan Place": "2026-12-04T11:59",
-    "2026-12-07T11:10|Cineplex Kildonan Place": "2026-12-04T11:59",
-    "2026-12-07T13:50|SilverCity St. Vital": "2026-12-04T11:59",
-    "2026-12-07T14:00|Cineplex Kildonan Place": "2026-12-04T11:59",
-    "2026-12-07T16:30|SilverCity St. Vital": "2026-12-04T11:59",
-    "2026-12-07T19:35|Cineplex Kildonan Place": "2026-12-04T11:59",
     "2026-12-08T13:10|SilverCity St. Vital": "2026-12-04T11:59",
     "2026-12-08T14:00|Cineplex Kildonan Place": "2026-12-04T11:59",
     "2026-12-08T16:00|SilverCity St. Vital": "2026-12-04T11:59",
@@ -1644,11 +1639,42 @@
     "2026-12-10T19:35|Cineplex Kildonan Place": "2026-12-05T16:54"
    }
   },
-  "cl-wild-horse-nine": {
-   "last": "2026-12-06T16:53",
+  "cl-spider-man-brand-new-day": {
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-07T12:50|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T15:40|Scotiabank Theatre": "2026-12-04T11:59",
+    "2026-12-08T12:15|Scotiabank Theatre": "",
+    "2026-12-08T12:20|SilverCity St. Vital": "",
+    "2026-12-08T15:20|Landmark Grant Park": "",
+    "2026-12-08T15:40|Scotiabank Theatre": "",
+    "2026-12-08T15:40|SilverCity St. Vital": "",
+    "2026-12-08T19:00|Scotiabank Theatre": "",
+    "2026-12-08T19:00|SilverCity St. Vital": "",
+    "2026-12-08T21:50|Landmark Grant Park": "",
+    "2026-12-08T22:10|SilverCity St. Vital": "",
+    "2026-12-08T22:15|Scotiabank Theatre": "",
+    "2026-12-09T13:00|SilverCity St. Vital": "",
+    "2026-12-09T15:10|Scotiabank Theatre": "",
+    "2026-12-09T15:20|Landmark Grant Park": "",
+    "2026-12-09T15:30|SilverCity St. Vital": "",
+    "2026-12-09T18:30|Scotiabank Theatre": "",
+    "2026-12-09T18:45|SilverCity St. Vital": "",
+    "2026-12-09T21:50|Scotiabank Theatre": "",
+    "2026-12-09T21:50|SilverCity St. Vital": "",
+    "2026-12-09T21:50|Landmark Grant Park": "",
+    "2026-12-10T13:00|SilverCity St. Vital": "",
+    "2026-12-10T15:10|Scotiabank Theatre": "",
+    "2026-12-10T15:20|Landmark Grant Park": "",
+    "2026-12-10T15:30|SilverCity St. Vital": "",
+    "2026-12-10T18:30|Scotiabank Theatre": "",
+    "2026-12-10T18:45|SilverCity St. Vital": "",
+    "2026-12-10T21:50|Scotiabank Theatre": "",
+    "2026-12-10T21:50|SilverCity St. Vital": "",
+    "2026-12-10T21:50|Landmark Grant Park": ""
+   }
+  },
+  "cl-wild-horse-nine": {
+   "last": "2026-12-07T22:32",
+   "shows": {
     "2026-12-08T12:50|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T15:40|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-09T12:50|Scotiabank Theatre": "2026-12-04T11:59",
@@ -1671,13 +1697,13 @@
    }
   },
   "db-rex-a-dinosaurs-story": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-18T19:00|Cinematheque": ""
    }
   },
   "db-saigon-story-two-shootings-in-the-forest-kingdom": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-11T19:00|Cinematheque": "",
     "2026-12-11T21:00|Cinematheque": "",
@@ -1689,7 +1715,7 @@
    }
   },
   "db-the-best-way-is-by-accident": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-11T16:45|Cinematheque": "",
     "2026-12-12T17:00|Cinematheque": "",
@@ -1701,7 +1727,7 @@
    }
   },
   "db-the-changeling": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-10T19:00|Cinematheque": ""
    }
@@ -1713,7 +1739,7 @@
    }
   },
   "db-the-day-she-returns": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-18T21:15|Cinematheque": "",
     "2026-12-19T15:00|Cinematheque": "",
@@ -1723,7 +1749,7 @@
    }
   },
   "db-two-cuckolds-go-swimming": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-16T19:00|Cinematheque": "",
     "2026-12-18T17:00|Cinematheque": "",
@@ -1732,14 +1758,8 @@
     "2026-12-20T17:00|Cinematheque": ""
    }
   },
-  "db-vinyl-25th-anniversary-re-release": {
-   "last": "2026-11-26T17:59",
-   "shows": {
-    "2026-11-26T19:00|Cinematheque": ""
-   }
-  },
   "fw-EDI20251380": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-17T19:00|Cinematheque": ""
    }
@@ -1754,10 +1774,8 @@
    }
   },
   "fw-EDI20260578": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:25|Cineplex McGillivray": "",
-    "2026-12-07T18:30|Cineplex McGillivray": "",
     "2026-12-08T18:25|Cineplex McGillivray": "",
     "2026-12-08T21:20|Cineplex McGillivray": "",
     "2026-12-09T18:00|Cineplex McGillivray": "",
@@ -1765,11 +1783,8 @@
    }
   },
   "fw-EDI20260881": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:10|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T13:25|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T18:25|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T12:30|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T18:25|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-09T13:15|Scotiabank Theatre": "2026-12-04T11:59",
@@ -1779,13 +1794,8 @@
    }
   },
   "fw-EDI20261027": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T20:30|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T13:10|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T15:45|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T18:50|Scotiabank Theatre": "2026-12-04T11:59",
-    "2026-12-07T22:00|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T12:40|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T15:45|Scotiabank Theatre": "2026-12-04T11:59",
     "2026-12-08T18:50|Scotiabank Theatre": "2026-12-04T11:59",
@@ -1798,26 +1808,38 @@
     "2026-12-10T22:00|Scotiabank Theatre": "2026-12-05T16:54"
    }
   },
-  "fw-EDI20261155": {
-   "last": "2026-11-27T17:42",
+  "fw-EDI20261230": {
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-11-27T19:00|Cineplex McGillivray": "2026-11-14T10:14",
-    "2026-11-28T15:30|Cineplex McGillivray": "2026-11-14T10:14"
+    "2026-12-08T12:30|SilverCity St. Vital": "",
+    "2026-12-08T12:50|Scotiabank Theatre": "",
+    "2026-12-08T15:20|SilverCity St. Vital": "",
+    "2026-12-08T16:00|Scotiabank Theatre": "",
+    "2026-12-08T18:30|SilverCity St. Vital": "",
+    "2026-12-08T19:00|Scotiabank Theatre": "",
+    "2026-12-08T21:20|SilverCity St. Vital": "",
+    "2026-12-08T22:00|Scotiabank Theatre": "",
+    "2026-12-09T12:50|Scotiabank Theatre": "",
+    "2026-12-09T13:10|SilverCity St. Vital": "",
+    "2026-12-09T15:40|SilverCity St. Vital": "",
+    "2026-12-09T16:00|Scotiabank Theatre": "",
+    "2026-12-09T18:30|SilverCity St. Vital": "",
+    "2026-12-09T19:00|Scotiabank Theatre": "",
+    "2026-12-09T21:20|SilverCity St. Vital": "",
+    "2026-12-09T22:00|Scotiabank Theatre": "",
+    "2026-12-10T12:45|Scotiabank Theatre": "",
+    "2026-12-10T13:10|SilverCity St. Vital": "",
+    "2026-12-10T15:40|SilverCity St. Vital": "",
+    "2026-12-10T16:00|Scotiabank Theatre": "",
+    "2026-12-10T18:30|SilverCity St. Vital": "",
+    "2026-12-10T19:00|Scotiabank Theatre": "",
+    "2026-12-10T21:20|SilverCity St. Vital": "",
+    "2026-12-10T22:00|Scotiabank Theatre": ""
    }
   },
   "fw-EDI20261256": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:20|SilverCity St. Vital": "",
-    "2026-12-06T19:20|Landmark Grant Park": "",
-    "2026-12-06T21:00|Scotiabank Theatre": "",
-    "2026-12-06T21:40|SilverCity St. Vital": "",
-    "2026-12-07T12:20|Landmark Grant Park": "",
-    "2026-12-07T15:25|Scotiabank Theatre": "",
-    "2026-12-07T19:00|SilverCity St. Vital": "",
-    "2026-12-07T19:20|Landmark Grant Park": "",
-    "2026-12-07T21:15|Scotiabank Theatre": "",
-    "2026-12-07T21:40|SilverCity St. Vital": "",
     "2026-12-08T15:20|Scotiabank Theatre": "",
     "2026-12-08T19:20|SilverCity St. Vital": "",
     "2026-12-08T19:20|Landmark Grant Park": "",
@@ -1837,14 +1859,8 @@
    }
   },
   "fw-EDI20261496": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:30|Scotiabank Theatre": "",
-    "2026-12-06T22:20|Scotiabank Theatre": "",
-    "2026-12-07T13:00|Scotiabank Theatre": "",
-    "2026-12-07T15:50|Scotiabank Theatre": "",
-    "2026-12-07T18:50|Scotiabank Theatre": "",
-    "2026-12-07T21:40|Scotiabank Theatre": "",
     "2026-12-08T13:00|Scotiabank Theatre": "",
     "2026-12-08T15:50|Scotiabank Theatre": "",
     "2026-12-08T18:50|Scotiabank Theatre": "",
@@ -1868,20 +1884,16 @@
    }
   },
   "fw-EDI20261593": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:00|Cinema City Northgate": "2026-12-01T23:27",
-    "2026-12-07T18:30|Cinema City Northgate": "2026-12-01T23:27",
     "2026-12-08T18:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T18:30|Cinema City Northgate": "2026-12-05T16:54"
    }
   },
   "fw-EDI20261746": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-07T13:10|Landmark Grant Park": "",
-    "2026-12-07T16:15|Landmark Grant Park": "",
     "2026-12-08T12:20|Landmark Grant Park": "",
     "2026-12-08T16:15|Landmark Grant Park": "",
     "2026-12-09T13:10|Landmark Grant Park": "",
@@ -1890,7 +1902,7 @@
    }
   },
   "fw-EDI20261752": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-22T19:00|Cinematheque": "",
     "2026-12-23T19:00|Cinematheque": "",
@@ -1908,12 +1920,6 @@
     "2027-01-03T19:00|Cinematheque": ""
    }
   },
-  "fw-EDI20261808": {
-   "last": "2026-11-26T17:59",
-   "shows": {
-    "2026-11-26T18:00|Garden City Cinemas": "2026-11-26T17:59"
-   }
-  },
   "fw-EDI20261827": {
    "last": "2026-11-30T23:42",
    "shows": {
@@ -1921,49 +1927,39 @@
    }
   },
   "fw-EDI20261844": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T17:30|Cinema City Northgate": "",
-    "2026-12-06T19:05|Cinema City Northgate": "",
-    "2026-12-07T18:30|Cinema City Northgate": "",
-    "2026-12-07T19:30|Cinema City Northgate": "",
-    "2026-12-06T18:30|Garden City Cinemas": "2026-12-04T11:59",
     "2026-12-08T18:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-08T19:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T19:30|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T18:30|Cinema City Northgate": "2026-12-05T16:54",
     "2026-12-10T19:30|Cinema City Northgate": "2026-12-05T16:54",
-    "2026-12-07T18:30|Garden City Cinemas": "2026-12-06T16:53",
-    "2026-12-07T21:45|Garden City Cinemas": "2026-12-06T16:53",
     "2026-12-08T18:30|Garden City Cinemas": "2026-12-06T16:53",
     "2026-12-09T15:00|Garden City Cinemas": "2026-12-06T16:53"
    }
   },
   "fw-EDI20261848": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:55|Cinema City Northgate": "",
-    "2026-12-07T18:45|Cinema City Northgate": "",
-    "2026-12-06T21:45|Garden City Cinemas": "2026-12-04T11:59",
     "2026-12-08T18:45|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:45|Cinema City Northgate": "2026-12-04T11:59",
-    "2026-12-10T18:45|Cinema City Northgate": "2026-12-05T16:54",
-    "2026-12-07T15:00|Garden City Cinemas": "2026-12-06T16:53"
+    "2026-12-10T18:45|Cinema City Northgate": "2026-12-05T16:54"
    }
   },
   "fw-UIP20060085": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-11T18:30|Cineplex McGillivray": "",
     "2026-12-11T21:30|Cineplex McGillivray": ""
    }
   },
   "fw-UIP20241680": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-11T18:30|Scotiabank Theatre": "",
-    "2026-12-12T18:30|Scotiabank Theatre": "2026-12-06T16:53"
+    "2026-12-12T18:30|Scotiabank Theatre": "2026-12-06T16:53",
+    "2026-12-13T18:30|Scotiabank Theatre": "2026-12-07T22:32"
    }
   },
   "https-moviescout-ca-movies-10003203": {
@@ -1974,23 +1970,9 @@
     "2026-12-03T12:20|Scotiabank Theatre": "2026-11-27T17:42"
    }
   },
-  "https-moviescout-ca-movies-10003336": {
-   "last": "2026-11-26T17:59",
-   "shows": {
-    "2026-11-26T18:55|Cinema City Northgate": "2026-11-20T16:50"
-   }
-  },
-  "https-moviescout-ca-movies-10003375": {
-   "last": "2026-11-26T17:59",
-   "shows": {
-    "2026-11-26T18:50|Cinema City Northgate": "2026-11-20T16:50"
-   }
-  },
   "https-moviescout-ca-movies-10003471": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T19:00|Cinema City Northgate": "2026-12-01T23:27",
-    "2026-12-07T18:40|Cinema City Northgate": "2026-12-01T23:27",
     "2026-12-08T18:40|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-09T18:40|Cinema City Northgate": "2026-12-04T11:59",
     "2026-12-10T18:40|Cinema City Northgate": "2026-12-05T16:54"
@@ -2016,7 +1998,7 @@
    }
   },
   "https-moviescout-ca-movies-10003552": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-10T15:00|Landmark Grant Park": "",
     "2026-12-10T19:20|Landmark Grant Park": "",
@@ -2026,20 +2008,15 @@
     "2026-12-12T12:30|Scotiabank Theatre": "2026-12-06T16:53",
     "2026-12-12T12:30|SilverCity St. Vital": "2026-12-06T16:53",
     "2026-12-12T15:20|SilverCity St. Vital": "2026-12-06T16:53",
-    "2026-12-12T18:15|SilverCity St. Vital": "2026-12-06T16:53"
+    "2026-12-12T18:15|SilverCity St. Vital": "2026-12-06T16:53",
+    "2026-12-13T14:30|Scotiabank Theatre": "2026-12-07T22:32",
+    "2026-12-13T14:30|SilverCity St. Vital": "2026-12-07T22:32",
+    "2026-12-13T17:25|SilverCity St. Vital": "2026-12-07T22:32"
    }
   },
   "https-moviescout-ca-movies-10003593": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T18:25|Scotiabank Theatre": "",
-    "2026-12-06T21:25|Scotiabank Theatre": "",
-    "2026-12-06T22:20|Landmark Grant Park": "",
-    "2026-12-07T12:50|Scotiabank Theatre": "",
-    "2026-12-07T15:35|Scotiabank Theatre": "",
-    "2026-12-07T18:35|Scotiabank Theatre": "",
-    "2026-12-07T21:35|Scotiabank Theatre": "",
-    "2026-12-07T22:20|Landmark Grant Park": "",
     "2026-12-08T12:40|Scotiabank Theatre": "",
     "2026-12-08T15:35|Scotiabank Theatre": "",
     "2026-12-08T18:35|Scotiabank Theatre": "",
@@ -2058,49 +2035,135 @@
    }
   },
   "https-moviescout-ca-movies-10003598": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-06T17:30|Cineplex McGillivray": "",
-    "2026-12-06T20:05|Cineplex McGillivray": "",
-    "2026-12-07T19:15|Cineplex McGillivray": "",
     "2026-12-08T19:15|Cineplex McGillivray": "",
     "2026-12-08T21:55|Cineplex McGillivray": "",
     "2026-12-09T19:15|Cineplex McGillivray": "",
     "2026-12-10T19:15|Cineplex McGillivray": ""
    }
   },
-  "https-moviescout-ca-movies-10003621": {
-   "last": "2026-11-27T17:42",
-   "shows": {
-    "2026-11-28T10:40|SilverCity St. Vital": "",
-    "2026-11-28T11:15|Cineplex Kildonan Place": "",
-    "2026-11-28T12:00|Scotiabank Theatre": "",
-    "2026-11-28T12:00|Cineplex McGillivray": "",
-    "2026-11-28T12:30|Scotiabank Theatre": ""
-   }
-  },
   "https-moviescout-ca-movies-23692": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
-    "2026-12-07T14:20|Landmark Grant Park": "2026-12-04T11:59",
     "2026-12-08T14:20|Landmark Grant Park": "2026-12-04T11:59",
     "2026-12-10T14:20|Landmark Grant Park": "2026-12-04T11:59"
    }
   },
   "https-moviescout-ca-movies-403590": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-14T19:00|Cineplex McGillivray": ""
    }
   },
   "rv-elf-2003": {
-   "last": "2026-12-06T16:53",
+   "last": "2026-12-07T22:32",
    "shows": {
     "2026-12-12T19:00|Cineplex McGillivray": "2026-12-06T16:53"
    }
   }
  },
  "events": [
+  {
+   "id": "showings|fw-UIP20241680|2026-12-07T22:32",
+   "type": "showings",
+   "film": "fw-UIP20241680",
+   "at": "2026-12-07T22:32",
+   "before": 2,
+   "n": 1,
+   "cinemas": [
+    "Scotiabank Theatre"
+   ],
+   "keys": [
+    "2026-12-13T18:30|Scotiabank Theatre"
+   ]
+  },
+  {
+   "id": "showings|cc-project-hail-mary-2026|2026-12-07T22:32",
+   "type": "showings",
+   "film": "cc-project-hail-mary-2026",
+   "at": "2026-12-07T22:32",
+   "before": 4,
+   "n": 2,
+   "cinemas": [
+    "Landmark Grant Park",
+    "Scotiabank Theatre"
+   ],
+   "keys": [
+    "2026-12-13T21:40|Landmark Grant Park",
+    "2026-12-13T22:10|Scotiabank Theatre"
+   ]
+  },
+  {
+   "id": "showings|cc-ballet-the-nutcracker-event|2026-12-07T22:32",
+   "type": "showings",
+   "film": "cc-ballet-the-nutcracker-event",
+   "at": "2026-12-07T22:32",
+   "before": 1,
+   "n": 1,
+   "cinemas": [
+    "Cineplex McGillivray"
+   ],
+   "keys": [
+    "2026-12-13T13:30|Cineplex McGillivray"
+   ]
+  },
+  {
+   "id": "showings|cc-andre-rieu-s-2026-christmas-concert-let-it-snow-2026|2026-12-07T22:32",
+   "type": "showings",
+   "film": "cc-andre-rieu-s-2026-christmas-concert-let-it-snow-2026",
+   "at": "2026-12-07T22:32",
+   "before": 4,
+   "n": 1,
+   "cinemas": [
+    "Cineplex McGillivray"
+   ],
+   "keys": [
+    "2026-12-13T16:30|Cineplex McGillivray"
+   ]
+  },
+  {
+   "id": "sale|cc-the-metropolitan-opera-the-magic-flute-event|2026-12-07T22:32",
+   "type": "sale",
+   "film": "cc-the-metropolitan-opera-the-magic-flute-event",
+   "at": "2026-12-07T22:32"
+  },
+  {
+   "id": "sale|cc-national-lampoon-s-christmas-vacation-1989|2026-12-07T22:32",
+   "type": "sale",
+   "film": "cc-national-lampoon-s-christmas-vacation-1989",
+   "at": "2026-12-07T22:32"
+  },
+  {
+   "id": "sale|cc-ima-event|2026-12-07T22:32",
+   "type": "sale",
+   "film": "cc-ima-event",
+   "at": "2026-12-07T22:32"
+  },
+  {
+   "id": "leaving|rv-elf-2003|2026-12-07T00:00",
+   "type": "leaving",
+   "film": "rv-elf-2003",
+   "at": "2026-12-07T00:00"
+  },
+  {
+   "id": "leaving|cc-the-metropolitan-opera-the-magic-flute-event|2026-12-07T00:00",
+   "type": "leaving",
+   "film": "cc-the-metropolitan-opera-the-magic-flute-event",
+   "at": "2026-12-07T00:00"
+  },
+  {
+   "id": "leaving|cc-national-lampoon-s-christmas-vacation-1989|2026-12-07T00:00",
+   "type": "leaving",
+   "film": "cc-national-lampoon-s-christmas-vacation-1989",
+   "at": "2026-12-07T00:00"
+  },
+  {
+   "id": "leaving|cc-god-with-us-2026|2026-12-07T00:00",
+   "type": "leaving",
+   "film": "cc-god-with-us-2026",
+   "at": "2026-12-07T00:00"
+  },
   {
    "id": "showings|rv-elf-2003|2026-12-06T16:53",
    "type": "showings",
@@ -2222,6 +2285,35 @@
    ]
   },
   {
+   "id": "showings|fw-EDI20261848|2026-12-05T16:54",
+   "type": "showings",
+   "film": "fw-EDI20261848",
+   "at": "2026-12-05T16:54",
+   "before": 2,
+   "n": 1,
+   "cinemas": [
+    "Cinema City Northgate"
+   ],
+   "keys": [
+    "2026-12-10T18:45|Cinema City Northgate"
+   ]
+  },
+  {
+   "id": "showings|fw-EDI20261844|2026-12-05T16:54",
+   "type": "showings",
+   "film": "fw-EDI20261844",
+   "at": "2026-12-05T16:54",
+   "before": 4,
+   "n": 2,
+   "cinemas": [
+    "Cinema City Northgate"
+   ],
+   "keys": [
+    "2026-12-10T18:30|Cinema City Northgate",
+    "2026-12-10T19:30|Cinema City Northgate"
+   ]
+  },
+  {
    "id": "showings|fw-EDI20261593|2026-12-05T16:54",
    "type": "showings",
    "film": "fw-EDI20261593",
@@ -2233,6 +2325,36 @@
    ],
    "keys": [
     "2026-12-10T18:30|Cinema City Northgate"
+   ]
+  },
+  {
+   "id": "showings|fw-EDI20260881|2026-12-05T16:54",
+   "type": "showings",
+   "film": "fw-EDI20260881",
+   "at": "2026-12-05T16:54",
+   "before": 4,
+   "n": 2,
+   "cinemas": [
+    "Scotiabank Theatre"
+   ],
+   "keys": [
+    "2026-12-10T13:10|Scotiabank Theatre",
+    "2026-12-10T18:25|Scotiabank Theatre"
+   ]
+  },
+  {
+   "id": "showings|cl-wild-horse-nine|2026-12-05T16:54",
+   "type": "showings",
+   "film": "cl-wild-horse-nine",
+   "at": "2026-12-05T16:54",
+   "before": 4,
+   "n": 2,
+   "cinemas": [
+    "Scotiabank Theatre"
+   ],
+   "keys": [
+    "2026-12-10T12:50|Scotiabank Theatre",
+    "2026-12-10T15:40|Scotiabank Theatre"
    ]
   },
   {
@@ -2310,6 +2432,12 @@
    "at": "2026-12-05T16:54"
   },
   {
+   "id": "leaving|https-moviescout-ca-movies-23692|2026-12-05T00:00",
+   "type": "leaving",
+   "film": "https-moviescout-ca-movies-23692",
+   "at": "2026-12-05T00:00"
+  },
+  {
    "id": "leaving|db-the-changeling|2026-12-05T00:00",
    "type": "leaving",
    "film": "db-the-changeling",
@@ -2327,12 +2455,11 @@
    "film": "https-moviescout-ca-movies-23692",
    "at": "2026-12-04T11:59",
    "before": 1,
-   "n": 3,
+   "n": 2,
    "cinemas": [
     "Landmark Grant Park"
    ],
    "keys": [
-    "2026-12-07T14:20|Landmark Grant Park",
     "2026-12-08T14:20|Landmark Grant Park",
     "2026-12-10T14:20|Landmark Grant Park"
    ]
@@ -2358,13 +2485,11 @@
    "film": "fw-EDI20261848",
    "at": "2026-12-04T11:59",
    "before": 2,
-   "n": 3,
+   "n": 2,
    "cinemas": [
-    "Cinema City Northgate",
-    "Garden City Cinemas"
+    "Cinema City Northgate"
    ],
    "keys": [
-    "2026-12-06T21:45|Garden City Cinemas",
     "2026-12-08T18:45|Cinema City Northgate",
     "2026-12-09T18:45|Cinema City Northgate"
    ]
@@ -2375,13 +2500,11 @@
    "film": "fw-EDI20261844",
    "at": "2026-12-04T11:59",
    "before": 4,
-   "n": 5,
+   "n": 4,
    "cinemas": [
-    "Cinema City Northgate",
-    "Garden City Cinemas"
+    "Cinema City Northgate"
    ],
    "keys": [
-    "2026-12-06T18:30|Garden City Cinemas",
     "2026-12-08T18:30|Cinema City Northgate",
     "2026-12-08T19:30|Cinema City Northgate",
     "2026-12-09T18:30|Cinema City Northgate",
@@ -2409,16 +2532,11 @@
    "film": "fw-EDI20261027",
    "at": "2026-12-04T11:59",
    "before": 0,
-   "n": 11,
+   "n": 6,
    "cinemas": [
     "Scotiabank Theatre"
    ],
    "keys": [
-    "2026-12-06T20:30|Scotiabank Theatre",
-    "2026-12-07T13:10|Scotiabank Theatre",
-    "2026-12-07T15:45|Scotiabank Theatre",
-    "2026-12-07T18:50|Scotiabank Theatre",
-    "2026-12-07T22:00|Scotiabank Theatre",
     "2026-12-08T12:40|Scotiabank Theatre",
     "2026-12-08T15:45|Scotiabank Theatre",
     "2026-12-08T18:50|Scotiabank Theatre",
@@ -2433,14 +2551,11 @@
    "film": "fw-EDI20260881",
    "at": "2026-12-04T11:59",
    "before": 0,
-   "n": 7,
+   "n": 4,
    "cinemas": [
     "Scotiabank Theatre"
    ],
    "keys": [
-    "2026-12-06T18:10|Scotiabank Theatre",
-    "2026-12-07T13:25|Scotiabank Theatre",
-    "2026-12-07T18:25|Scotiabank Theatre",
     "2026-12-08T12:30|Scotiabank Theatre",
     "2026-12-08T18:25|Scotiabank Theatre",
     "2026-12-09T13:15|Scotiabank Theatre",
@@ -2453,13 +2568,11 @@
    "film": "cl-wild-horse-nine",
    "at": "2026-12-04T11:59",
    "before": 0,
-   "n": 6,
+   "n": 4,
    "cinemas": [
     "Scotiabank Theatre"
    ],
    "keys": [
-    "2026-12-07T12:50|Scotiabank Theatre",
-    "2026-12-07T15:40|Scotiabank Theatre",
     "2026-12-08T12:50|Scotiabank Theatre",
     "2026-12-08T15:40|Scotiabank Theatre",
     "2026-12-09T12:50|Scotiabank Theatre",
@@ -2472,18 +2585,12 @@
    "film": "cl-gato-sombrero",
    "at": "2026-12-04T11:59",
    "before": 0,
-   "n": 15,
+   "n": 9,
    "cinemas": [
     "Cineplex Kildonan Place",
     "SilverCity St. Vital"
    ],
    "keys": [
-    "2026-12-06T19:35|Cineplex Kildonan Place",
-    "2026-12-07T11:10|Cineplex Kildonan Place",
-    "2026-12-07T13:50|SilverCity St. Vital",
-    "2026-12-07T14:00|Cineplex Kildonan Place",
-    "2026-12-07T16:30|SilverCity St. Vital",
-    "2026-12-07T19:35|Cineplex Kildonan Place",
     "2026-12-08T13:10|SilverCity St. Vital",
     "2026-12-08T14:00|Cineplex Kildonan Place",
     "2026-12-08T16:00|SilverCity St. Vital",
@@ -2516,17 +2623,11 @@
    "film": "cc-the-four-no-one-fights-alone-2026",
    "at": "2026-12-04T11:59",
    "before": 1,
-   "n": 13,
+   "n": 7,
    "cinemas": [
     "Landmark Grant Park"
    ],
    "keys": [
-    "2026-12-06T18:20|Landmark Grant Park",
-    "2026-12-06T21:40|Landmark Grant Park",
-    "2026-12-07T11:55|Landmark Grant Park",
-    "2026-12-07T15:00|Landmark Grant Park",
-    "2026-12-07T18:20|Landmark Grant Park",
-    "2026-12-07T21:40|Landmark Grant Park",
     "2026-12-08T21:40|Landmark Grant Park",
     "2026-12-09T15:00|Landmark Grant Park",
     "2026-12-09T18:20|Landmark Grant Park",
@@ -6688,48 +6789,6 @@
    "type": "announced",
    "film": "fw-EDI20240731",
    "at": "2026-10-15T13:04"
-  },
-  {
-   "id": "sale|fw-EDI20251018|2026-10-08T12:47",
-   "type": "sale",
-   "film": "fw-EDI20251018",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "sale|cl-clayface|2026-10-08T12:47",
-   "type": "sale",
-   "film": "cl-clayface",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "announced|https-moviescout-ca-movies-10003355|2026-10-08T12:47",
-   "type": "announced",
-   "film": "https-moviescout-ca-movies-10003355",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "announced|fw-UIP20241718|2026-10-08T12:47",
-   "type": "announced",
-   "film": "fw-UIP20241718",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "announced|fw-EDI20260432|2026-10-08T12:47",
-   "type": "announced",
-   "film": "fw-EDI20260432",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "announced|fw-EDI20250047|2026-10-08T12:47",
-   "type": "announced",
-   "film": "fw-EDI20250047",
-   "at": "2026-10-08T12:47"
-  },
-  {
-   "id": "announced|fw-EDI20240689|2026-10-08T12:47",
-   "type": "announced",
-   "film": "fw-EDI20240689",
-   "at": "2026-10-08T12:47"
   }
  ]
 }
