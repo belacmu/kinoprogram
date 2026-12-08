@@ -1,18 +1,18 @@
 {
  "baseline": "2026-10-02T11:10",
- "lastDigest": "2026-12-07T14:22",
+ "lastDigest": "2026-12-08T20:32",
  "films": {
   "cl-ahora-suegros-son-ellos": {
    "since": "2026-11-14T10:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-bola-negra": {
    "since": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-burundanga": {
    "since": "2026-12-03T10:01",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-cascanueces-26-27": {
    "since": "2026-11-26T13:29",
@@ -20,7 +20,7 @@
   },
   "cl-christmas-in-versailles-sonya-yoncheva-26-27": {
    "since": "2026-12-04T17:58",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-clayface": {
    "since": "2026-10-10T11:11",
@@ -28,15 +28,15 @@
   },
   "cl-club-kid": {
    "since": "2026-11-12T11:26",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-corazon-bestia": {
    "since": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-desposados": {
    "since": "2026-12-03T10:01",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-director": {
    "since": "2026-11-16T19:31",
@@ -44,15 +44,15 @@
   },
   "cl-gato-sombrero": {
    "since": "2026-10-23T23:44",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-hechizo-bienvenidos-hexe": {
    "since": "2026-11-14T10:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "since": "2026-10-28T23:54",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-momonsters-pelicula": {
    "since": "2026-12-03T10:01",
@@ -72,43 +72,43 @@
   },
   "cl-ruega-nosotras": {
    "since": "2026-11-04T11:06",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-scrooge-fantasmas-navidad": {
    "since": "2026-10-31T10:02",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-spider-man-brand-new-day": {
    "since": "2026-11-27T13:15",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-trinidad": {
    "since": "2026-12-03T10:01",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-BVI20200545": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-EDI20251026": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-EDI20261798": {
    "since": "2026-11-04T11:06",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-SFN20191100": {
    "since": "2026-11-21T11:59",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-SFN20211456": {
    "since": "2026-11-21T11:59",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-UIP20241718": {
    "since": "2026-12-03T10:01",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-blade-runner": {
    "since": "2026-10-14T09:36",
@@ -120,21 +120,21 @@
   },
   "mk-el-bazar-de-las-sorpresas": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-fargo": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-gremlins": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   }
  },
  "dated": {
   "cl-ahora-suegros-son-ellos": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-akira": {
    "first": "2026-10-02T11:10",
@@ -150,7 +150,7 @@
   },
   "cl-bola-negra": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-bts-world-tour-arirang-in-kaohsiung-live-viewing": {
    "first": "2026-10-02T11:10",
@@ -158,7 +158,7 @@
   },
   "cl-burundanga": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-buscavidas": {
    "first": "2026-10-02T11:10",
@@ -198,7 +198,7 @@
   },
   "cl-christmas-in-versailles-sonya-yoncheva-26-27": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-citas-pelicula": {
    "first": "2026-10-02T11:10",
@@ -214,7 +214,7 @@
   },
   "cl-club-kid": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-como-robar-banco": {
    "first": "2026-10-02T11:10",
@@ -226,7 +226,7 @@
   },
   "cl-corazon-bestia": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-coyote-vs-acme": {
    "first": "2026-10-02T11:10",
@@ -242,7 +242,7 @@
   },
   "cl-desposados": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-digger": {
    "first": "2026-10-02T11:10",
@@ -266,7 +266,7 @@
   },
   "cl-gato-sombrero": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-gato-sombrero-1": {
    "first": "2026-10-02T11:10",
@@ -290,7 +290,7 @@
   },
   "cl-hechizo-bienvenidos-hexe": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-hope": {
    "first": "2026-10-02T11:10",
@@ -318,7 +318,7 @@
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-karateka": {
    "first": "2026-10-02T11:10",
@@ -446,7 +446,7 @@
   },
   "cl-ruega-nosotras": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-sacamantecas": {
    "first": "2026-10-02T11:10",
@@ -454,7 +454,7 @@
   },
   "cl-scrooge-fantasmas-navidad": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-sentido-sensibilidad": {
    "first": "2026-10-02T11:10",
@@ -466,7 +466,7 @@
   },
   "cl-spider-man-brand-new-day": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-stray-kids-world-tour-run-it-live-viewing": {
    "first": "2026-10-02T11:10",
@@ -486,7 +486,7 @@
   },
   "cl-trinidad": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "cl-vengadores-endgame": {
    "first": "2026-10-02T11:10",
@@ -530,27 +530,27 @@
   },
   "fw-BVI20200545": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-EDI20251026": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-EDI20261798": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-SFN20191100": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-SFN20211456": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "fw-UIP20241718": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-akira": {
    "first": "2026-10-02T11:10",
@@ -590,7 +590,7 @@
   },
   "mk-el-bazar-de-las-sorpresas": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-el-chico-y-la-garza": {
    "first": "2026-10-02T11:10",
@@ -606,7 +606,7 @@
   },
   "mk-fargo": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-george-michael-the-faith-tour": {
    "first": "2026-10-02T11:10",
@@ -614,7 +614,7 @@
   },
   "mk-gremlins": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-07T14:20"
+   "last": "2026-12-08T20:30"
   },
   "mk-la-invitacion": {
    "first": "2026-10-02T11:10",
@@ -653,24 +653,12 @@
    "last": "2026-11-05T11:00"
   }
  },
- "lastRun": "2026-12-07T14:20",
+ "lastRun": "2026-12-08T20:30",
  "lastWeekly": "2026-12-04T18:01",
  "shows": {
   "cl-ahora-suegros-son-ellos": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T15:40|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T16:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:10|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:20|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:40|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T22:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T23:00|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T12:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T17:00|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T18:10|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T20:20|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T21:50|Kinépolis La Cañada (Marbella)": "",
     "2026-12-08T22:30|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T16:00|mk2 Miramar (Fuengirola)": "",
@@ -688,32 +676,19 @@
    }
   },
   "cl-bola-negra": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T21:10|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-08T21:10|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T21:20|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-10T21:20|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-07T21:30|mk2 Miramar (Fuengirola)": "2026-12-05T12:55",
     "2026-12-08T21:30|mk2 Miramar (Fuengirola)": "2026-12-05T12:55",
     "2026-12-09T21:30|mk2 Miramar (Fuengirola)": "2026-12-05T12:55",
     "2026-12-10T21:30|mk2 Miramar (Fuengirola)": "2026-12-05T12:55"
    }
   },
   "cl-burundanga": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T16:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:25|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T19:10|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T20:20|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T22:15|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T22:30|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T12:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T18:20|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T18:25|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T20:20|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T22:15|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T22:20|Kinépolis La Cañada (Marbella)": "",
     "2026-12-09T16:30|mk2 Miramar (Fuengirola)": "",
@@ -737,7 +712,7 @@
    }
   },
   "cl-christmas-in-versailles-sonya-yoncheva-26-27": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
     "2026-12-17T20:00|mk2 Miramar (Fuengirola)": ""
    }
@@ -749,17 +724,8 @@
    }
   },
   "cl-club-kid": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T17:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T17:45|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T19:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T21:15|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T22:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T11:50|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T17:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:00|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T19:30|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T21:15|Kinépolis La Cañada (Marbella)": "",
     "2026-12-08T22:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T17:00|mk2 Miramar (Fuengirola)": "",
@@ -773,31 +739,17 @@
    }
   },
   "cl-corazon-bestia": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T22:10|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-08T22:20|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T22:30|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-10T22:30|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-07T22:15|Kinépolis La Cañada (Marbella)": "2026-12-04T17:58",
     "2026-12-08T22:15|Kinépolis La Cañada (Marbella)": "2026-12-04T17:58"
    }
   },
   "cl-desposados": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T15:45|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T16:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:25|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T22:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T12:15|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:15|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T20:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T20:25|Kinépolis La Cañada (Marbella)": "",
     "2026-12-08T22:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T16:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T18:00|mk2 Miramar (Fuengirola)": "",
@@ -822,40 +774,17 @@
    }
   },
   "cl-gato-sombrero": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T16:10|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-07T18:40|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-08T12:20|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
-    "2026-12-08T16:05|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-08T18:40|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T17:25|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T20:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-10T17:25|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-10T20:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-07T16:45|Kinépolis La Cañada (Marbella)": "2026-12-04T17:58",
-    "2026-12-07T18:00|Kinépolis La Cañada (Marbella)": "2026-12-04T17:58"
+    "2026-12-10T20:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01"
    }
   },
   "cl-hechizo-bienvenidos-hexe": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T15:45|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T16:15|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T16:45|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:45|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T19:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:15|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T12:10|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T12:20|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T15:45|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:15|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T16:45|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T18:45|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T19:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T20:15|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T15:45|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T16:45|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T17:10|Kinépolis La Cañada (Marbella)": "",
@@ -868,6 +797,34 @@
     "2026-12-10T18:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-10T19:45|Kinépolis La Cañada (Marbella)": "",
     "2026-12-10T20:15|mk2 Miramar (Fuengirola)": ""
+   }
+  },
+  "cl-juegos-hambre-amanecer-cosecha": {
+   "last": "2026-12-08T20:30",
+   "shows": {
+    "2026-12-08T21:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-08T22:15|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-08T22:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-08T22:30|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T15:50|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T16:00|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T16:50|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-09T17:30|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-09T19:00|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T19:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T20:40|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-09T21:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T22:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-09T22:30|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T15:50|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T16:00|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T16:50|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-10T17:30|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-10T19:00|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T19:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T20:40|Kinépolis La Cañada (Marbella)": "",
+    "2026-12-10T22:15|mk2 Miramar (Fuengirola)": "",
+    "2026-12-10T22:30|mk2 Miramar (Fuengirola)": ""
    }
   },
   "cl-momonsters-pelicula": {
@@ -898,11 +855,8 @@
    }
   },
   "cl-ruega-nosotras": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T16:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
-    "2026-12-07T22:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
-    "2026-12-08T16:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
     "2026-12-08T22:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
     "2026-12-09T16:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
     "2026-12-09T22:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01",
@@ -911,16 +865,8 @@
    }
   },
   "cl-scrooge-fantasmas-navidad": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T15:40|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T16:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T19:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T19:40|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T12:10|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:50|Kinépolis La Cañada (Marbella)": "",
     "2026-12-09T16:30|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T19:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T20:00|Kinépolis La Cañada (Marbella)": "",
@@ -930,22 +876,15 @@
    }
   },
   "cl-spider-man-brand-new-day": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T19:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T19:00|mk2 Miramar (Fuengirola)": "",
     "2026-12-10T19:00|mk2 Miramar (Fuengirola)": "2026-12-03T10:01"
    }
   },
   "cl-trinidad": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T17:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T19:55|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T22:20|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T17:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:55|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T22:20|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T17:30|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T19:55|mk2 Miramar (Fuengirola)": "",
@@ -956,45 +895,28 @@
    }
   },
   "fw-EDI20261798": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
     "2026-12-29T12:45|mk2 Miramar (Fuengirola)": ""
    }
   },
   "fw-SFN20191100": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T20:45|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-08T16:30|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T17:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-10T17:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01"
    }
   },
   "fw-SFN20211456": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T17:00|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
-    "2026-12-08T20:15|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-09T20:45|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01",
     "2026-12-10T20:45|Kinépolis La Cañada (Marbella)": "2026-12-03T10:01"
    }
   },
   "fw-UIP20241718": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
-    "2026-12-07T14:20|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T15:50|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T18:10|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T20:15|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T20:25|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-07T22:30|mk2 Miramar (Fuengirola)": "",
-    "2026-12-07T22:55|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T15:50|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T16:35|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T18:00|mk2 Miramar (Fuengirola)": "",
-    "2026-12-08T19:25|Kinépolis La Cañada (Marbella)": "",
-    "2026-12-08T20:15|mk2 Miramar (Fuengirola)": "",
     "2026-12-08T21:45|Kinépolis La Cañada (Marbella)": "",
     "2026-12-08T22:30|mk2 Miramar (Fuengirola)": "",
     "2026-12-09T15:50|mk2 Miramar (Fuengirola)": "",
@@ -1026,19 +948,19 @@
    }
   },
   "mk-el-bazar-de-las-sorpresas": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
     "2026-12-15T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-fargo": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
     "2026-12-10T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-gremlins": {
-   "last": "2026-12-07T14:20",
+   "last": "2026-12-08T20:30",
    "shows": {
     "2026-12-17T20:00|mk2 Miramar (Fuengirola)": ""
    }
@@ -1057,12 +979,11 @@
    "film": "cl-bola-negra",
    "at": "2026-12-05T12:55",
    "before": 4,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "mk2 Miramar (Fuengirola)"
    ],
    "keys": [
-    "2026-12-07T21:30|mk2 Miramar (Fuengirola)",
     "2026-12-08T21:30|mk2 Miramar (Fuengirola)",
     "2026-12-09T21:30|mk2 Miramar (Fuengirola)",
     "2026-12-10T21:30|mk2 Miramar (Fuengirola)"
@@ -1075,17 +996,34 @@
    "at": "2026-12-05T00:00"
   },
   {
+   "id": "leaving|fw-SFN20211456|2026-12-05T00:00",
+   "type": "leaving",
+   "film": "fw-SFN20211456",
+   "at": "2026-12-05T00:00"
+  },
+  {
+   "id": "leaving|fw-SFN20191100|2026-12-05T00:00",
+   "type": "leaving",
+   "film": "fw-SFN20191100",
+   "at": "2026-12-05T00:00"
+  },
+  {
+   "id": "leaving|cl-spider-man-brand-new-day|2026-12-05T00:00",
+   "type": "leaving",
+   "film": "cl-spider-man-brand-new-day",
+   "at": "2026-12-05T00:00"
+  },
+  {
    "id": "showings|cl-corazon-bestia|2026-12-04T17:58",
    "type": "showings",
    "film": "cl-corazon-bestia",
    "at": "2026-12-04T17:58",
    "before": 4,
-   "n": 2,
+   "n": 1,
    "cinemas": [
     "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T22:15|Kinépolis La Cañada (Marbella)",
     "2026-12-08T22:15|Kinépolis La Cañada (Marbella)"
    ]
   },
@@ -1101,13 +1039,11 @@
    "film": "fw-SFN20211456",
    "at": "2026-12-03T10:01",
    "before": 3,
-   "n": 4,
+   "n": 2,
    "cinemas": [
     "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T17:00|Kinépolis La Cañada (Marbella)",
-    "2026-12-08T20:15|Kinépolis La Cañada (Marbella)",
     "2026-12-09T20:45|Kinépolis La Cañada (Marbella)",
     "2026-12-10T20:45|Kinépolis La Cañada (Marbella)"
    ]
@@ -1118,13 +1054,11 @@
    "film": "fw-SFN20191100",
    "at": "2026-12-03T10:01",
    "before": 3,
-   "n": 4,
+   "n": 2,
    "cinemas": [
     "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T20:45|Kinépolis La Cañada (Marbella)",
-    "2026-12-08T16:30|Kinépolis La Cañada (Marbella)",
     "2026-12-09T17:00|Kinépolis La Cañada (Marbella)",
     "2026-12-10T17:00|Kinépolis La Cañada (Marbella)"
    ]
@@ -1149,14 +1083,11 @@
    "film": "cl-ruega-nosotras",
    "at": "2026-12-03T10:01",
    "before": 3,
-   "n": 8,
+   "n": 5,
    "cinemas": [
     "mk2 Miramar (Fuengirola)"
    ],
    "keys": [
-    "2026-12-07T16:00|mk2 Miramar (Fuengirola)",
-    "2026-12-07T22:00|mk2 Miramar (Fuengirola)",
-    "2026-12-08T16:00|mk2 Miramar (Fuengirola)",
     "2026-12-08T22:00|mk2 Miramar (Fuengirola)",
     "2026-12-09T16:00|mk2 Miramar (Fuengirola)",
     "2026-12-09T22:00|mk2 Miramar (Fuengirola)",
@@ -1184,17 +1115,11 @@
    "film": "cl-gato-sombrero",
    "at": "2026-12-03T10:01",
    "before": 4,
-   "n": 9,
+   "n": 4,
    "cinemas": [
-    "Kinépolis La Cañada (Marbella)",
-    "mk2 Miramar (Fuengirola)"
+    "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T16:10|Kinépolis La Cañada (Marbella)",
-    "2026-12-07T18:40|Kinépolis La Cañada (Marbella)",
-    "2026-12-08T12:20|mk2 Miramar (Fuengirola)",
-    "2026-12-08T16:05|Kinépolis La Cañada (Marbella)",
-    "2026-12-08T18:40|Kinépolis La Cañada (Marbella)",
     "2026-12-09T17:25|Kinépolis La Cañada (Marbella)",
     "2026-12-09T20:00|Kinépolis La Cañada (Marbella)",
     "2026-12-10T17:25|Kinépolis La Cañada (Marbella)",
@@ -1207,12 +1132,11 @@
    "film": "cl-corazon-bestia",
    "at": "2026-12-03T10:01",
    "before": 1,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T22:10|Kinépolis La Cañada (Marbella)",
     "2026-12-08T22:20|Kinépolis La Cañada (Marbella)",
     "2026-12-09T22:30|Kinépolis La Cañada (Marbella)",
     "2026-12-10T22:30|Kinépolis La Cañada (Marbella)"
@@ -1261,12 +1185,11 @@
    "film": "cl-bola-negra",
    "at": "2026-12-03T10:01",
    "before": 0,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "Kinépolis La Cañada (Marbella)"
    ],
    "keys": [
-    "2026-12-07T21:10|Kinépolis La Cañada (Marbella)",
     "2026-12-08T21:10|Kinépolis La Cañada (Marbella)",
     "2026-12-09T21:20|Kinépolis La Cañada (Marbella)",
     "2026-12-10T21:20|Kinépolis La Cañada (Marbella)"

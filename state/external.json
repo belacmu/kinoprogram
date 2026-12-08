@@ -201,6 +201,12 @@
 "tv": 3,
 "source": "moviescout"
 },
+"cc-kotu-event": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3
+},
 "cc-maatrubhumi-2026": {
 "imdb": "tt27610832",
 "imdbAll": [
@@ -495,7 +501,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-30"
+"checked": "2026-12-08"
 },
 "cl-bazar-sorpresas": {
 "tmdbChecked": "2026-11-17",
@@ -684,16 +690,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"cl-momonsters-pelicula-navidad": {
-"v": 4,
-"checked": "2026-12-06",
-"tmdbChecked": "2026-12-06",
-"tv": 3,
-"tmdb": 1855050,
-"lang": "es",
-"imdb": null,
-"en": null
-},
 "cl-noche-paz-2": {
 "v": 4,
 "checked": "2026-12-03",
@@ -703,17 +699,6 @@
 "lang": "en",
 "imdb": "tt32432428",
 "en": "Violent Night 2",
-"enFrom": "tmdb"
-},
-"cl-ratones-ataque-operacion-navidad": {
-"v": 4,
-"checked": "2026-11-11",
-"tmdbChecked": "2026-11-11",
-"tv": 2,
-"tmdb": 1427833,
-"lang": "no",
-"imdb": "tt35727399",
-"en": "A Mouse Hunt for Christmas",
 "enFrom": "tmdb"
 },
 "cl-ruega-nosotras": {
@@ -921,12 +906,6 @@
 "tv": 3,
 "tmdb": 10728,
 "lang": "de"
-},
-"cm-fra-nrk-arkivet-julekalender-spesial": {
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-06"
 },
 "cm-fullmanenetter": {
 "tmdbChecked": "2026-10-01",
@@ -1325,6 +1304,22 @@
 "en": "Two Cuckolds Go Swimming",
 "enFrom": "tmdb"
 },
+"db-yellow-letters": {
+"imdb": "tt32888226",
+"imdbAll": [
+"tt32888226"
+],
+"lb": "yellow-letters",
+"rt": "m/yellow_letters",
+"mc": "movie/yellow-letters",
+"en": "Yellow Letters",
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1315657,
+"lang": "tr"
+},
 "db-you-can-see-everything": {
 "imdb": "tt45368240",
 "tmdb": 1765072,
@@ -1336,6 +1331,22 @@
 "tmdbChecked": "2026-12-02",
 "tv": 3,
 "source": "moviescout"
+},
+"db-zi": {
+"imdb": "tt39150111",
+"imdbAll": [
+"tt39150111"
+],
+"lb": "zi-2026",
+"rt": "m/zi",
+"mc": "movie/zi",
+"en": "zi",
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1595346,
+"lang": "en"
 },
 "dm-127862487": {
 "imdb": "tt33077003",
@@ -1699,23 +1710,6 @@
 "tv": 3,
 "tmdb": 1425487,
 "lang": "no",
-"enFrom": "tmdb"
-},
-"fw-EDI20250597": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20250681": {
@@ -2090,22 +2084,6 @@
 "tmdb": 1241574,
 "lang": "ps"
 },
-"fw-EDI20260087": {
-"imdb": "tt35410859",
-"imdbAll": [
-"tt35410859"
-],
-"lb": "fjord-2026",
-"rt": "m/fjord",
-"mc": "movie/fjord",
-"en": "Fjord",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1401459,
-"lang": "ro"
-},
 "fw-EDI20260111": {
 "v": 4,
 "checked": "2026-11-26",
@@ -2271,6 +2249,23 @@
 "imdb": null,
 "en": null
 },
+"fw-EDI20260552": {
+"imdb": "tt32261958",
+"imdbAll": [
+"tt32261958"
+],
+"lb": "verity-2026",
+"rt": "m/verity",
+"mc": "movie/verity",
+"en": "Verity",
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1283515,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-EDI20260560": {
 "tmdbChecked": "2026-12-03",
 "tv": 3,
@@ -2410,22 +2405,6 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
-},
-"fw-EDI20260632": {
-"imdb": "tt39368552",
-"imdbAll": [
-"tt39368552"
-],
-"lb": "siri-hustvedt-dance-around-the-self",
-"rt": null,
-"mc": null,
-"en": "Siri Hustvedt – Dance Around the Self",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1616153,
-"enFrom": "tmdb"
 },
 "fw-EDI20260645": {
 "tmdbChecked": "2026-10-01",
@@ -2776,6 +2755,17 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20260975": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1781923,
+"lang": "sv",
+"imdb": "tt43714599",
+"en": "Little Ghost Laban Goes on Pranking",
+"enFrom": "tmdb"
 },
 "fw-EDI20261033": {
 "imdb": "tt39382808",
@@ -3145,6 +3135,17 @@
 "en": "Lords of War",
 "enFrom": "tmdb"
 },
+"fw-EDI20261493": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1301248,
+"lang": "tr",
+"imdb": "tt43350807",
+"en": "Between 2 Families",
+"enFrom": "tmdb"
+},
 "fw-EDI20261496": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -3265,6 +3266,12 @@
 "tv": 2,
 "tmdb": 15916,
 "lang": "ja"
+},
+"fw-EDI20261593": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3
 },
 "fw-EDI20261614": {
 "tmdbChecked": "2026-12-03",
@@ -3553,6 +3560,22 @@
 "tmdb": 1475768,
 "lang": "hi"
 },
+"fw-EDI20261848": {
+"imdb": "tt38840418",
+"imdbAll": [
+"tt38840418"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Eetha",
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1489396,
+"lang": "hi"
+},
 "fw-EDI20261851": {
 "imdb": "tt35638092",
 "imdbAll": [
@@ -3698,6 +3721,17 @@
 "tmdbChecked": "2026-12-04",
 "tv": 3
 },
+"fw-EDI20261899": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1840554,
+"lang": "lt",
+"imdb": "tt52569906",
+"en": "Dad",
+"enFrom": "tmdb"
+},
 "fw-EUR20000181": {
 "imdb": "tt0268509",
 "imdbAll": [
@@ -3731,12 +3765,6 @@
 "tmdb": 818621,
 "lang": "ru",
 "enFrom": "tmdb"
-},
-"fw-KUL20182847": {
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-06"
 },
 "fw-KUL20260648": {
 "tmdbChecked": "2026-12-03",
@@ -3849,6 +3877,16 @@
 "imdb": "tt43705006",
 "en": "No Paradise If You Are Killed by a Woman",
 "enFrom": "tmdb"
+},
+"fw-NFD20240431": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1565742,
+"lang": "no",
+"imdb": "tt38792356",
+"en": null
 },
 "fw-NOR20230617": {
 "imdb": "tt35727399",
@@ -4767,7 +4805,7 @@
 "tmdbChecked": "2026-12-03",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-30"
+"checked": "2026-12-08"
 },
 "mk-bts-world-tour-arirang-in-jakarta": {
 "tmdbChecked": "2026-12-03",
