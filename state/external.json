@@ -865,6 +865,12 @@
 "imdb": "tt37063545",
 "en": null
 },
+"cl-vacaciones-the-holiday": {
+"v": 4,
+"checked": "2026-12-10",
+"tmdbChecked": "2026-12-10",
+"tv": 3
+},
 "cl-vengadores-doomsday": {
 "tmdbChecked": "2026-11-17",
 "tv": 3,
@@ -968,16 +974,6 @@
 "lb": "die-hard-2",
 "rt": "m/die_hard_2_1990",
 "mc": "movie/die-hard-2",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-en-fremmed-flytter-inn": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 470415,
-"imdb": "tt7290748",
-"en": "The Stranger",
-"enFrom": "tmdb",
 "v": 4,
 "checked": "2026-10-03"
 },
@@ -1097,23 +1093,6 @@
 "tv": 3,
 "tmdb": 1736496,
 "lang": "ro"
-},
-"cm-idiotene": {
-"imdb": "tt0154421",
-"imdbAll": [
-"tt0154421"
-],
-"lb": "the-idiots",
-"rt": "m/the-idiots",
-"mc": "movie/the-idiots",
-"en": "The Idiots",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 452,
-"lang": "da",
-"enFrom": "tmdb"
 },
 "cm-its-a-wonderful-life": {
 "imdb": "tt0038650",
@@ -1314,21 +1293,6 @@
 "lang": "no",
 "enFrom": "tmdb"
 },
-"cm-tillitsmannen": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 973513,
-"imdb": "tt0261355",
-"en": null,
-"imdbAll": [
-"tt0261355"
-],
-"lb": "tillitsmannen",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-white-paradise": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -1508,22 +1472,6 @@
 "lang": "fr",
 "enFrom": "tmdb"
 },
-"dm-1609958980": {
-"imdb": "tt39368552",
-"imdbAll": [
-"tt39368552"
-],
-"lb": "siri-hustvedt-dance-around-the-self",
-"rt": null,
-"mc": null,
-"en": "Siri Hustvedt – Dance Around the Self",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1616153,
-"enFrom": "tmdb"
-},
 "dm-1784103087": {
 "imdb": "tt21054736",
 "imdbAll": [
@@ -1542,16 +1490,16 @@
 "enFrom": "tmdb"
 },
 "dm-412960582": {
-"tmdbChecked": "2026-12-02",
+"tmdbChecked": "2026-12-10",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-02"
+"checked": "2026-12-10"
 },
 "dm-682784556": {
-"tmdbChecked": "2026-12-02",
+"tmdbChecked": "2026-12-10",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-02"
+"checked": "2026-12-10"
 },
 "ev-dancing-on-the-elephant": {
 "tmdbChecked": "2026-12-09",
@@ -2696,10 +2644,15 @@
 "checked": "2026-10-03"
 },
 "fw-EDI20260848": {
-"tmdbChecked": "2026-12-02",
+"tmdbChecked": "2026-12-10",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-02"
+"checked": "2026-12-10",
+"tmdb": 1287520,
+"lang": "en",
+"imdb": "tt9219630",
+"en": "November 1963",
+"enFrom": "tmdb"
 },
 "fw-EDI20260849": {
 "imdb": "tt32243339",
@@ -3386,8 +3339,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-09",
-"tmdbChecked": "2026-12-09",
+"checked": "2026-12-10",
+"tmdbChecked": "2026-12-10",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -3436,23 +3389,6 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
-},
-"fw-EDI20261651": {
-"imdb": "tt0075148",
-"imdbAll": [
-"tt0075148"
-],
-"lb": "rocky",
-"rt": "m/1017776-rocky",
-"mc": "movie/rocky",
-"en": "Rocky",
-"v": 4,
-"checked": "2026-12-01",
-"tmdbChecked": "2026-12-01",
-"tv": 3,
-"tmdb": 1366,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "fw-EDI20261654": {
 "tmdbChecked": "2026-11-17",
@@ -3680,12 +3616,6 @@
 "lang": "tr",
 "imdb": null,
 "en": null
-},
-"fw-EDI20261841": {
-"tmdbChecked": "2026-12-04",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-04"
 },
 "fw-EDI20261844": {
 "imdb": "tt27610832",
@@ -4233,23 +4163,6 @@
 "tv": 3,
 "tmdb": 1360718,
 "lang": "sv"
-},
-"fw-SMN20051022": {
-"imdb": "tt0407887",
-"imdbAll": [
-"tt0407887"
-],
-"lb": "the-departed",
-"rt": "m/departed",
-"mc": "movie/the-departed",
-"en": "The Departed",
-"v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
-"tmdb": 1422,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "fw-SMN20060422": {
 "imdb": "tt0482571",
