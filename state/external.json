@@ -1063,8 +1063,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-12",
-"tmdbChecked": "2026-12-12",
+"checked": "2026-12-13",
+"tmdbChecked": "2026-12-13",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -4137,17 +4137,6 @@
 "en": "Lords of War",
 "enFrom": "tmdb"
 },
-"fw-EDI20261493": {
-"v": 4,
-"checked": "2026-12-08",
-"tmdbChecked": "2026-12-08",
-"tv": 3,
-"tmdb": 1301248,
-"lang": "tr",
-"imdb": "tt43350807",
-"en": "Between 2 Families",
-"enFrom": "tmdb"
-},
 "fw-EDI20261496": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -4245,8 +4234,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-12",
-"tmdbChecked": "2026-12-12",
+"checked": "2026-12-13",
+"tmdbChecked": "2026-12-13",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4591,7 +4580,7 @@
 },
 "fw-EDI20261874": {
 "v": 4,
-"checked": "2026-12-05",
+"checked": "2026-12-13",
 "tmdbChecked": "2026-11-27",
 "tv": 3,
 "tmdb": 1046771,
