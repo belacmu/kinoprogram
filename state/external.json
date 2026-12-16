@@ -1071,8 +1071,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -1779,6 +1779,23 @@
 "lang": "sv",
 "enFrom": "tmdb"
 },
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "cm-miracle-on-34th-street": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -2175,17 +2192,6 @@
 "enFrom": "tmdb",
 "v": 4,
 "checked": "2026-10-03"
-},
-"cm-stemple-pass": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3,
-"tmdb": 170884,
-"lang": "en",
-"imdb": "tt2652874",
-"en": "Stemple Pass",
-"enFrom": "tmdb"
 },
 "cm-stop-zemlia": {
 "v": 4,
@@ -3030,13 +3036,13 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20240550": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20240689": {
 "tmdbChecked": "2026-10-25",
@@ -3110,6 +3116,23 @@
 "mc": "movie/children-of-blood-and-bone",
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20250064": {
+"imdb": "tt32916440",
+"imdbAll": [
+"tt32916440"
+],
+"lb": "marty-supreme",
+"rt": "m/marty_supreme",
+"mc": "movie/marty-supreme",
+"en": "Marty Supreme",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1317288,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250084": {
 "tmdbChecked": "2026-12-11",
@@ -3230,28 +3253,11 @@
 "lang": "no",
 "enFrom": "tmdb"
 },
-"fw-EDI20250597": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20250681": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20250728": {
 "tmdbChecked": "2026-10-01",
@@ -3276,13 +3282,13 @@
 "en": "Det nye museet",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20250783": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08",
+"checked": "2026-12-16",
 "tmdb": 1842310,
 "lang": "nb",
 "imdb": null,
@@ -3332,6 +3338,22 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20250867": {
+"imdb": "tt32298285",
+"imdbAll": [
+"tt32298285"
+],
+"lb": "sirat-2025",
+"rt": "m/sirat",
+"mc": "movie/sirat",
+"en": "Sirāt",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1151272,
+"lang": "es"
 },
 "fw-EDI20251018": {
 "tmdbChecked": "2026-10-01",
@@ -3446,13 +3468,30 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
+},
+"fw-EDI20251445": {
+"imdb": "tt33071426",
+"imdbAll": [
+"tt33071426"
+],
+"lb": "the-drama",
+"rt": "m/the_drama",
+"mc": "movie/the-drama",
+"en": "The Drama",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1325734,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251576": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20251646": {
 "tmdbChecked": "2026-10-01",
@@ -3484,6 +3523,22 @@
 "v": 4,
 "checked": "2026-10-04"
 },
+"fw-EDI20251689": {
+"imdb": "tt1527793",
+"imdbAll": [
+"tt1527793"
+],
+"lb": "no-other-choice-2025",
+"rt": "m/no_other_choice",
+"mc": "movie/no-other-choice",
+"en": "No Other Choice",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 639988,
+"lang": "ko"
+},
 "fw-EDI20251703": {
 "v": 4,
 "checked": "2026-12-09",
@@ -3498,7 +3553,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20251759": {
 "tmdbChecked": "2026-10-01",
@@ -3534,7 +3589,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260111": {
 "v": 4,
@@ -3575,7 +3630,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260236": {
 "tmdbChecked": "2026-10-01",
@@ -3680,7 +3735,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08",
+"checked": "2026-12-16",
 "tmdb": 1829496,
 "lang": "nb",
 "imdb": null,
@@ -3690,7 +3745,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260562": {
 "tmdbChecked": "2026-10-01",
@@ -3717,21 +3772,6 @@
 "tmdb": 1309373,
 "enFrom": "tmdb"
 },
-"fw-EDI20260564": {
-"imdb": "tt25399154",
-"imdbAll": [
-"tt25399154"
-],
-"lb": "rose-2026",
-"rt": "m/rose_2026",
-"mc": "movie/rose-2026",
-"en": null,
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1176962
-},
 "fw-EDI20260565": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -3754,7 +3794,7 @@
 "imdb": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260574": {
 "tmdbChecked": "2026-10-01",
@@ -3871,7 +3911,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260755": {
 "tmdbChecked": "2026-12-11",
@@ -3928,13 +3968,30 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260840": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-14"
+},
+"fw-EDI20260846": {
+"imdb": "tt2056785",
+"imdbAll": [
+"tt2056785"
+],
+"lb": "wildwood-1",
+"rt": "m/wildwood",
+"mc": "movie/wildwood",
+"en": "Wildwood",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 791523,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260848": {
 "tmdbChecked": "2026-12-10",
@@ -4098,7 +4155,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20260961": {
 "tmdbChecked": "2026-10-01",
@@ -4311,6 +4368,23 @@
 "v": 4,
 "checked": "2026-10-05"
 },
+"fw-EDI20261192": {
+"imdb": "tt0066993",
+"imdbAll": [
+"tt0066993"
+],
+"lb": "the-devils",
+"rt": "m/the_devils",
+"mc": "movie/the-devils",
+"en": "The Devils",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 31767,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-EDI20261219": {
 "v": 4,
 "checked": "2026-11-10",
@@ -4445,22 +4519,6 @@
 "v": 4,
 "checked": "2026-10-05"
 },
-"fw-EDI20261469": {
-"imdb": "tt0811080",
-"imdbAll": [
-"tt0811080"
-],
-"lb": "speed-racer",
-"rt": "m/speed_racer",
-"mc": "movie/speed-racer",
-"en": "Speed Racer",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 7459,
-"enFrom": "tmdb"
-},
 "fw-EDI20261481": {
 "imdb": "tt34206385",
 "imdbAll": [
@@ -4562,7 +4620,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20261525": {
 "v": 4,
@@ -4610,8 +4668,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4644,7 +4702,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-EDI20261615": {
 "tmdbChecked": "2026-10-02",
@@ -4692,40 +4750,6 @@
 "tmdbChecked": "2026-10-19",
 "tv": 2,
 "tmdb": 1520592,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261707": {
-"imdb": "tt37281055",
-"imdbAll": [
-"tt37281055"
-],
-"lb": "buddy-2026",
-"rt": "m/buddy_2026",
-"mc": "movie/buddy-2026",
-"en": "Buddy",
-"v": 4,
-"checked": "2026-10-19",
-"tmdbChecked": "2026-10-19",
-"tv": 2,
-"tmdb": 1514026,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261746": {
-"imdb": "tt18270542",
-"imdbAll": [
-"tt18270542"
-],
-"lb": "ray-gunn",
-"rt": "m/ray_gunn",
-"mc": null,
-"en": "Ray Gunn",
-"v": 4,
-"checked": "2026-10-26",
-"tmdbChecked": "2026-10-26",
-"tv": 2,
-"tmdb": 940009,
 "lang": "en",
 "enFrom": "tmdb"
 },
@@ -5224,46 +5248,46 @@
 "checked": "2026-12-09"
 },
 "fw-KUL20260943": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-KUL20260944": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-KUL20260945": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-KUL20260946": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-KUL20260947": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-KUL20260948": {
-"tmdbChecked": "2026-12-08",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-LIV20200059": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-MER20240096": {
 "imdb": "tt37496603",
@@ -5284,13 +5308,13 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-MMF20210053": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-MMF20220064": {
 "v": 4,
@@ -5360,7 +5384,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-NOR20240691": {
 "checked": "2026-10-03",
@@ -5372,6 +5396,23 @@
 "en": "Santa's Workshop",
 "enFrom": "tmdb",
 "v": 4
+},
+"fw-NOR20240704": {
+"imdb": "tt27714581",
+"imdbAll": [
+"tt27714581"
+],
+"lb": "sentimental-value-2025",
+"rt": "m/sentimental_value",
+"mc": "movie/sentimental-value",
+"en": "Sentimental Value",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1124566,
+"lang": "no",
+"enFrom": "tmdb"
 },
 "fw-NOR20240710": {
 "tmdbChecked": "2026-10-01",
@@ -5417,7 +5458,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-SBX20040038": {
 "tmdbChecked": "2026-10-01",
@@ -5466,23 +5507,6 @@
 "tv": 2,
 "tmdb": 1798442,
 "lang": "en"
-},
-"fw-SFN20211456": {
-"imdb": "tt15239678",
-"imdbAll": [
-"tt15239678"
-],
-"lb": "dune-part-two",
-"rt": "m/dune_part_two",
-"mc": "movie/dune-part-two",
-"en": "Dune: Part Two",
-"v": 4,
-"checked": "2026-10-05",
-"tmdbChecked": "2026-10-05",
-"tv": 2,
-"tmdb": 693134,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "fw-SFN20221545": {
 "tmdbChecked": "2026-10-01",
@@ -5562,7 +5586,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "fw-UIP20180900": {
 "imdb": "tt2906216",
@@ -5581,6 +5605,23 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
+"fw-UIP20191108": {
+"imdb": "tt7984734",
+"imdbAll": [
+"tt7984734"
+],
+"lb": "the-lighthouse-2019",
+"rt": "m/the_lighthouse_2019",
+"mc": "movie/the-lighthouse-2019",
+"en": "The Lighthouse",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 503919,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-UIP20221468": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -5595,6 +5636,23 @@
 "mc": "movie/shrek-5",
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-UIP20241680": {
+"imdb": "tt33764258",
+"imdbAll": [
+"tt33764258"
+],
+"lb": "the-odyssey-2026",
+"rt": "m/the_odyssey_2026",
+"mc": "movie/the-odyssey-2026",
+"en": "The Odyssey",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1368337,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-UIP20241718": {
 "tmdbChecked": "2026-10-01",
@@ -5716,7 +5774,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-08"
+"checked": "2026-12-16"
 },
 "https-moviescout-ca-movies-10002913": {
 "tmdbChecked": "2026-12-15",
