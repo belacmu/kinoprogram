@@ -1072,8 +1072,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -2017,10 +2017,10 @@
 "enFrom": "tmdb"
 },
 "cm-prosjekter-25-26-filip-kaloudis-gustav-thiis-evensen": {
+"tmdbChecked": "2026-12-17",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-09",
-"tmdbChecked": "2026-12-09",
-"tv": 3
+"checked": "2026-12-17"
 },
 "cm-pusher-ii": {
 "imdb": "tt0396184",
@@ -3596,7 +3596,7 @@
 },
 "fw-EDI20251703": {
 "v": 4,
-"checked": "2026-12-09",
+"checked": "2026-12-17",
 "tmdbChecked": "2026-10-30",
 "tv": 2,
 "tmdb": 1751226,
@@ -4690,8 +4690,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4900,7 +4900,7 @@
 },
 "fw-EDI20261853": {
 "v": 4,
-"checked": "2026-12-09",
+"checked": "2026-12-17",
 "tmdbChecked": "2026-11-23",
 "tv": 3,
 "tmdb": 1821892,
@@ -5249,6 +5249,26 @@
 "imdb": null,
 "en": null
 },
+"fw-EDI20261950": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1873086,
+"lang": "lt",
+"imdb": null,
+"en": null
+},
+"fw-EDI20261951": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1873102,
+"lang": "lt",
+"imdb": null,
+"en": null
+},
 "fw-EUR20000181": {
 "imdb": "tt0268509",
 "imdbAll": [
@@ -5287,7 +5307,7 @@
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-09"
+"checked": "2026-12-17"
 },
 "fw-KUL20260943": {
 "tmdbChecked": "2026-12-16",
@@ -5606,23 +5626,6 @@
 "mc": "movie/fanny-and-alexander",
 "v": 4,
 "checked": "2026-10-03"
-},
-"fw-UAV20202652": {
-"imdb": "tt0075686",
-"imdbAll": [
-"tt0075686"
-],
-"lb": "annie-hall",
-"rt": "m/annie_hall",
-"mc": "movie/annie-hall-1977",
-"en": "Annie Hall",
-"v": 4,
-"checked": "2026-11-26",
-"tmdbChecked": "2026-11-26",
-"tv": 3,
-"tmdb": 703,
-"lang": "en",
-"enFrom": "tmdb"
 },
 "fw-UAV20237568": {
 "tmdbChecked": "2026-12-11",
