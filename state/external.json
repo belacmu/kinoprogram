@@ -425,12 +425,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"cl-christmas-in-versailles-sonya-yoncheva-26-27": {
-"tmdbChecked": "2026-12-12",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-12"
-},
 "cl-club-kid": {
 "v": 4,
 "checked": "2026-11-24",
@@ -441,22 +435,6 @@
 "imdb": "tt38058097",
 "en": "Club Kid",
 "enFrom": "tmdb"
-},
-"cl-desposados": {
-"imdb": "tt39627892",
-"imdbAll": [
-"tt39627892"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-12-11",
-"tmdbChecked": "2026-12-11",
-"tv": 3,
-"tmdb": 1648071,
-"lang": "es"
 },
 "cl-dune-parte-tres": {
 "tmdbChecked": "2026-11-17",
@@ -484,17 +462,6 @@
 "tv": 2,
 "tmdb": 1117898,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"cl-gremlins": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 927,
-"lang": "en",
-"imdb": "tt0087363",
-"en": "Gremlins",
 "enFrom": "tmdb"
 },
 "cl-hechizo-bienvenidos-hexe": {
@@ -529,6 +496,17 @@
 "tv": 2,
 "tmdb": 1300968,
 "lang": "en",
+"enFrom": "tmdb"
+},
+"cl-jumanji-mundo-abierto": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1260649,
+"lang": "en",
+"imdb": "tt26735127",
+"en": "Jumanji: Open World",
 "enFrom": "tmdb"
 },
 "cl-puedes-verlo-todo": {
@@ -1638,6 +1616,23 @@
 "lang": "sv",
 "enFrom": "tmdb"
 },
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "cm-miracle-on-34th-street": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -2724,6 +2719,24 @@
 "v": 4,
 "checked": "2026-12-11",
 "tmdbChecked": "2026-12-11",
+"tv": 3
+},
+"dm-2681277605": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3
+},
+"dm-2844208950": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3
+},
+"dm-3107866130": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
 "tv": 3
 },
 "dm-3448715013": {
@@ -5107,12 +5120,6 @@
 "lang": "ru",
 "enFrom": "tmdb"
 },
-"fw-KUL20260648": {
-"tmdbChecked": "2026-12-11",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-17"
-},
 "fw-KUL20260943": {
 "tmdbChecked": "2026-12-16",
 "tv": 3,
@@ -5578,23 +5585,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-WAB20240262": {
-"imdb": "tt34890576",
-"imdbAll": [
-"tt34890576"
-],
-"lb": "clayface",
-"rt": "m/clayface",
-"mc": null,
-"en": "Clayface",
-"v": 4,
-"checked": "2026-10-12",
-"tmdbChecked": "2026-10-12",
-"tv": 2,
-"tmdb": 1400940,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-WAB20240277": {
 "imdb": "tt32561550",
 "imdbAll": [
@@ -5973,51 +5963,6 @@
 "lang": "en",
 "imdb": "tt31378509",
 "en": "Dune: Part Three",
-"enFrom": "tmdb"
-},
-"mk-gremlins": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 927,
-"lang": "en",
-"imdb": "tt0087363",
-"en": "Gremlins",
-"enFrom": "tmdb"
-},
-"mk-hechizo-bienvenidos-a-hexe2": {
-"imdb": "tt38077943",
-"imdbAll": [
-"tt38077943"
-],
-"lb": "hexed-2026",
-"rt": "m/hexed_2026",
-"mc": "movie/hexed",
-"en": "Hexed",
-"v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
-"tmdb": 1538497,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"mk-los-juegos-del-hambre-amanecer-en-la-cosecha": {
-"imdb": "tt32558705",
-"imdbAll": [
-"tt32558705"
-],
-"lb": "the-hunger-games-sunrise-on-the-reaping",
-"rt": "m/the_hunger_games_sunrise_on_the_reaping",
-"mc": "movie/the-hunger-games-sunrise-on-the-reaping",
-"en": "The Hunger Games: Sunrise on the Reaping",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1300968,
-"lang": "en",
 "enFrom": "tmdb"
 },
 "mk-vengadores-doomsday4": {
