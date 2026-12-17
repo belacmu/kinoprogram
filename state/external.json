@@ -483,16 +483,6 @@
 "imdb": "tt50488328",
 "en": null
 },
-"cl-burundanga": {
-"v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"tmdb": 1498050,
-"lang": "ca",
-"imdb": "tt38999949",
-"en": null
-},
 "cl-charlie-superperro": {
 "imdb": "tt29612071",
 "imdbAll": [
@@ -526,17 +516,6 @@
 "imdb": "tt38058097",
 "en": "Club Kid",
 "enFrom": "tmdb"
-},
-"cl-corazon-bestia": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1263337,
-"lang": "en",
-"imdb": "tt7526136",
-"en": "Heart of the Beast",
-"enFrom": "tmdb",
-"v": 4
 },
 "cl-desposados": {
 "imdb": "tt39627892",
@@ -593,16 +572,6 @@
 "en": "Gremlins",
 "enFrom": "tmdb"
 },
-"cl-guru": {
-"v": 4,
-"checked": "2026-12-09",
-"tmdbChecked": "2026-12-09",
-"tv": 3,
-"tmdb": 1259983,
-"lang": "fr",
-"imdb": "tt31777964",
-"en": null
-},
 "cl-hechizo-bienvenidos-hexe": {
 "imdb": "tt38077943",
 "imdbAll": [
@@ -637,17 +606,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"cl-noche-paz-2": {
-"v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"tmdb": 1078446,
-"lang": "en",
-"imdb": "tt32432428",
-"en": "Violent Night 2",
-"enFrom": "tmdb"
-},
 "cl-puedes-verlo-todo": {
 "imdb": "tt45368240",
 "imdbAll": [
@@ -676,43 +634,11 @@
 "en": "A Mouse Hunt for Christmas",
 "enFrom": "tmdb"
 },
-"cl-ruega-nosotras": {
-"v": 4,
-"checked": "2026-11-04",
-"tmdbChecked": "2026-11-04",
-"tv": 2,
-"tmdb": 1522071,
-"lang": "es",
-"imdb": "tt37729109",
-"en": "Pray for Us",
-"enFrom": "tmdb"
-},
 "cl-scrooge-fantasmas-navidad": {
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-11"
-},
-"cl-the-holiday-vacaciones": {
-"v": 4,
-"checked": "2026-12-11",
-"tmdbChecked": "2026-12-11",
-"tv": 3,
-"tmdb": 1581,
-"lang": "en",
-"imdb": "tt0457939",
-"en": "The Holiday",
-"enFrom": "tmdb"
-},
-"cl-trinidad": {
-"v": 4,
-"checked": "2026-12-03",
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"tmdb": 1489182,
-"lang": "es",
-"imdb": "tt37063545",
-"en": null
 },
 "cl-vengadores-doomsday": {
 "tmdbChecked": "2026-11-17",
