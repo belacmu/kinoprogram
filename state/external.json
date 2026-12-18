@@ -1528,21 +1528,6 @@
 "tmdb": 1464885,
 "lang": "uk"
 },
-"cm-min-venninnes-venn": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 64544,
-"imdb": "tt0092550",
-"en": "Boyfriends and Girlfriends",
-"imdbAll": [
-"tt0092550"
-],
-"lb": "boyfriends-and-girlfriends",
-"rt": "m/boyfriends_and_girlfriends",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-mini-zlatan-og-verdens-beste-onkel": {
 "imdb": "tt14922432",
 "imdbAll": [
@@ -1572,21 +1557,6 @@
 "lb": "miracle-on-34th-street",
 "rt": "m/miracle_on_34th_street",
 "mc": "movie/miracle-on-34th-street",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-mongoland": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 71807,
-"imdb": "tt0273833",
-"en": null,
-"imdbAll": [
-"tt0273833"
-],
-"lb": "mongoland",
-"rt": "m/573759462",
-"mc": null,
 "v": 4,
 "checked": "2026-10-03"
 },
