@@ -436,6 +436,12 @@
 "en": "Club Kid",
 "enFrom": "tmdb"
 },
+"cl-concierto-fin-ano-26-27": {
+"v": 4,
+"checked": "2026-12-18",
+"tmdbChecked": "2026-12-18",
+"tv": 3
+},
 "cl-dune-parte-tres": {
 "tmdbChecked": "2026-11-17",
 "tv": 3,
@@ -901,8 +907,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-17",
-"tmdbChecked": "2026-12-17",
+"checked": "2026-12-18",
+"tmdbChecked": "2026-12-18",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -2746,16 +2752,16 @@
 "tv": 3
 },
 "dm-412960582": {
-"tmdbChecked": "2026-12-10",
+"tmdbChecked": "2026-12-18",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-10"
+"checked": "2026-12-18"
 },
 "dm-682784556": {
-"tmdbChecked": "2026-12-10",
+"tmdbChecked": "2026-12-18",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-10"
+"checked": "2026-12-18"
 },
 "ev-dancing-on-the-elephant": {
 "tmdbChecked": "2026-12-17",
@@ -4507,8 +4513,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-17",
-"tmdbChecked": "2026-12-17",
+"checked": "2026-12-18",
+"tmdbChecked": "2026-12-18",
 "tv": 3,
 "conflict": [
 "tt1764551",
