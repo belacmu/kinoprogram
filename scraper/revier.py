@@ -1,4 +1,11 @@
-"""Revier Film Club (Revier hotel, Kongens gate 5, Oslo): free screenings every Wednesday and Friday at 18:00.
+"""Revier Film Club (Revier hotel, Kongens gate 5, Oslo): free screenings every Wednesday and Friday at 18:00, plus matinées.
+
+Since late 2026 the program is members-only: https://filmklubb.revier.no serves it as JSON from /api/filmklubb-program, but
+only to a browser holding the session cookie from the emailed sign-in link. With REVIER_COOKIE set (the whole Cookie header
+value, e.g. "name=value"; a GitHub secret in CI) that is what is read. A missing-or-expired cookie (401) raises, so the build
+reports Revier as failed. This is the maintainer's own membership, for their personal copy of the program. One request per run.
+
+Without REVIER_COOKIE it falls back to Eventbrite, where the schedule used to live (it now lists no events):
 
 The schedule lives only on Eventbrite, one event per screening, named "Title (year, 1t 40m)", with the director as the
 summary ("Regi: …"). Read through Eventbrite's API (a private token in EVENTBRITE_TOKEN): one request for all upcoming
@@ -22,6 +29,8 @@ ORGANIZER_ID = "117564493841"
 ORGANIZER = f"https://www.eventbrite.com/o/revier-{ORGANIZER_ID}"
 API = "https://www.eventbriteapi.com/v3"
 CINEMA = "Revier Film Club"
+SITE = "https://filmklubb.revier.no/"
+MEMBERS_API = SITE + "api/filmklubb-program"
 STATUS = {"sold_out": "Fully booked", "sales_ended": "Booking closed", "unavailable": "Not available"}
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
@@ -152,7 +161,7 @@ def fetch_pages(now):
     return list(films.values())
 
 
-def fetch_all(now):
+def fetch_eventbrite(now):
     token = os.environ.get("EVENTBRITE_TOKEN")
     if not token:
         print("  ! Revier: no EVENTBRITE_TOKEN, reading the public pages instead", file=sys.stderr)
@@ -167,6 +176,56 @@ def fetch_all(now):
             body = ""
         print(f"  ! Revier: Eventbrite API {e.code}: {body}; reading the public pages instead", file=sys.stderr)
         return fetch_pages(now)
+
+
+def fetch_program(cookie):
+    try:
+        raw = get(MEMBERS_API, headers={"Cookie": cookie, "Accept": "application/json"})
+    except urllib.error.HTTPError as e:
+        if e.code == 401:
+            raise RuntimeError("the REVIER_COOKIE session has expired: sign in at filmklubb.revier.no again and update the secret") from e
+        raise
+    data = json.loads(raw)
+    if data.get("status") != "ok" or not isinstance(data.get("filmer"), list):
+        raise RuntimeError(f"unexpected program response (status {data.get('status')!r})")
+    return data["filmer"]
+
+
+def fetch_members(now, cookie):
+    films = {}
+    for e in fetch_program(cookie):
+        matinee = bool(e.get("matine"))
+        title = re.sub(r"\s*\(matin[ée]e?\)\s*$", "", (e.get("tittel") or "").strip(), flags=re.I)
+        if not title or not e.get("tidspunkt"):
+            continue
+        year = str(e.get("aar") or "")
+        # The poster URLs are signed S3 links that expire after an hour, so they're left out; TMDB supplies posters.
+        f = films.get((title.lower(), year))
+        if not f:
+            f = films[(title.lower(), year)] = film(
+                title=title, year=year, runtime=int(e.get("lengde") or 0), director=e.get("regi") or "",
+                blurb=e.get("tekst") or "", links=[{"label": "Revier", "url": SITE}],
+            )
+        tickets = e.get("billetter") or {}
+        free = tickets.get("ledige")
+        full = free is not None and free <= 0
+        note = "Free, members only"
+        if matinee:
+            note += " · matinée"
+        if e.get("tema"):
+            note += f" · {e['tema']}"
+        f["shows"].append({
+            "t": e["tidspunkt"][:16], "cinema": CINEMA, "screen": "",
+            "tags": [], "note": note, "ticket": "" if full else SITE,
+            "status": "Fully booked" if full else "", "dub": False, "en": False,
+        })
+    return list(films.values())
+
+
+def fetch_all(now):
+    """The members-only program when REVIER_COOKIE is set (Eventbrite no longer lists the screenings); otherwise Eventbrite."""
+    cookie = os.environ.get("REVIER_COOKIE", "").strip()
+    return fetch_members(now, cookie) if cookie else fetch_eventbrite(now)
 
 
 if __name__ == "__main__":
