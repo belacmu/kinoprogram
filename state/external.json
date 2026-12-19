@@ -1041,21 +1041,6 @@
 "tmdb": 126319,
 "lang": "fr"
 },
-"cm-eyes-wide-shut": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 345,
-"imdb": "tt0120663",
-"en": "Eyes Wide Shut",
-"imdbAll": [
-"tt0120663"
-],
-"lb": "eyes-wide-shut",
-"rt": "m/eyes_wide_shut",
-"mc": "movie/eyes-wide-shut",
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-f-for-fake": {
 "imdb": "tt0072962",
 "imdbAll": [
@@ -1545,6 +1530,23 @@
 "lang": "sv",
 "enFrom": "tmdb"
 },
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2026-12-19",
+"tmdbChecked": "2026-12-19",
+"tv": 3,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "cm-miracle-on-34th-street": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -1919,16 +1921,6 @@
 "tmdb": 2270,
 "lang": "en",
 "enFrom": "tmdb"
-},
-"cm-stargate-en-julefortelling": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1173147,
-"imdb": "tt29010529",
-"en": "Brightly Shining",
-"enFrom": "tmdb",
-"v": 4,
-"checked": "2026-10-03"
 },
 "cm-stop-zemlia": {
 "v": 4,
@@ -3974,21 +3966,6 @@
 "mc": "movie/club-kid",
 "v": 4,
 "checked": "2026-10-05"
-},
-"fw-EDI20261145": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1058424,
-"imdb": "tt27369017",
-"en": "Hope",
-"imdbAll": [
-"tt27369017"
-],
-"lb": "hope-2026",
-"rt": "m/hope_2026",
-"mc": "movie/hope-2026",
-"v": 4,
-"checked": "2026-10-04"
 },
 "fw-EDI20261164": {
 "v": 4,
