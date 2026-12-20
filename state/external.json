@@ -948,23 +948,6 @@
 "lang": "no",
 "enFrom": "tmdb"
 },
-"cm-death-becomes-her": {
-"imdb": "tt0104070",
-"imdbAll": [
-"tt0104070"
-],
-"lb": "death-becomes-her",
-"rt": "m/death_becomes_her",
-"mc": "movie/death-becomes-her",
-"en": "Death Becomes Her",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 9374,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "cm-decay": {
 "imdb": "tt0105220",
 "imdbAll": [
@@ -1143,21 +1126,6 @@
 "tmdb": 438699,
 "lang": "no"
 },
-"cm-fullmanenetter": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 27102,
-"imdb": "tt0087821",
-"en": "Full Moon in Paris",
-"imdbAll": [
-"tt0087821"
-],
-"lb": "full-moon-in-paris",
-"rt": "m/full_moon_in_paris",
-"mc": "movie/full-moon-in-paris",
-"v": 4,
-"checked": "2026-10-03"
-},
 "cm-giganten-2005": {
 "imdb": "tt0475965",
 "imdbAll": [
@@ -1325,22 +1293,6 @@
 "tv": 3,
 "tmdb": 947493,
 "lang": "fr"
-},
-"cm-its-a-wonderful-life": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1585,
-"enFrom": "tmdb"
 },
 "cm-kjaere-jeg-krympet-barna": {
 "imdb": "tt0097523",
@@ -1536,20 +1488,22 @@
 "lang": "sv",
 "enFrom": "tmdb"
 },
-"cm-miracle-on-34th-street": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 11881,
-"imdb": "tt0039628",
-"en": "Miracle on 34th Street",
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
 "imdbAll": [
-"tt0039628"
+"tt0093543"
 ],
-"lb": "miracle-on-34th-street",
-"rt": "m/miracle_on_34th_street",
-"mc": "movie/miracle-on-34th-street",
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
 "v": 4,
-"checked": "2026-10-03"
+"checked": "2026-12-20",
+"tmdbChecked": "2026-12-20",
+"tv": 3,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "cm-monty-pythons-the-meaning-of-life": {
 "imdb": "tt0085959",
