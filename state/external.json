@@ -866,8 +866,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-20",
-"tmdbChecked": "2026-12-20",
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -4193,8 +4193,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-20",
-"tmdbChecked": "2026-12-20",
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4473,7 +4473,7 @@
 },
 "fw-EDI20261874": {
 "v": 4,
-"checked": "2026-12-13",
+"checked": "2026-12-21",
 "tmdbChecked": "2026-11-27",
 "tv": 3,
 "tmdb": 1046771,
@@ -4510,8 +4510,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-20",
-"tmdbChecked": "2026-12-20",
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
 "tv": 3,
 "conflict": [
 "tt38708063",
