@@ -838,8 +838,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-22",
-"tmdbChecked": "2026-12-22",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -1817,16 +1817,16 @@
 "en": null
 },
 "cm-stories-of-losses-delayed-i": {
+"tmdbChecked": "2026-12-23",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
-"tv": 3
+"checked": "2026-12-23"
 },
 "cm-stories-of-losses-delayed-ii": {
+"tmdbChecked": "2026-12-23",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
-"tv": 3
+"checked": "2026-12-23"
 },
 "cm-stuart-little": {
 "imdb": "tt0164912",
@@ -4196,8 +4196,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-22",
-"tmdbChecked": "2026-12-22",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4353,7 +4353,7 @@
 },
 "fw-EDI20261831": {
 "v": 4,
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "tmdbChecked": "2026-11-13",
 "tv": 2,
 "tmdb": 1773511,
@@ -4363,7 +4363,7 @@
 },
 "fw-EDI20261832": {
 "v": 4,
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1793219,
@@ -4503,8 +4503,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-22",
-"tmdbChecked": "2026-12-22",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
 "conflict": [
 "tt38708063",
@@ -4668,16 +4668,20 @@
 "en": null
 },
 "fw-EDI20261937": {
+"tmdbChecked": "2026-12-23",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
-"tv": 3
+"checked": "2026-12-23"
 },
 "fw-EDI20261938": {
+"tmdbChecked": "2026-12-23",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-15",
-"tmdbChecked": "2026-12-15",
-"tv": 3
+"checked": "2026-12-23",
+"tmdb": 1887706,
+"lang": "ur",
+"imdb": null,
+"en": null
 },
 "fw-EDI20261939": {
 "v": 4,
@@ -5172,23 +5176,6 @@
 "tmdbChecked": "2026-12-21",
 "tv": 3,
 "tmdb": 122906,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-UIP20180900": {
-"imdb": "tt2906216",
-"imdbAll": [
-"tt2906216"
-],
-"lb": "dungeons-dragons-honor-among-thieves",
-"rt": "m/dungeons_and_dragons_honor_among_thieves",
-"mc": "movie/dungeons-dragons-2021",
-"en": "Dungeons & Dragons: Honor Among Thieves",
-"v": 4,
-"checked": "2026-11-27",
-"tmdbChecked": "2026-11-27",
-"tv": 3,
-"tmdb": 493529,
 "lang": "en",
 "enFrom": "tmdb"
 },
