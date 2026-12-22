@@ -769,10 +769,10 @@
 "tv": 3
 },
 "cm-cctv-social": {
+"tmdbChecked": "2026-12-22",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-14",
-"tmdbChecked": "2026-12-14",
-"tv": 3
+"checked": "2026-12-22"
 },
 "cm-citizen-kane": {
 "imdb": "tt0033467",
@@ -854,8 +854,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-21",
-"tmdbChecked": "2026-12-21",
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -2720,7 +2720,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-14"
+"checked": "2026-12-22"
 },
 "fw-EDI20250142": {
 "tmdbChecked": "2026-10-01",
@@ -2796,10 +2796,10 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20250296": {
+"tmdbChecked": "2026-12-22",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-14",
-"tmdbChecked": "2026-12-14",
-"tv": 3
+"checked": "2026-12-22"
 },
 "fw-EDI20250448": {
 "imdb": "tt35621542",
@@ -2920,6 +2920,23 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20250855": {
+"imdb": "tt12042730",
+"imdbAll": [
+"tt12042730"
+],
+"lb": "project-hail-mary",
+"rt": "m/project_hail_mary",
+"mc": "movie/project-hail-mary",
+"en": "Project Hail Mary",
+"v": 4,
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 687163,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250867": {
 "imdb": "tt32298285",
@@ -3552,7 +3569,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-14"
+"checked": "2026-12-22"
 },
 "fw-EDI20260846": {
 "imdb": "tt2056785",
@@ -4195,8 +4212,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-21",
-"tmdbChecked": "2026-12-21",
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4273,6 +4290,12 @@
 "tmdb": 1520592,
 "lang": "en",
 "enFrom": "tmdb"
+},
+"fw-EDI20261736": {
+"v": 4,
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
+"tv": 3
 },
 "fw-EDI20261752": {
 "imdb": "tt45368240",
@@ -4352,7 +4375,7 @@
 },
 "fw-EDI20261830": {
 "v": 4,
-"checked": "2026-12-14",
+"checked": "2026-12-22",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1764175,
@@ -4484,6 +4507,24 @@
 "en": "Tears of Neon",
 "enFrom": "tmdb"
 },
+"fw-EDI20261877": {
+"imdb": "tt36629665",
+"imdbAll": [
+"tt36629665",
+"tt36629891"
+],
+"lb": "her-private-hell-2026",
+"rt": "m/her_private_hell",
+"mc": "movie/her-private-hell",
+"en": "Her Private Hell",
+"v": 4,
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
+"tv": 3,
+"tmdb": 1469342,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-EDI20261882": {
 "imdb": "tt38708063",
 "imdbAll": [
@@ -4494,8 +4535,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-21",
-"tmdbChecked": "2026-12-21",
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
 "tv": 3,
 "conflict": [
 "tt38708063",
