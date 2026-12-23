@@ -86,7 +86,9 @@ jobs:
         run: sh scripts/write-site-config.sh
 
       - name: Write film preview pages
-        run: python3 scripts/write-film-pages.py
+        run: |
+          python3 scripts/write-film-pages.py
+          python3 scripts/write-ratings-wanted.py
 
       - name: Add the preview branch
         run: sh scripts/add-preview.sh

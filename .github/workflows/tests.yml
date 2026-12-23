@@ -10,6 +10,8 @@ on:
       - "supabase/**"
       - "scripts/test.sh"
       - "scripts/test-app.js"
+      - "extension/**"
+      - "scripts/write-ratings-wanted.py"
       - "site/**"
       - ".github/workflows/tests.yml"
   pull_request:

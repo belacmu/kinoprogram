@@ -47,7 +47,8 @@ def from_tmdb(d, titles):
     return {"en": external.english_from_tmdb(d, titles) or "",
             "tmdbPoster": POSTER + d["poster_path"] if d.get("poster_path") else "",
             "blurb": (d.get("overview") or "").strip()[:BLURB_MAX], "runtime": d.get("runtime") or 0,
-            "director": ", ".join(directors[:2]), "lang": d.get("original_language") or ""}
+            "director": ", ".join(directors[:2]), "lang": d.get("original_language") or "",
+            "released": d.get("release_date") or ""}  # first release anywhere
 
 
 def store(film, got, today):
@@ -62,6 +63,7 @@ def store(film, got, today):
             m[k] = got[k]
     if not m.get("poster") and got.get("tmdbPoster"):
         m["poster"] = got["tmdbPoster"]
+    m["released"] = got.get("released") or ""
     m["tmdbAt"] = today
     film["meta"] = m
 
@@ -155,6 +157,9 @@ def update(reg, listed, legacy, countries, now=None, first=()):
                 if e.code not in (400, 404):
                     raise
         todo = due(reg, listed, watch_states, now, first=set(first))
+        # Once: listed films whose cards were filled before the first release date was kept (scripts/write-ratings-wanted.py).
+        todo += [i for i in sorted(listed) if i not in todo and (reg.films.get(i) or {}).get("tmdb")
+                 and "released" not in (reg.films[i].get("meta") or {"released": ""}) and not reg.films[i].get("merged")][:BUDGET - len(todo)]
         fetched = found = 0
         for fid in todo:
             f = reg.films[fid]

@@ -2807,6 +2807,24 @@ async function handleUnsubscribe() {
 }
 
 // ---------------------------------------------------------------- boot
+// Ratings saved by extension/ show at once, without waiting for the next programme update. Only films the data has no rating
+// for: the saved one may be older than the data's, and the update (which compares their dates) brings a newer one.
+async function overlayRatings(films) {
+  const known = films.filter((f) => !f.ext?.lbRating && (f.ext?.tmdb || f.ext?.imdb));
+  if (!sb || !known.length) return;
+  try {
+    const { data } = await sb.rpc("lb_ratings_for", { tmdbs: known.map((f) => Number(f.ext.tmdb)).filter(Boolean), imdbs: known.map((f) => f.ext.imdb).filter(Boolean) });
+    let changed = false;
+    for (const f of known) {
+      const r = (data || []).find((x) => x.tmdb && x.tmdb === Number(f.ext.tmdb)) || (data || []).find((x) => x.imdb && x.imdb === f.ext.imdb);
+      if (!r) continue;
+      f.ext.lb = r.slug;
+      if (r.rating) f.ext.lbRating = Number(r.rating);
+      changed = true;
+    }
+    if (changed && state.data.films === films) { render(); refreshSheet(); }  // an open film page too
+  } catch (e) { console.error("Reading ratings failed:", e.message); }  // the data file's ratings stay
+}
 async function loadRegion(key) {
   const reg = REGIONS.find((r) => r.key === key) || REGIONS[0];
   state.region = reg.key;
@@ -2842,6 +2860,7 @@ async function loadRegion(key) {
   if (!state.routed) state.page = /^#(feed|new)$/.test(location.hash) ? "feed" : "films";  // which page we open on (Films unless asked for the feed), before anything is drawn
   render();
   route();
+  overlayRatings(state.data.films);
 }
 
 // First visit on a device whose time zone is one of ours: offer that location (once). Everyone else just gets Oslo.

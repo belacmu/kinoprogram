@@ -6,7 +6,7 @@
 do $$
 begin
   if exists (select 1 from information_schema.tables
-             where table_schema = 'public' and table_type = 'BASE TABLE' and table_name not in ('profiles', 'friendships', 'plans', 'films', 'film_aliases', 'showings', 'watch_options', 'film_marks')) then
+             where table_schema = 'public' and table_type = 'BASE TABLE' and table_name not in ('profiles', 'friendships', 'plans', 'films', 'film_aliases', 'showings', 'watch_options', 'film_marks', 'lb_ratings', 'lb_keys')) then
     raise exception 'This database already has other tables, so it is not a new Cinecrab project. Nothing was changed.';
   end if;
 end $$;
@@ -740,3 +740,54 @@ $$;
 revoke all on function public.sync_watch_options(jsonb) from public;
 revoke execute on function public.sync_watch_options(jsonb) from anon, authenticated;
 grant execute on function public.sync_watch_options(jsonb) to service_role;
+
+-- ---------------------------------------------------------------- Letterboxd ratings from the extension
+-- Letterboxd refuses the programme update, so extension/ saves the rating of every Letterboxd film page the owner opens straight
+-- here, whether or not a cinema shows the film yet; it is matched to films by TMDB / IMDb id. Writing needs the extension's key:
+-- only its SHA-256 is kept (lb_keys, added by hand in the SQL Editor with the line the extension shows). The table can't be listed
+-- (it would show which pages the owner opened): the site asks for the films it has (lb_ratings_for).
+drop function if exists public.save_lb_rating(text, text, text, numeric);
+do $$ begin  -- the first version was keyed by cinecrab's film id (never live)
+  if exists (select 1 from information_schema.columns where table_schema = 'public' and table_name = 'lb_ratings' and column_name = 'film_id') then
+    drop table public.lb_ratings;
+  end if;
+end $$;
+create table if not exists public.lb_keys (hash text primary key check (hash ~ '^[0-9a-f]{64}$'));
+create table if not exists public.lb_ratings (
+  slug   text primary key check (slug ~ '^[a-z0-9-]{1,200}$'),
+  tmdb   integer,
+  imdb   text check (imdb ~ '^tt[0-9]+$'),
+  rating numeric(3,2) check (rating > 0 and rating <= 5),   -- null: Letterboxd has no average yet
+  at     timestamptz not null default now(),
+  check (tmdb is not null or imdb is not null)
+);
+create index if not exists lb_ratings_tmdb_idx on public.lb_ratings (tmdb);
+create index if not exists lb_ratings_imdb_idx on public.lb_ratings (imdb);
+alter table public.lb_keys enable row level security;
+alter table public.lb_ratings enable row level security;
+revoke all on public.lb_keys, public.lb_ratings from anon, authenticated;
+grant select on public.lb_ratings to service_role;
+
+create or replace function public.save_lb_rating(key text, slug text, tmdb integer, imdb text, rating numeric)
+returns void language plpgsql security definer set search_path = '' as $$
+#variable_conflict use_variable
+begin
+  if not exists (select 1 from public.lb_keys k where k.hash = encode(sha256(convert_to(key, 'UTF8')), 'hex')) then
+    raise exception 'Unknown key' using errcode = '42501';
+  end if;
+  insert into public.lb_ratings as r (slug, tmdb, imdb, rating) values (slug, tmdb, imdb, rating)
+  on conflict on constraint lb_ratings_pkey do update
+    set tmdb = excluded.tmdb, imdb = excluded.imdb, rating = coalesce(excluded.rating, r.rating), at = now();
+end;
+$$;
+revoke all on function public.save_lb_rating(text, text, integer, text, numeric) from public;
+grant execute on function public.save_lb_rating(text, text, integer, text, numeric) to anon, authenticated;
+
+create or replace function public.lb_ratings_for(tmdbs integer[], imdbs text[])
+returns table (slug text, tmdb integer, imdb text, rating numeric)
+language sql stable security definer set search_path = '' as $$
+  select r.slug, r.tmdb, r.imdb, r.rating from public.lb_ratings r
+  where r.tmdb = any(tmdbs[1:2000]) or r.imdb = any(imdbs[1:2000]);
+$$;
+revoke all on function public.lb_ratings_for(integer[], text[]) from public;
+grant execute on function public.lb_ratings_for(integer[], text[]) to anon, authenticated;
