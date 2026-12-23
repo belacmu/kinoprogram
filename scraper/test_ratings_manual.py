@@ -27,11 +27,15 @@ def test_manual():
 
 
 def test_wanted():
-    films = [{"id": i, "title": i, "ext": {"imdb": "tt" + i}} for i in ("never", "fresh", "old", "norating")] + [{"id": "noid", "title": "n"}]
+    film = lambda i, **kw: {"id": i, "title": i, "status": "on_sale", "ext": {"imdb": "tt" + i}, **kw}
+    films = [film(i) for i in ("never", "fresh", "old", "norating")] + [
+        film("announced", status="announced"), film("upcoming", premiere="2027-01-10"), film("premiered", premiere="2026-12-20"),
+        {"id": "noid", "title": "n", "status": "on_sale"}]
     cards = {"fresh": {"meta": {"lbAt": "2026-12-10", "lbRating": 3}}, "old": {"meta": {"lbAt": "2026-11-01", "lbRating": 3}},
-             "norating": {"meta": {"lbAt": "2026-12-10"}}}
+             "norating": {"meta": {"lbAt": "2026-12-10"}}, "upcoming": {"meta": {"lbAt": "2026-11-01"}},
+             "premiered": {"meta": {"lbAt": "2026-12-19"}}}
     got = [x["title"] for x in w.wanted(films, cards, date(2026, 12, 23))]
-    assert got == ["never", "old", "norating"], got
+    assert got == ["never", "old", "norating", "premiered"], got
 
 
 for name, fn in list(globals().items()):

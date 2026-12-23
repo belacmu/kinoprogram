@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""site/ratings-wanted.json: the listed films whose Letterboxd rating extension/ should fetch when its user opens their pages.
+"""site/ratings-wanted.json: the films whose Letterboxd rating extension/ should fetch when its user opens their pages.
 
-A film is wanted when it has an IMDb or TMDB id and was never asked, has no rating and was asked over a week ago, or has a
-rating over a month old. Never asked come first. Reads site/data/*.json (scraper/build.py) and state/film-registry.json.
+Only films with tickets on sale and an IMDb or TMDB id. One is wanted when it was never asked, or has a rating over a month
+old. One without a rating is asked again weekly, but not before its premiere (there's rarely an average before people have
+seen it), and then from the premiere day. Never asked come first. Reads site/data/*.json (scraper/build.py) and
+state/film-registry.json.
 """
 import json
 from datetime import date, timedelta
@@ -17,12 +19,18 @@ def wanted(films, cards, today):
     out = {}
     for f in films:
         ext = f.get("ext") or {}
-        if not (ext.get("imdb") or ext.get("tmdb")):
+        if f.get("status") != "on_sale" or not (ext.get("imdb") or ext.get("tmdb")):
             continue
         meta = (cards.get(f["id"]) or {}).get("meta") or {}
         at = meta.get("lbAt") or ""
-        age = RATED_DAYS if meta.get("lbRating") else NO_RATING_DAYS
-        if at > (today - timedelta(days=age)).isoformat():
+        rated = bool(meta.get("lbRating"))
+        fresh = at > (today - timedelta(days=RATED_DAYS if rated else NO_RATING_DAYS)).isoformat()
+        premiere = f.get("premiere") or ""
+        if at and not rated and premiere:
+            if premiere > today.isoformat():
+                continue
+            fresh = fresh and at >= premiere
+        if fresh:
             continue
         out[f["id"]] = {"title": f.get("title") or "", "year": f.get("year") or "", "imdb": ext.get("imdb") or "",
                         "tmdb": ext.get("tmdb") or 0, "at": at}
