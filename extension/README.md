@@ -2,7 +2,7 @@
 
 Letterboxd refuses the update job, so this collects ratings from film pages you open yourself. It opens and fetches no
 Letterboxd pages on its own. Every film page you open, asked for or not, saves its slug, ids and rating straight to
-cinecrab's database (`lb_ratings`). The site shows it on its next load, or when the film first turns up in a cinema. The daily email has it after the next update.
+cinecrab's database (`lb_ratings`). For a film without a rating, the site shows it on its next load, or when the film first turns up in a cinema; a refreshed rating follows with the next update. The daily email has it after the next update.
 
 ## Install (Ardia, Chrome and other browsers that run Chrome extensions)
 1. Run `supabase/schema.sql` in Supabase → SQL Editor again (it adds the ratings tables; safe to re-run).

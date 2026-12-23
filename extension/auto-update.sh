@@ -9,8 +9,9 @@ plist="$HOME/Library/LaunchAgents/$label.plist"
 
 if [ "${1:-}" = pull ]; then
   git -C "$dir" fetch --quiet origin
-  # Once the extension is in main, follow main (only if this copy has nothing main lacks).
-  if git -C "$dir" cat-file -e origin/main:extension/auto-update.sh 2>/dev/null && git -C "$dir" merge-base --is-ancestor HEAD origin/main; then
+  # Once the extension is in main, follow main: only from the branch it was first published on, never another one someone is
+  # working on, and only if this copy has nothing main lacks.
+  if [ "$(git -C "$dir" branch --show-current)" = claude/gracious-babbage-acqonk ] && git -C "$dir" cat-file -e origin/main:extension/auto-update.sh 2>/dev/null && git -C "$dir" merge-base --is-ancestor HEAD origin/main; then
     git -C "$dir" checkout --quiet main 2>/dev/null || git -C "$dir" checkout --quiet -b main --track origin/main
   fi
   git -C "$dir" pull --ff-only --quiet

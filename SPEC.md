@@ -364,7 +364,7 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
   repository's owner opens themself, every film page, wanted or not; it never opens or fetches one. It lists the films in `ratings-wanted.json` (on sale, or already out elsewhere such as a re-release, and never asked,
   a rating over a month old, or no rating: weekly, but not before the premiere) and saves each straight to the database (`lb_ratings`, through
   `save_lb_rating`, which needs the extension's key). Ratings are matched by TMDB / IMDb id, so one saved early applies when
-  the film turns up. The site asks for its films' ratings on load (the table can't be listed); the next update copies them to
+  the film turns up. The site asks for its unrated films' ratings on load (the table can't be listed); the next update copies them to
   the films' cards, for the email.
 - **Film information: three steps, each with one job** (each update):
   1. **Matching** (`external.enrich`, per listing): which film a listing is: its TMDB and IMDb ids, Rotten Tomatoes / Metacritic

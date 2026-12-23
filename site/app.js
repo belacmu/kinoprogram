@@ -2807,9 +2807,10 @@ async function handleUnsubscribe() {
 }
 
 // ---------------------------------------------------------------- boot
-// Ratings saved by extension/ show at once, without waiting for the next programme update.
+// Ratings saved by extension/ show at once, without waiting for the next programme update. Only films the data has no rating
+// for: the saved one may be older than the data's, and the update (which compares their dates) brings a newer one.
 async function overlayRatings(films) {
-  const known = films.filter((f) => f.ext?.tmdb || f.ext?.imdb);
+  const known = films.filter((f) => !f.ext?.lbRating && (f.ext?.tmdb || f.ext?.imdb));
   if (!sb || !known.length) return;
   try {
     const { data } = await sb.rpc("lb_ratings_for", { tmdbs: known.map((f) => Number(f.ext.tmdb)).filter(Boolean), imdbs: known.map((f) => f.ext.imdb).filter(Boolean) });
@@ -2821,7 +2822,7 @@ async function overlayRatings(films) {
       if (r.rating) f.ext.lbRating = Number(r.rating);
       changed = true;
     }
-    if (changed && state.data.films === films) render();
+    if (changed && state.data.films === films) { render(); refreshSheet(); }  // an open film page too
   } catch (e) { console.error("Reading ratings failed:", e.message); }  // the data file's ratings stay
 }
 async function loadRegion(key) {
