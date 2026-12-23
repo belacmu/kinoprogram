@@ -28,7 +28,9 @@ async function left() {
   const list = await wanted();
   const { done = {} } = await get("done");
   const todo = list.filter((f) => !keys(f).some((k) => Date.now() - done[k] < WEEK)).map((f) => ({ ...f, url: link(f) }));
-  await chrome.action.setBadgeText({ text: todo.length ? String(todo.length) : "" });
+  const { error } = await get("error"); // "!" on the icon while a rating couldn't be uploaded
+  await chrome.action.setBadgeBackgroundColor({ color: error ? "#b00020" : "#456" });
+  await chrome.action.setBadgeText({ text: error ? "!" : todo.length ? String(todo.length) : "" });
   return todo;
 }
 
@@ -95,16 +97,15 @@ async function save(page) {
   const { queue = [] } = await get("queue");
   await set({ queue: [...queue.filter((q) => q.slug !== page.slug), page] });
   await mark(page);
+  await set({ last: { slug: page.slug, rating: page.rating } });
   await upload();
-  const todo = await left();
-  const { error } = await get("error");
-  return { rating: page.rating, error, left: todo.length, next: todo[0]?.url };
+  await left();
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   const run = {
     page: () => save(msg.page),
-    state: async () => { await upload(); return { todo: await left(), ...(await get(["error", "listError", "queue"])), setup: await setupLine() }; },
+    state: async () => { await upload(); return { todo: await left(), ...(await get(["error", "listError", "queue", "last"])), setup: await setupLine() }; },
     skip: () => mark(msg.film),
   }[msg.type];
   run().then(reply, (e) => reply({ error: e.message }));

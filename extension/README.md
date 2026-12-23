@@ -12,5 +12,6 @@ cinecrab's database (`lb_ratings`). The site shows it on its next load, or when 
    installation save ratings.
 
 ## Use
-The icon's number is how many films are left. Click it, then **Open next film**. On each page a box in the corner confirms
-the save and links to the next one. **Skip** hides a film for a week, e.g. one Letterboxd doesn't have.
+The icon's number is how many films are left. Click it, then **Open next film**. Nothing is added to the page: the popup
+shows what was saved last, and **Open next film** reuses the tab if you're on a film page. A red **!** on the icon means an
+upload failed (the popup says why). **Skip** hides a film for a week, e.g. one Letterboxd doesn't have.
