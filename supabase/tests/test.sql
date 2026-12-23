@@ -233,4 +233,29 @@ end $$;
 -- Saving a watchlist still works without them.
 update public.profiles set watchlist = array['fw-klara'] where id = '00000000-0000-0000-0000-00000000000a';
 
+-- ---------------------------------------------------------------- the extension's ratings
+insert into public.lb_keys values (encode(sha256(convert_to('the-key', 'UTF8')), 'hex'));
+set role anon;
+do $$ begin
+  begin
+    perform public.save_lb_rating('wrong', 'fw-klara', 'a-film', 4);
+    assert false, 'a wrong key must not save';
+  exception when insufficient_privilege then null;
+  end;
+  perform public.save_lb_rating('the-key', 'fw-klara', 'a-film', 3.82);
+  perform public.save_lb_rating('the-key', 'fw-klara', 'a-film', null);
+  assert (select rating from public.lb_ratings where film_id = 'fw-klara') = 3.82, 'anyone reads it; no rating keeps the old one';
+  begin
+    perform 1 from public.lb_keys;
+    assert false, 'anon must not read the keys';
+  exception when insufficient_privilege then null;
+  end;
+  begin
+    insert into public.lb_ratings (film_id, slug) values ('x', 'x');
+    assert false, 'anon must not insert directly';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+reset role;
+
 \echo 'database tests passed'

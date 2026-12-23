@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Saves the rating from Letterboxd film pages you open, for films cinecrab is missing.",
   "permissions": ["storage"],
-  "host_permissions": ["https://api.github.com/*", "https://cinecrab.com/*"],
+  "host_permissions": ["https://*.supabase.co/*", "https://cinecrab.com/*"],
   "background": { "service_worker": "background.js" },
   "action": { "default_popup": "popup.html" },
   "content_scripts": [{ "matches": ["https://letterboxd.com/film/*"], "js": ["content.js"] }]

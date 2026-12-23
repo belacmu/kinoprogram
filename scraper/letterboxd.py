@@ -10,28 +10,24 @@ When a film is asked:
 At most BUDGET a run; if Letterboxd refuses (403, 429), no more this run. A film Letterboxd doesn't have (404) counts as asked.
 
 Letterboxd refuses the update job (a Cloudflare check), so ratings also come from extension/: it reads the film pages the
-repository's owner opens in their own browser and posts each as a comment on the ISSUE issue. manual() puts those on the cards;
-only the owner's issue and comments count (anyone can write on a public repository).
+repository's owner opens in their own browser and saves each to the database's lb_ratings table (supabase/schema.sql), which
+the site reads directly. manual() puts them on the cards too, for the daily email and the data files.
 
 Usage from build.py, after details.update and before the films are written:
     letterboxd.manual(reg)                           # never raises
     letterboxd.update(reg, listed, legacy)   # never raises
     letterboxd.apply(reg, films)                     # each region's listed films
 """
-import json
-import os
-import re
 import sys
 import urllib.error
-import urllib.request
 from datetime import datetime, timedelta, timezone
 
 import external
+import filmids
 
 BUDGET = 120
 LISTED_DAYS = 7
 OTHER_DAYS = 90
-ISSUE = "Letterboxd ratings"  # the issue extension/ posts to
 
 
 def migrate(reg, legacy, today):
@@ -61,66 +57,31 @@ def migrate(reg, legacy, today):
         print(f"  letterboxd: {n} films' earlier ratings moved to their cards")
 
 
-def _github(path):
-    req = urllib.request.Request(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/{path}", headers={
-        "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json",
-        "User-Agent": "kinoprogram"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
-
-
-def posted(now):
-    """The owner's comments on the owner's ISSUE issues from the last OTHER_DAYS days, oldest first."""
-    owner = os.environ["GITHUB_REPOSITORY"].split("/")[0].lower()
-    since = (now - timedelta(days=OTHER_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    out = []
-    for issue in _github(f"issues?state=all&creator={owner}&per_page=100"):
-        if issue.get("title") != ISSUE or "pull_request" in issue:
-            continue
-        page = 1
-        while True:
-            batch = _github(f"issues/{issue['number']}/comments?since={since}&per_page=100&page={page}")
-            out += [c for c in batch if (c.get("user") or {}).get("login", "").lower() == owner]
-            if len(batch) < 100:
-                break
-            page += 1
-    return sorted(out, key=lambda c: c["created_at"])
-
-
-def manual(reg, comments=None, now=None):
-    """Put the posted ratings on their films' cards, unless the card was asked later. Never raises."""
+def manual(reg, rows=None):
+    """Put the extension's ratings (lb_ratings) on their films' cards, unless a card was asked later. Never raises."""
     try:
-        if comments is None:
-            if not (os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY")):
+        if rows is None:
+            if reg.source != "supabase":
                 return
-            comments = posted(now or datetime.now(timezone.utc))
+            rows = filmids._rows("lb_ratings", "select=film_id,slug,rating,at&order=film_id")
         n = 0
-        for c in comments:
-            try:
-                d = json.loads(c["body"])
-                slug, rating, tmdb, imdb = d["slug"], d.get("rating"), d.get("tmdb"), d.get("imdb")
-                if not re.fullmatch(r"[a-z0-9-]+", slug) or not (rating is None or 0 < float(rating) <= 5):
-                    continue
-            except (ValueError, KeyError, TypeError):
-                continue  # not one of the extension's comments
-            fid = (tmdb and reg.by_ext("tmdb", tmdb)) or (imdb and reg.by_ext("imdb", imdb))
-            if not fid:
+        for r in rows:
+            fid = reg.film_of(r["film_id"])
+            f = reg.films.get(fid)
+            day = r["at"][:10]
+            if not f or (f.get("meta") or {}).get("lbAt", "") > day:
                 continue
-            f = reg.films[fid]
             m = dict(f.get("meta") or {})
-            day = c["created_at"][:10]
-            if m.get("lbAt", "") > day:
-                continue
-            new = {**m, "lb": slug, "lbAt": day}
-            if rating:
-                new["lbRating"] = round(float(rating), 2)
+            new = {**m, "lb": r["slug"], "lbAt": day}
+            if r.get("rating"):
+                new["lbRating"] = round(float(r["rating"]), 2)
             if new != m:
                 f["meta"] = new
                 reg.touched.add(fid)
                 n += 1
         if n:
             print(f"  letterboxd: {n} films updated from the extension")
-    except Exception as e:
+    except Exception as e:  # e.g. schema.sql not re-run yet
         print(f"  ! reading the extension's ratings failed: {e}", file=sys.stderr)
 
 

@@ -2,10 +2,11 @@
 <meta charset="utf-8">
 <style>body{width:300px;font:13px/1.4 system-ui,sans-serif}li{margin:4px 0}button{cursor:pointer}#error{color:#b00}</style>
 <p id="error"></p>
-<form id="setup" hidden>
-  <p>Paste a GitHub token for this repository with <b>Issues: read and write</b>.</p>
-  <input type="password" id="token" required> <button>Save</button>
-</form>
+<details id="setup">
+  <summary>First-time setup</summary>
+  <p>Run this once in Supabase → SQL Editor:</p>
+  <textarea id="sql" rows="4" cols="40" readonly></textarea>
+</details>
 <p><a id="next" target="_blank" hidden></a></p>
 <ul id="list"></ul>
 <script src="popup.js"></script>

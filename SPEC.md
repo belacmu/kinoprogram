@@ -362,8 +362,9 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
   and its details fetched first. Ids with no match stay unknown. A browser-only watchlist can't be seen, so isn't recovered.
 - **Ratings by hand** (`extension/`): Letterboxd refuses the update job, so a browser extension reads the rating from film pages the
   repository's owner opens themself; it never opens or fetches one. It lists the films in `ratings-wanted.json` (never asked, no
-  rating for a week, or a rating over a month old) and posts each as a comment on the "Letterboxd ratings" issue. The next update
-  takes the owner's comments only.
+  rating for a week, or a rating over a month old) and saves each straight to the database (`lb_ratings`, through
+  `save_lb_rating`, which needs the extension's key). The site reads that table on load; the next update copies it to the
+  films' cards, for the email.
 - **Film information: three steps, each with one job** (each update):
   1. **Matching** (`external.enrich`, per listing): which film a listing is: its TMDB and IMDb ids, Rotten Tomatoes / Metacritic
      links and English title, by the careful rules above. `state/external.json` keeps only these matches.

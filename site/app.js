@@ -2807,6 +2807,24 @@ async function handleUnsubscribe() {
 }
 
 // ---------------------------------------------------------------- boot
+// Ratings saved by extension/ show at once, without waiting for the next programme update.
+async function overlayRatings(films) {
+  const ids = films.map((f) => f.id);
+  if (!sb || !ids.length) return;
+  try {
+    const { data } = await sb.from("lb_ratings").select("film_id,slug,rating").in("film_id", ids);
+    const by = new Map((data || []).map((r) => [r.film_id, r]));
+    let changed = false;
+    for (const f of films) {
+      const r = by.get(f.id);
+      if (!r || !f.ext) continue;
+      f.ext.lb = r.slug;
+      if (r.rating) f.ext.lbRating = Number(r.rating);
+      changed = true;
+    }
+    if (changed && state.data.films === films) render();
+  } catch (e) { console.error("Reading ratings failed:", e.message); }  // the data file's ratings stay
+}
 async function loadRegion(key) {
   const reg = REGIONS.find((r) => r.key === key) || REGIONS[0];
   state.region = reg.key;
@@ -2842,6 +2860,7 @@ async function loadRegion(key) {
   if (!state.routed) state.page = /^#(feed|new)$/.test(location.hash) ? "feed" : "films";  // which page we open on (Films unless asked for the feed), before anything is drawn
   render();
   route();
+  overlayRatings(state.data.films);
 }
 
 // First visit on a device whose time zone is one of ours: offer that location (once). Everyone else just gets Oslo.

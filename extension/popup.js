@@ -5,7 +5,8 @@ async function show() {
   const s = await send({ type: "state" });
   const todo = s.todo || [];
   $("error").textContent = [s.error, s.listError, s.queue?.length ? `${s.queue.length} waiting to upload.` : ""].filter(Boolean).join(" ");
-  $("setup").hidden = s.token && !/40[13]/.test(s.error || "");
+  $("sql").value = s.setup || "";
+  if (/Unknown key/.test(s.error || "")) $("setup").open = true;
   $("next").hidden = !todo.length;
   $("next").href = todo[0]?.url || "";
   $("next").textContent = `Open next film (${todo.length} left)`;
@@ -20,9 +21,5 @@ async function show() {
   if (!todo.length) $("list").textContent = "Nothing to look up.";
 }
 
-$("setup").onsubmit = async (e) => {
-  e.preventDefault();
-  await send({ type: "token", token: $("token").value.trim() });
-  show();
-};
+$("sql").onclick = () => $("sql").select();
 show();

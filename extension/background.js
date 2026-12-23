@@ -1,8 +1,6 @@
-// Keeps the list of films cinecrab wants, saves what content.js read and posts it to GitHub. It never opens or fetches a
+// Keeps the list of films cinecrab wants, saves what content.js read straight to cinecrab's database. It never opens or fetches a
 // Letterboxd page: the only pages read are the ones you open.
 importScripts("config.js");
-const REPO = "belacmu/kinoprogram";
-const ISSUE = "Letterboxd ratings";
 const WEEK = 7 * 864e5;
 
 const get = (k) => chrome.storage.local.get(k);
@@ -41,35 +39,49 @@ async function mark(film) {
   await set({ done });
 }
 
-async function github(path, body) {
-  const { token } = await get("token");
-  const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, {
-    method: body ? "POST" : "GET",
-    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
-    body: body && JSON.stringify(body),
-    cache: "no-store",
-  });
-  if (!r.ok) throw new Error(`GitHub answered ${r.status}`);
-  return r.json();
+// Where cinecrab's database is: the site's own public config (site/config.js).
+async function database() {
+  const text = await (await fetch(`${SITE}/config.js`, { cache: "no-cache" })).text();
+  const url = text.match(/supabaseUrl: "([^"]+)"/)?.[1];
+  const apikey = text.match(/supabaseKey: "([^"]+)"/)?.[1];
+  if (!url || !apikey) throw new Error("cinecrab's database isn't in its config");
+  return { url, apikey };
 }
 
-async function issueNumber() {
-  const owner = REPO.split("/")[0];
-  const found = (await github(`issues?state=all&creator=${owner}&per_page=100`)).find((i) => i.title === ISSUE && !i.pull_request);
-  return (found || (await github("issues", { title: ISSUE, body: "Ratings posted by the extension (see extension/README.md)." }))).number;
+// This extension's own secret, made once. The database only holds its SHA-256 (the line the popup shows).
+async function secret() {
+  let { key: k } = await get("key");
+  if (!k) {
+    k = [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
+    await set({ key: k });
+  }
+  return k;
+}
+async function setupLine() {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(await secret()));
+  const hash = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  return `insert into public.lb_keys values ('${hash}') on conflict do nothing;`;
 }
 
 // One upload at a time; what fails stays queued for the next save or the next time the popup opens.
 let uploading = Promise.resolve();
 function upload() {
   uploading = uploading.then(async () => {
-    let { queue = [], token } = await get(["queue", "token"]);
+    let { queue = [] } = await get("queue");
     if (!queue.length) return;
-    if (!token) return set({ error: "Add your GitHub token to upload." });
     try {
-      const n = await issueNumber();
+      const { url, apikey } = await database();
       while (queue.length) {
-        await github(`issues/${n}/comments`, { body: JSON.stringify(queue[0]) });
+        const { film, slug, rating } = queue[0];
+        const r = await fetch(`${url}/rest/v1/rpc/save_lb_rating`, {
+          method: "POST",
+          headers: { apikey, "Content-Type": "application/json" },
+          body: JSON.stringify({ key: await secret(), film, slug, rating }),
+        });
+        if (!r.ok) {
+          const why = (await r.json().catch(() => ({}))).message || `the database answered ${r.status}`;
+          if (why !== "Unknown film") throw new Error(why);
+        }
         const sent = JSON.stringify(queue[0]);
         queue = (await get("queue")).queue.filter((q) => JSON.stringify(q) !== sent);
         await set({ queue });
@@ -86,7 +98,7 @@ async function save(page) {
   const film = (await wanted()).find((f) => same(f, page));
   if (!film) return null; // not one cinecrab asked for: nothing is kept or sent
   const { queue = [] } = await get("queue");
-  await set({ queue: [...queue.filter((q) => q.slug !== page.slug), page] });
+  await set({ queue: [...queue.filter((q) => q.film !== film.id), { film: film.id, slug: page.slug, rating: page.rating }] });
   await mark(film);
   await upload();
   const todo = await left();
@@ -97,8 +109,7 @@ async function save(page) {
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   const run = {
     page: () => save(msg.page),
-    state: async () => { await upload(); return { todo: await left(), ...(await get(["error", "listError", "token", "queue"])), token: !!(await get("token")).token }; },
-    token: async () => { await set({ token: msg.token }); await upload(); },
+    state: async () => { await upload(); return { todo: await left(), ...(await get(["error", "listError", "queue"])), setup: await setupLine() }; },
     skip: () => mark(msg.film),
   }[msg.type];
   run().then(reply, (e) => reply({ error: e.message }));
