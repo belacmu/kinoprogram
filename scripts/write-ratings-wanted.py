@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """site/ratings-wanted.json: the films whose Letterboxd rating extension/ should fetch when its user opens their pages.
 
-Only films with tickets on sale and an IMDb or TMDB id. One is wanted when it was never asked, or has a rating over a month
-old. One without a rating is asked again weekly, but not before its premiere (there's rarely an average before people have
-seen it), and then from the premiere day. Never asked come first. Reads site/data/*.json (scraper/build.py) and
+Films with an IMDb or TMDB id that have tickets on sale, or are already out somewhere (a re-release: it has ratings, so it's
+wanted as soon as it shows up). One is wanted when it was never asked, or has a rating over a month old. One without a rating
+is asked again weekly, but not before its first release, and then from that day. Never asked come first. Reads site/data/*.json (scraper/build.py) and
 state/film-registry.json.
 """
 import json
@@ -19,13 +19,16 @@ def wanted(films, cards, today):
     out = {}
     for f in films:
         ext = f.get("ext") or {}
-        if f.get("status") != "on_sale" or not (ext.get("imdb") or ext.get("tmdb")):
-            continue
         meta = (cards.get(f["id"]) or {}).get("meta") or {}
+        released = meta.get("released") or ""  # TMDB's first release anywhere
+        old = str(f.get("year") or "9999") < str(today.year)
+        out_already = released <= today.isoformat() if released else old
+        if not (ext.get("imdb") or ext.get("tmdb")) or not (f.get("status") == "on_sale" or out_already):
+            continue
         at = meta.get("lbAt") or ""
         rated = bool(meta.get("lbRating"))
         fresh = at > (today - timedelta(days=RATED_DAYS if rated else NO_RATING_DAYS)).isoformat()
-        premiere = f.get("premiere") or ""
+        premiere = released or ("" if old else f.get("premiere") or "")  # a re-release's premiere here says nothing
         if at and not rated and premiere:
             if premiere > today.isoformat():
                 continue
