@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: read # the ratings extension/ posts (scraper/letterboxd.py)
   pages: write
   id-token: write
 
@@ -66,6 +67,7 @@ jobs:
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
           EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           # Films and showings are written to Supabase (scraper/filmids.py); if that fails the run carries on.
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
@@ -86,7 +88,9 @@ jobs:
         run: sh scripts/write-site-config.sh
 
       - name: Write film preview pages
-        run: python3 scripts/write-film-pages.py
+        run: |
+          python3 scripts/write-film-pages.py
+          python3 scripts/write-ratings-wanted.py
 
       - name: Add the preview branch
         run: sh scripts/add-preview.sh

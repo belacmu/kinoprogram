@@ -494,6 +494,7 @@ def main(regions=None):
     pending = details.update(reg, listed, legacy, sorted({cfg["country"] for cfg in REGIONS.values()}), first=recovered)
     # 3. Letterboxd: the film's page and rating, per film by exact id.
     print("Letterboxd …")
+    letterboxd.manual(reg)
     letterboxd.update(reg, listed, legacy)
     for b in built:
         details.apply(reg, b[3])
