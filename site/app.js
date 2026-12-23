@@ -274,8 +274,8 @@ function buildRows() {
     if (!m) continue;
     const row = { f, shows: m.shows, onSale: m.onSale, hidden: isHidden(f), watched: isWatched(f), start: startDay(f, m.all) };
     if (!row.start && !q) continue; // undated films only turn up when you search for them
-    if (pickedDay(today) && !row.shows.length && row.start < chosen) continue;  // premiered before the picked day, nothing since
     row.sec = whenSection(row, today, chosen);
+    if (dayMode() && pickedDay(today) && row.sec.key !== DAY_KEY) continue;  // a picked day lists that day only
     if (later && row.sec.key === DAY_KEY) row.dayShows = row.shows.filter((s) => s.t.startsWith(chosen));
     rows.push(row);
   }
@@ -566,7 +566,9 @@ function renderGrid() {
     if (!sections.length || sections.at(-1).key !== r.sec.key) sections.push({ key: r.sec.key, label: r.sec.label, rows: [] });
     sections.at(-1).rows.push(r);
   }
-  const isCollapsed = (s) => sectionShut(s.key);
+  const picked = dayMode() ? pickedDay(localNow().slice(0, 10)) : "";
+  const isFixed = (s) => !!picked && s.key === DAY_KEY;  // the picked day's section can't be collapsed
+  const isCollapsed = (s) => !isFixed(s) && sectionShut(s.key);
   let empty = "No films match these filters.", offerClear = true;  // "Clear filters" only when the filters are why nothing shows
   if (state.q.trim()) empty = `Nothing matching “${esc(state.q.trim())}” in ${esc(state.data.location)}'s listings yet.`;
   else if (state.onlyWatch && !state.watchlist.size) { empty = "Your watchlist is empty. Tap the heart on any poster to add it; it'll be highlighted when tickets go on sale."; offerClear = false; }
@@ -597,16 +599,20 @@ function renderGrid() {
   renderFriendsDialog();
   renderWatchInvite();
   renderActiveChips();
-  $("grid").innerHTML = sections.length ? sections.map((s, i) => {
+  // A picked day ends here: rather than running on into later dates, offer to drop it.
+  const dayEnd = picked ? `<p class="dayend"><button type="button" class="btn dark small" data-dayclear>Show all dates</button></p>` : "";
+  $("grid").innerHTML = (sections.length ? sections.map((s, i) => {
     const shut = isCollapsed(s), isDay = withDay && s.key === DAY_KEY;
     const peek = shut ? `<span class="peek">${esc(s.rows.slice(0, 4).map((r) => titleOf(r.f)).join(" · "))}${s.rows.length > 4 ? " …" : ""}</span>` : "";
+    const title = `<span class="lbl">${esc(s.label)}</span> <span class="n">${s.rows.length}</span>`;
+    const head = isFixed(s) ? `<div class="fixed">${title}</div>` : `<button data-sec="${i}" aria-expanded="${!shut}" aria-controls="secgrid-${i}">
+        ${title}${peek}<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </button>`;
     return `<section class="sec${shut ? " shut" : ""}" id="sec-${i}">
-      <h2 class="sech"><button data-sec="${i}" aria-expanded="${!shut}" aria-controls="secgrid-${i}">
-        <span class="lbl">${esc(s.label)}</span> <span class="n">${s.rows.length}</span>${peek}<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </button></h2>
+      <h2 class="sech">${head}</h2>
       ${shut ? "" : isDay && !s.rows.length ? `<p class="dayempty">${esc(dayEmpty)}${clearBtn(false)}</p>` : `<ul class="grid" id="secgrid-${i}">${s.rows.map(cardHtml).join("")}</ul>`}</section>`;
   }).join("") + (!listed && empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "")
-    : empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "";
+    : empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "") + dayEnd;
   const hk = hiddenKindsLine();
   $("hiddenKinds").hidden = !hk;
   $("hiddenKinds").innerHTML = hk;
@@ -1847,7 +1853,7 @@ function setCollapsed(key, shut) {
 const sectionShut = (key) => (key === GONE_KEY ? !state.collapsed.has(GONE_OPEN) : state.collapsed.has(key));
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-goconfirm],[data-gocancel],[data-goedit],[data-chip],[data-open-prefs],button[data-f]");
+  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-dayclear],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-goconfirm],[data-gocancel],[data-goedit],[data-chip],[data-open-prefs],button[data-f]");
   if (!t) return;
   if (t.dataset.zoom) { openZoom(t.dataset.zoom, t); return; }
   if (t.dataset.going || t.dataset.sharershow || t.dataset.moveplan || t.dataset.goconfirm || t.dataset.gocancel || t.dataset.goedit) { planClick(t); return; }
@@ -1872,6 +1878,7 @@ document.addEventListener("click", (e) => {
     for (const s of state.sections) setCollapsed(s.key, t.dataset.collapseall === "1");
     closeMenus(); renderGrid(); window.scrollTo({ top: 0 }); return;
   }
+  if (t.hasAttribute("data-dayclear")) { setDay(""); return; }
   if (t.dataset.clearall === "q") { clearSearch(); if (!activeFilters()) return; }
   if (t.dataset.f === "reset" || t.dataset.clearall) { resetFilters(); return; }
   if (t.dataset.f === "cinemas-more") { state.cinemasOpen = !state.cinemasOpen; renderFilters(); return; }

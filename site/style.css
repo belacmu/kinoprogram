@@ -362,6 +362,8 @@ a.stub:hover { border-color: var(--ink); border-left-color: var(--accent); }
 .sec .sech { top: calc(var(--stick-top, 0px) - 1px); padding: 0; background: var(--surface); border-radius: 0; }
 .sec .sech button { align-items: center; padding: 14px 16px; border: 0; border-radius: inherit; background: none; transition: background .15s; }
 .sec .sech button:hover { background: var(--chip); }
+.sec .sech .fixed { display: flex; align-items: center; gap: 12px; padding: 16px 18px; min-height: 62px; box-sizing: border-box; }
+.dayend { margin: 4px 0 24px; text-align: center; }
 .sec .sech button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .sec .sech .lbl, .sec.shut .sech .lbl { font-size: 22px; color: var(--ink); }
 .sec .sech .chev { margin-left: auto; display: flex; color: var(--muted); transition: transform .15s; }

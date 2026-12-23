@@ -388,6 +388,19 @@ async function site() {
     check(after.pinned === "" && after.y === listAt, `closed: the page is free again, where it was (${JSON.stringify(after)}, was ${listAt})`);
     await shot("6-phone.png");
 
+    // A picked date lists that day only, in a section that can't be collapsed, and ends with a way to drop the date.
+    await page.evaluate(() => { state.q = ""; state.onlyWatch = false; state.onlyFriends = false; setPage("films"); });
+    const picked = await page.evaluate(() => {
+      const today = localNow().slice(0, 10), day = state.data.films.flatMap((f) => f.shows.map((s) => s.t.slice(0, 10))).sort().find((d) => d > today);
+      state.collapsed.add(DAY_KEY);  // collapsed before the date was picked: still shown
+      setDay(day);
+      return { sections: document.querySelectorAll("#grid .sec").length, cards: document.querySelectorAll("#grid .sec .card").length,
+        toggle: !!document.querySelector("#grid .sec [data-sec]"), clear: document.querySelector("#grid [data-dayclear]")?.textContent };
+    });
+    check(picked.sections === 1 && picked.cards > 0 && !picked.toggle && picked.clear === "Show all dates", `a picked date: its day only, can't be collapsed, offers all dates (${JSON.stringify(picked)})`);
+    await page.click("#grid [data-dayclear]");
+    check(await page.evaluate(() => state.day === "" && !document.querySelector("#grid [data-dayclear]") && !!document.querySelector("#grid .sec [data-sec]")), "Show all dates drops the date; sections collapse as before");
+
     check(!errors.length, `no errors on the page ${errors.length ? JSON.stringify(errors) : ""}`);
   } finally {
     await browser.close();

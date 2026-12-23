@@ -95,8 +95,8 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
     showings on one day, "Today · 3 shows"; a single showing, just its day and time ("Tomorrow 19:00").
     It covers the showings that pass your filters, from the shown day on.
   - Picking a day shows the page as it will be then: that day's films first, with that day's
-    cinemas on the cards, then everything after it in the usual sections; films only
-    playing before it drop out, and a film opened from there starts at (and highlights) that day.
+    cinemas on the cards, and nothing from later days: the list ends with **Show all dates**,
+    which drops the day. Its section can't be collapsed. A film opened from there starts at (and highlights) that day.
     The section stays even when empty, saying nothing's on. The day isn't remembered: reloading
     goes back to Today; switching region keeps it. Searching ignores it.
 - **Feed** (reached from the Feed tab, `#feed`; replaces "What's new"): what happened lately, as posts, newest first (no day
