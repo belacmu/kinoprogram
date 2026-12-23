@@ -112,3 +112,6 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
 });
 chrome.runtime.onStartup.addListener(left);
 chrome.runtime.onInstalled.addListener(left);
+// Keep the number on the icon current while the browser stays open.
+chrome.alarms.create("refresh", { periodInMinutes: 60 });
+chrome.alarms.onAlarm.addListener(left);
