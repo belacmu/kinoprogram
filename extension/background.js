@@ -98,8 +98,12 @@ async function save(page) {
   await set({ queue: [...queue.filter((q) => q.slug !== page.slug), page] });
   await mark(page);
   await set({ last: { slug: page.slug, rating: page.rating } });
+  const asked = (await wanted()).some((f) => keys(f).some((k) => keys(page).includes(k)));
   await upload();
-  await left();
+  const todo = await left();
+  if (!asked) return null; // not on your list: saved, but nothing shown on the page
+  const { error } = await get("error");
+  return { rating: page.rating, error, left: todo.length, next: todo[0]?.url };
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
@@ -111,8 +115,17 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   run().then(reply, (e) => reply({ error: e.message }));
   return true;
 });
+// auto-update.sh writes build.txt after fetching new files; reload to run them.
+async function reloadIfUpdated() {
+  const build = await fetch(chrome.runtime.getURL("build.txt"), { cache: "no-store" }).then((r) => r.text()).catch(() => "");
+  const { running } = await get("running");
+  if (!build || build === running) return;
+  await set({ running: build }); // before reloading, so it happens once
+  chrome.runtime.reload();
+}
+
 chrome.runtime.onStartup.addListener(left);
 chrome.runtime.onInstalled.addListener(left);
 // Keep the number on the icon current while the browser stays open.
 chrome.alarms.create("refresh", { periodInMinutes: 60 });
-chrome.alarms.onAlarm.addListener(left);
+chrome.alarms.onAlarm.addListener(async () => { await left(); await reloadIfUpdated(); });

@@ -11,7 +11,12 @@ cinecrab's database (`lb_ratings`). The site shows it on its next load, or when 
 4. Click the extension's icon, open **First-time setup**, and run the line shown in the SQL Editor. It lets this
    installation save ratings.
 
+## Automatic updates (macOS)
+In your clone (not a ZIP download), run `sh extension/auto-update.sh` once. An hourly job pulls the branch you're on and the
+extension reloads when its files changed (within two hours in all). Whatever is pushed to that branch then runs in your
+browser without you seeing it first. Stop with `sh extension/auto-update.sh off`.
+
 ## Use
-The icon's number is how many films are left. Click it, then **Open next film**. Nothing is added to the page: the popup
-shows what was saved last, and **Open next film** reuses the tab if you're on a film page. A red **!** on the icon means an
+The icon's number is how many films are left. Click it, then **Open next film**. On a film from your list, a box in the
+corner confirms the save and links to the next one; other Letterboxd pages get nothing. The popup shows what was saved last, and **Open next film** reuses the tab if you're on a film page. A red **!** on the icon means an
 upload failed (the popup says why). **Skip** hides a film for a week, e.g. one Letterboxd doesn't have.
