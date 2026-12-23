@@ -24,7 +24,7 @@ def wanted(films, cards, today):
         age = RATED_DAYS if meta.get("lbRating") else NO_RATING_DAYS
         if at > (today - timedelta(days=age)).isoformat():
             continue
-        out[f["id"]] = {"id": f["id"], "title": f.get("title") or "", "year": f.get("year") or "", "imdb": ext.get("imdb") or "",
+        out[f["id"]] = {"title": f.get("title") or "", "year": f.get("year") or "", "imdb": ext.get("imdb") or "",
                         "tmdb": ext.get("tmdb") or 0, "at": at}
     return sorted(out.values(), key=lambda w: (w["at"], w["title"]))
 

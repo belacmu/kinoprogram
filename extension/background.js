@@ -1,13 +1,12 @@
-// Keeps the list of films cinecrab wants, saves what content.js read straight to cinecrab's database. It never opens or fetches a
+// Keeps the list of films cinecrab wants, saves what content.js read, for any film page, straight to cinecrab's database. It never opens or fetches a
 // Letterboxd page: the only pages read are the ones you open.
 importScripts("config.js");
 const WEEK = 7 * 864e5;
 
 const get = (k) => chrome.storage.local.get(k);
 const set = (v) => chrome.storage.local.set(v);
-const key = (f) => f.imdb || `tmdb${f.tmdb}`;
+const keys = (f) => [f.imdb, f.tmdb && `tmdb${f.tmdb}`].filter(Boolean);
 const link = (f) => `https://letterboxd.com/${f.imdb ? `imdb/${f.imdb}` : `tmdb/${f.tmdb}`}/`;
-const same = (a, b) => (a.tmdb && a.tmdb === b.tmdb) || (a.imdb && a.imdb === b.imdb);
 
 async function wanted() {
   let { list, listAt } = await get(["list", "listAt"]);
@@ -28,14 +27,14 @@ async function wanted() {
 async function left() {
   const list = await wanted();
   const { done = {} } = await get("done");
-  const todo = list.filter((f) => !(Date.now() - done[key(f)] < WEEK)).map((f) => ({ ...f, url: link(f) }));
+  const todo = list.filter((f) => !keys(f).some((k) => Date.now() - done[k] < WEEK)).map((f) => ({ ...f, url: link(f) }));
   await chrome.action.setBadgeText({ text: todo.length ? String(todo.length) : "" });
   return todo;
 }
 
 async function mark(film) {
   const { done = {} } = await get("done");
-  done[key(film)] = Date.now();
+  for (const k of keys(film)) done[k] = Date.now();
   await set({ done });
 }
 
@@ -72,16 +71,13 @@ function upload() {
     try {
       const { url, apikey } = await database();
       while (queue.length) {
-        const { film, slug, rating } = queue[0];
+        const { slug, tmdb, imdb, rating } = queue[0];
         const r = await fetch(`${url}/rest/v1/rpc/save_lb_rating`, {
           method: "POST",
           headers: { apikey, "Content-Type": "application/json" },
-          body: JSON.stringify({ key: await secret(), film, slug, rating }),
+          body: JSON.stringify({ key: await secret(), slug, tmdb: tmdb || null, imdb: imdb || null, rating }),
         });
-        if (!r.ok) {
-          const why = (await r.json().catch(() => ({}))).message || `the database answered ${r.status}`;
-          if (why !== "Unknown film") throw new Error(why);
-        }
+        if (!r.ok) throw new Error((await r.json().catch(() => ({}))).message || `the database answered ${r.status}`);
         const sent = JSON.stringify(queue[0]);
         queue = (await get("queue")).queue.filter((q) => JSON.stringify(q) !== sent);
         await set({ queue });
@@ -94,12 +90,11 @@ function upload() {
   return uploading;
 }
 
+// Every film page you open is saved, whether cinecrab asked for it or not: it may be in a cinema later.
 async function save(page) {
-  const film = (await wanted()).find((f) => same(f, page));
-  if (!film) return null; // not one cinecrab asked for: nothing is kept or sent
   const { queue = [] } = await get("queue");
-  await set({ queue: [...queue.filter((q) => q.film !== film.id), { film: film.id, slug: page.slug, rating: page.rating }] });
-  await mark(film);
+  await set({ queue: [...queue.filter((q) => q.slug !== page.slug), page] });
+  await mark(page);
   await upload();
   const todo = await left();
   const { error } = await get("error");

@@ -1,13 +1,13 @@
 # cinecrab ratings (browser extension)
 
 Letterboxd refuses the update job, so this collects ratings from film pages you open yourself. It opens and fetches no
-Letterboxd pages on its own. For each film cinecrab is missing, opening its page saves the slug and rating straight to
-cinecrab's database (`lb_ratings`), and the site shows it on its next load. The daily email has it after the next update.
+Letterboxd pages on its own. Every film page you open, asked for or not, saves its slug, ids and rating straight to
+cinecrab's database (`lb_ratings`). The site shows it on its next load, or when the film first turns up in a cinema. The daily email has it after the next update.
 
-## Install (Chrome, Arc, Dia and other Chromium browsers)
+## Install (Ardia, Chrome and other browsers that run Chrome extensions)
 1. Run `supabase/schema.sql` in Supabase → SQL Editor again (it adds the ratings tables; safe to re-run).
 2. Get this folder onto your computer (clone the repository, or download it as a ZIP).
-3. Open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** and pick this `extension` folder.
+3. Open the browser's extensions page (`chrome://extensions` in Chrome), turn on **Developer mode**, choose **Load unpacked** and pick this `extension` folder.
 4. Click the extension's icon, open **First-time setup**, and run the line shown in the SQL Editor. It lets this
    installation save ratings.
 

@@ -10,8 +10,8 @@ When a film is asked:
 At most BUDGET a run; if Letterboxd refuses (403, 429), no more this run. A film Letterboxd doesn't have (404) counts as asked.
 
 Letterboxd refuses the update job (a Cloudflare check), so ratings also come from extension/: it reads the film pages the
-repository's owner opens in their own browser and saves each to the database's lb_ratings table (supabase/schema.sql), which
-the site reads directly. manual() puts them on the cards too, for the daily email and the data files.
+repository's owner opens in their own browser and saves each to the database's lb_ratings table (supabase/schema.sql), by TMDB /
+IMDb id, which the site reads directly. manual() puts them on the matching films' cards too, for the daily email and the data files.
 
 Usage from build.py, after details.update and before the films are written:
     letterboxd.manual(reg)                           # never raises
@@ -58,15 +58,16 @@ def migrate(reg, legacy, today):
 
 
 def manual(reg, rows=None):
-    """Put the extension's ratings (lb_ratings) on their films' cards, unless a card was asked later. Never raises."""
+    """Put the extension's ratings (lb_ratings) on the cards of the films with their TMDB / IMDb id, also films that turned up
+    after the page was opened, unless a card was asked later. Never raises."""
     try:
         if rows is None:
             if reg.source != "supabase":
                 return
-            rows = filmids._rows("lb_ratings", "select=film_id,slug,rating,at&order=film_id")
+            rows = filmids._rows("lb_ratings", "select=slug,tmdb,imdb,rating,at&order=slug")
         n = 0
         for r in rows:
-            fid = reg.film_of(r["film_id"])
+            fid = reg.by_ext("tmdb", r.get("tmdb")) or reg.by_ext("imdb", r.get("imdb"))
             f = reg.films.get(fid)
             day = r["at"][:10]
             if not f or (f.get("meta") or {}).get("lbAt", "") > day:

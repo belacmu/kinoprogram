@@ -15,11 +15,13 @@ spec.loader.exec_module(w)
 
 def test_manual():
     reg = filmids.Registry()
-    reg.films = {"a": {"title": "A", "meta": {}}, "b": {"title": "B", "meta": {"lbAt": "2026-12-20", "lbRating": 3.0}}}
-    reg.aliases = {"old-a": "a"}
-    row = lambda film, day, rating: {"film_id": film, "slug": film + "-film", "rating": rating, "at": day + "T10:00:00+00:00"}
-    letterboxd.manual(reg, [row("old-a", "2026-12-22", 3.82), row("b", "2026-12-01", 1), row("gone", "2026-12-22", 2)])
-    assert reg.films["a"]["meta"] == {"lb": "old-a-film", "lbAt": "2026-12-22", "lbRating": 3.82}, reg.films["a"]["meta"]
+    reg.films = {"a": {"title": "A", "tmdb": 1, "meta": {}},
+                 "b": {"title": "B", "imdb": "tt2", "meta": {"lbAt": "2026-12-20", "lbRating": 3.0}}}
+    row = lambda slug, tmdb, imdb, day, rating: {"slug": slug, "tmdb": tmdb, "imdb": imdb, "rating": rating, "at": day + "T10:00:00+00:00"}
+    letterboxd.manual(reg, [row("a-film", 1, "tt1", "2026-11-01", 3.82),  # opened long before the film turned up
+                            row("b-film", None, "tt2", "2026-12-01", 1),  # older than the card
+                            row("not-showing", 9, "tt9", "2026-12-22", 2)])
+    assert reg.films["a"]["meta"] == {"lb": "a-film", "lbAt": "2026-11-01", "lbRating": 3.82}, reg.films["a"]["meta"]
     assert reg.films["b"]["meta"] == {"lbAt": "2026-12-20", "lbRating": 3.0}
     assert reg.touched == {"a"}
 

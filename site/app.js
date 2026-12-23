@@ -2809,15 +2809,14 @@ async function handleUnsubscribe() {
 // ---------------------------------------------------------------- boot
 // Ratings saved by extension/ show at once, without waiting for the next programme update.
 async function overlayRatings(films) {
-  const ids = films.map((f) => f.id);
-  if (!sb || !ids.length) return;
+  const known = films.filter((f) => f.ext?.tmdb || f.ext?.imdb);
+  if (!sb || !known.length) return;
   try {
-    const { data } = await sb.from("lb_ratings").select("film_id,slug,rating").in("film_id", ids);
-    const by = new Map((data || []).map((r) => [r.film_id, r]));
+    const { data } = await sb.rpc("lb_ratings_for", { tmdbs: known.map((f) => Number(f.ext.tmdb)).filter(Boolean), imdbs: known.map((f) => f.ext.imdb).filter(Boolean) });
     let changed = false;
-    for (const f of films) {
-      const r = by.get(f.id);
-      if (!r || !f.ext) continue;
+    for (const f of known) {
+      const r = (data || []).find((x) => x.tmdb && x.tmdb === Number(f.ext.tmdb)) || (data || []).find((x) => x.imdb && x.imdb === f.ext.imdb);
+      if (!r) continue;
       f.ext.lb = r.slug;
       if (r.rating) f.ext.lbRating = Number(r.rating);
       changed = true;

@@ -238,21 +238,23 @@ insert into public.lb_keys values (encode(sha256(convert_to('the-key', 'UTF8')),
 set role anon;
 do $$ begin
   begin
-    perform public.save_lb_rating('wrong', 'fw-klara', 'a-film', 4);
+    perform public.save_lb_rating('wrong', 'a-film', 7, 'tt7', 4);
     assert false, 'a wrong key must not save';
   exception when insufficient_privilege then null;
   end;
-  perform public.save_lb_rating('the-key', 'fw-klara', 'a-film', 3.82);
-  perform public.save_lb_rating('the-key', 'fw-klara', 'a-film', null);
-  assert (select rating from public.lb_ratings where film_id = 'fw-klara') = 3.82, 'anyone reads it; no rating keeps the old one';
+  perform public.save_lb_rating('the-key', 'a-film', 7, 'tt7', 3.82);
+  perform public.save_lb_rating('the-key', 'a-film', 7, 'tt7', null);
+  assert (select rating from public.lb_ratings_for('{7}', '{}')) = 3.82, 'found by TMDB id; no rating keeps the old one';
+  assert (select slug from public.lb_ratings_for('{}', '{tt7}')) = 'a-film', 'found by IMDb id';
+  assert not exists (select 1 from public.lb_ratings_for('{8}', '{tt8}')), 'only what was asked for';
   begin
-    perform 1 from public.lb_keys;
-    assert false, 'anon must not read the keys';
+    perform 1 from public.lb_ratings;
+    assert false, 'anon must not list the ratings';
   exception when insufficient_privilege then null;
   end;
   begin
-    insert into public.lb_ratings (film_id, slug) values ('x', 'x');
-    assert false, 'anon must not insert directly';
+    perform 1 from public.lb_keys;
+    assert false, 'anon must not read the keys';
   exception when insufficient_privilege then null;
   end;
 end $$;
