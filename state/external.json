@@ -781,10 +781,10 @@
 "lang": "pl"
 },
 "cm-carsten-e-munch": {
+"tmdbChecked": "2026-12-24",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3
+"checked": "2026-12-24"
 },
 "cm-cctv-social": {
 "tmdbChecked": "2026-12-22",
@@ -872,8 +872,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-23",
-"tmdbChecked": "2026-12-23",
+"checked": "2026-12-24",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -881,10 +881,10 @@
 ]
 },
 "cm-creature-from-the-black-lagoon-3d": {
+"tmdbChecked": "2026-12-24",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3
+"checked": "2026-12-24"
 },
 "cm-da-mumbo-jumbo-ble-kjempestor": {
 "imdb": "tt28942997",
@@ -1494,23 +1494,6 @@
 "lang": "sv",
 "enFrom": "tmdb"
 },
-"cm-mio-min-mio": {
-"imdb": "tt0093543",
-"imdbAll": [
-"tt0093543"
-],
-"lb": "mio-in-the-land-of-faraway",
-"rt": "m/mio_in_the_land_of_faraway",
-"mc": null,
-"en": "Mio in the Land of Faraway",
-"v": 4,
-"checked": "2026-12-23",
-"tmdbChecked": "2026-12-23",
-"tv": 3,
-"tmdb": 14499,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "cm-monty-pythons-the-meaning-of-life": {
 "imdb": "tt0085959",
 "imdbAll": [
@@ -2027,10 +2010,10 @@
 "enFrom": "tmdb"
 },
 "cm-the-performing-city": {
+"tmdbChecked": "2026-12-24",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3
+"checked": "2026-12-24"
 },
 "cm-the-wiz": {
 "imdb": "tt0078504",
@@ -2050,10 +2033,10 @@
 "enFrom": "tmdb"
 },
 "cm-time-life": {
+"tmdbChecked": "2026-12-24",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3
+"checked": "2026-12-24"
 },
 "cm-to-the-victory": {
 "imdb": "tt37661902",
@@ -2642,13 +2625,13 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20240550": {
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20240689": {
 "tmdbChecked": "2026-10-25",
@@ -2857,7 +2840,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20250728": {
 "tmdbChecked": "2026-10-01",
@@ -2882,13 +2865,13 @@
 "en": "Det nye museet",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20250783": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16",
+"checked": "2026-12-24",
 "tmdb": 1842310,
 "lang": "nb",
 "imdb": null,
@@ -3085,7 +3068,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20251445": {
 "imdb": "tt33071426",
@@ -3108,7 +3091,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20251646": {
 "tmdbChecked": "2026-10-01",
@@ -3170,7 +3153,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20251759": {
 "tmdbChecked": "2026-10-01",
@@ -3206,7 +3189,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260129": {
 "tmdbChecked": "2026-10-01",
@@ -3237,7 +3220,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260236": {
 "tmdbChecked": "2026-10-01",
@@ -3344,7 +3327,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16",
+"checked": "2026-12-24",
 "tmdb": 1829496,
 "lang": "nb",
 "imdb": null,
@@ -3354,7 +3337,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16",
+"checked": "2026-12-24",
 "tmdb": 1687877,
 "lang": "no",
 "imdb": null,
@@ -3407,7 +3390,7 @@
 "imdb": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260574": {
 "tmdbChecked": "2026-10-01",
@@ -3524,7 +3507,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260755": {
 "tmdbChecked": "2026-12-19",
@@ -3581,7 +3564,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260840": {
 "tmdbChecked": "2026-12-19",
@@ -3740,7 +3723,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20260961": {
 "tmdbChecked": "2026-10-01",
@@ -4037,23 +4020,6 @@
 "en": "Everest: The Other Side",
 "enFrom": "tmdb"
 },
-"fw-EDI20261399": {
-"imdb": "tt9601292",
-"imdbAll": [
-"tt9601292"
-],
-"lb": "hotel-tehran",
-"rt": "m/the_fix_2026",
-"mc": null,
-"en": "The Fix",
-"v": 4,
-"checked": "2026-12-08",
-"tmdbChecked": "2026-12-08",
-"tv": 3,
-"tmdb": 1228834,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20261419": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -4166,7 +4132,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20261525": {
 "v": 4,
@@ -4230,8 +4196,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-23",
-"tmdbChecked": "2026-12-23",
+"checked": "2026-12-24",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4242,7 +4208,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-EDI20261615": {
 "tmdbChecked": "2026-10-02",
@@ -4537,8 +4503,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-23",
-"tmdbChecked": "2026-12-23",
+"checked": "2026-12-24",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "conflict": [
 "tt38708063",
@@ -4788,7 +4754,7 @@
 },
 "fw-EDI20261948": {
 "v": 4,
-"checked": "2026-12-16",
+"checked": "2026-12-24",
 "tmdbChecked": "2026-12-16",
 "tv": 3,
 "tmdb": 1638257,
@@ -4873,46 +4839,46 @@
 "enFrom": "tmdb"
 },
 "fw-KUL20260943": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-KUL20260944": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-KUL20260945": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-KUL20260946": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-KUL20260947": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-KUL20260948": {
-"tmdbChecked": "2026-12-16",
+"tmdbChecked": "2026-12-24",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-LIV20200059": {
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-MER20240096": {
 "imdb": "tt37496603",
@@ -4933,13 +4899,13 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-MMF20210053": {
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-MMF20220064": {
 "v": 4,
@@ -4993,7 +4959,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-NOR20240691": {
 "checked": "2026-10-03",
@@ -5067,7 +5033,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-SBX20040038": {
 "tmdbChecked": "2026-10-01",
@@ -5168,7 +5134,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "fw-UIP20120756": {
 "imdb": "tt2194499",
@@ -5367,7 +5333,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-16"
+"checked": "2026-12-24"
 },
 "https-moviescout-ca-movies-10002913": {
 "tmdbChecked": "2026-12-23",
