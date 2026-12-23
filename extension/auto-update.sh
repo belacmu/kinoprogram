@@ -8,6 +8,11 @@ label=com.cinecrab.extension-update
 plist="$HOME/Library/LaunchAgents/$label.plist"
 
 if [ "${1:-}" = pull ]; then
+  git -C "$dir" fetch --quiet origin
+  # Once the extension is in main, follow main (only if this copy has nothing main lacks).
+  if git -C "$dir" cat-file -e origin/main:extension/auto-update.sh 2>/dev/null && git -C "$dir" merge-base --is-ancestor HEAD origin/main; then
+    git -C "$dir" checkout --quiet main 2>/dev/null || git -C "$dir" checkout --quiet -b main --track origin/main
+  fi
   git -C "$dir" pull --ff-only --quiet
   git -C "$dir" log -1 --format=%H -- extension > "$dir/extension/build.txt"
   exit
