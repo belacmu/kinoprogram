@@ -802,8 +802,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-24",
-"tmdbChecked": "2026-12-24",
+"checked": "2026-12-25",
+"tmdbChecked": "2026-12-25",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -1594,10 +1594,10 @@
 "enFrom": "tmdb"
 },
 "cm-prosjekter-25-26-filip-kaloudis-gustav-thiis-evensen": {
-"tmdbChecked": "2026-12-17",
+"tmdbChecked": "2026-12-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-17"
+"checked": "2026-12-25"
 },
 "cm-pusher-ii": {
 "imdb": "tt0396184",
@@ -2384,22 +2384,22 @@
 "checked": "2026-12-19"
 },
 "dm-2681277605": {
+"tmdbChecked": "2026-12-25",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-17",
-"tmdbChecked": "2026-12-17",
-"tv": 3
+"checked": "2026-12-25"
 },
 "dm-2844208950": {
+"tmdbChecked": "2026-12-25",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-17",
-"tmdbChecked": "2026-12-17",
-"tv": 3
+"checked": "2026-12-25"
 },
 "dm-3107866130": {
+"tmdbChecked": "2026-12-25",
+"tv": 3,
 "v": 4,
-"checked": "2026-12-17",
-"tmdbChecked": "2026-12-17",
-"tv": 3
+"checked": "2026-12-25"
 },
 "dm-3448715013": {
 "tmdbChecked": "2026-12-19",
@@ -3088,7 +3088,7 @@
 },
 "fw-EDI20251703": {
 "v": 4,
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "tmdbChecked": "2026-10-30",
 "tv": 2,
 "tmdb": 1751226,
@@ -4143,8 +4143,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-24",
-"tmdbChecked": "2026-12-24",
+"checked": "2026-12-25",
+"tmdbChecked": "2026-12-25",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4337,7 +4337,7 @@
 },
 "fw-EDI20261853": {
 "v": 4,
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "tmdbChecked": "2026-11-23",
 "tv": 3,
 "tmdb": 1821892,
@@ -4450,8 +4450,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-24",
-"tmdbChecked": "2026-12-24",
+"checked": "2026-12-25",
+"tmdbChecked": "2026-12-25",
 "tv": 3,
 "conflict": [
 "tt38708063",
@@ -4594,16 +4594,6 @@
 "tmdb": 969681,
 "lang": "en"
 },
-"fw-EDI20261932": {
-"v": 4,
-"checked": "2026-12-14",
-"tmdbChecked": "2026-12-14",
-"tv": 3,
-"tmdb": 1318314,
-"lang": "ta",
-"imdb": "tt26439541",
-"en": null
-},
 "fw-EDI20261933": {
 "v": 4,
 "checked": "2026-12-14",
@@ -4711,7 +4701,7 @@
 },
 "fw-EDI20261950": {
 "v": 4,
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "tmdbChecked": "2026-12-17",
 "tv": 3,
 "tmdb": 1873086,
@@ -4721,7 +4711,7 @@
 },
 "fw-EDI20261951": {
 "v": 4,
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "tmdbChecked": "2026-12-17",
 "tv": 3,
 "tmdb": 1873102,
