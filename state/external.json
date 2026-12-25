@@ -237,12 +237,6 @@
 "tv": 3,
 "source": "moviescout"
 },
-"cl-ahora-suegros-son-ellos": {
-"tmdbChecked": "2026-12-19",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-24"
-},
 "cl-angry-birds-3-pelicula": {
 "imdb": "tt32557122",
 "imdbAll": [
@@ -318,17 +312,6 @@
 "tv": 3,
 "tmdb": 1276521,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"cl-club-kid": {
-"v": 4,
-"checked": "2026-11-24",
-"tmdbChecked": "2026-11-24",
-"tv": 3,
-"tmdb": 1585239,
-"lang": "en",
-"imdb": "tt38058097",
-"en": "Club Kid",
 "enFrom": "tmdb"
 },
 "cl-concierto-fin-ano-26-27": {
@@ -3916,21 +3899,6 @@
 "tmdb": 1553969,
 "lang": "ja"
 },
-"fw-EDI20261230": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1452168,
-"imdb": "tt36415529",
-"en": "Behemoth!",
-"imdbAll": [
-"tt36415529"
-],
-"lb": null,
-"rt": "m/behemoth_2026",
-"mc": "movie/behemoth!",
-"v": 4,
-"checked": "2026-10-05"
-},
 "fw-EDI20261231": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -4603,12 +4571,6 @@
 "lang": "ml",
 "imdb": "tt37539458",
 "en": null
-},
-"fw-EDI20261937": {
-"tmdbChecked": "2026-12-23",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-23"
 },
 "fw-EDI20261938": {
 "tmdbChecked": "2026-12-23",
