@@ -17,6 +17,6 @@ extension reloads when its files changed (within two hours in all). Whatever is 
 browser without you seeing it first. Stop with `sh extension/auto-update.sh off`.
 
 ## Use
-The icon's number is how many films are left. Click it, then **Open next film**. On a film from your list, a box in the
+The icon's number is how many films are left. A rating is asked for again after a month, or, for a film out more than three months, after a year if it's showing again. Click it, then **Open next film**. On a film from your list, a box in the
 corner confirms the save and links to the next one; other Letterboxd pages get nothing. The popup shows what was saved last, and **Open next film** reuses the tab if you're on a film page. A red **!** on the icon means an
 upload failed (the popup says why). **Skip** hides a film for a week, e.g. one Letterboxd doesn't have.

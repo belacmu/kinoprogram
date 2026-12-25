@@ -6,7 +6,8 @@ const WEEK = 7 * 864e5;
 const get = (k) => chrome.storage.local.get(k);
 const set = (v) => chrome.storage.local.set(v);
 const keys = (f) => [f.imdb, f.tmdb && `tmdb${f.tmdb}`].filter(Boolean);
-const link = (f) => `https://letterboxd.com/${f.imdb ? `imdb/${f.imdb}` : `tmdb/${f.tmdb}`}/`;
+// The ids after "#" are cinecrab's own, read back by content.js: the page Letterboxd sends you to may name others.
+const link = (f) => `https://letterboxd.com/${f.imdb ? `imdb/${f.imdb}` : `tmdb/${f.tmdb}`}/#cinecrab=${f.imdb || ""}:${f.tmdb || ""}`;
 
 // Messages arrive in parallel (several tabs at once): every read-then-write of storage takes its turn here.
 let turn = Promise.resolve();
@@ -90,7 +91,7 @@ function upload() {
       const { url, apikey } = await database();
       const refused = [];
       while (queue.length) {
-        const { slug, tmdb, imdb, rating } = queue[0];
+        const { slug, tmdb, imdb, rating } = queue[0]; // (not .seen, which stays here)
         const r = await fetch(`${url}/rest/v1/rpc/save_lb_rating`, {
           method: "POST",
           headers: { apikey, "Content-Type": "application/json" },
@@ -123,6 +124,7 @@ async function save(page) {
     await set({ queue: [...queue.filter((q) => q.slug !== page.slug), page] });
   });
   await mark("done", page);
+  if (page.seen) await mark("done", page.seen); // the page's own ids, where cinecrab's replaced them
   await set({ last: { slug: page.slug, rating: page.rating } });
   const asked = (await wanted()).some((f) => keys(f).some((k) => keys(page).includes(k)));
   await upload();
