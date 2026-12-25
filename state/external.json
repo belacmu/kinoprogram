@@ -785,8 +785,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-25",
-"tmdbChecked": "2026-12-25",
+"checked": "2026-12-26",
+"tmdbChecked": "2026-12-26",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -1405,23 +1405,6 @@
 "tv": 3,
 "tmdb": 945444,
 "lang": "sv",
-"enFrom": "tmdb"
-},
-"cm-mio-min-mio": {
-"imdb": "tt0093543",
-"imdbAll": [
-"tt0093543"
-],
-"lb": "mio-in-the-land-of-faraway",
-"rt": "m/mio_in_the_land_of_faraway",
-"mc": null,
-"en": "Mio in the Land of Faraway",
-"v": 4,
-"checked": "2026-12-24",
-"tmdbChecked": "2026-12-24",
-"tv": 3,
-"tmdb": 14499,
-"lang": "en",
 "enFrom": "tmdb"
 },
 "cm-monty-pythons-the-meaning-of-life": {
@@ -4099,8 +4082,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-25",
-"tmdbChecked": "2026-12-25",
+"checked": "2026-12-26",
+"tmdbChecked": "2026-12-26",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4406,8 +4389,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-25",
-"tmdbChecked": "2026-12-25",
+"checked": "2026-12-26",
+"tmdbChecked": "2026-12-26",
 "tv": 3,
 "conflict": [
 "tt38708063",
