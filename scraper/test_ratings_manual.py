@@ -39,6 +39,15 @@ def test_wanted():
     got = [x["title"] for x in w.wanted(films, cards, date(2026, 12, 23))]
     assert got == ["never", "oldyear", "rerelease", "old", "norating", "premiered"], got
 
+    # Out more than three months: asked again after a year, and only when it has a showing.
+    show = [{"t": "2026-12-30T18:00"}]
+    films = [film("recent", shows=show), film("yearold", shows=show), film("noshow"), film("new")]
+    cards = {i: {"meta": {"released": "2020-01-01", "lbAt": at, "lbRating": 3}}
+             for i, at in (("recent", "2026-10-01"), ("yearold", "2025-12-01"), ("noshow", "2025-12-01"))}
+    cards["new"] = {"meta": {"released": "2026-11-01", "lbAt": "2026-11-01", "lbRating": 3}}
+    got = [x["title"] for x in w.wanted(films, cards, date(2026, 12, 23))]
+    assert got == ["yearold", "new"], got
+
 
 for name, fn in list(globals().items()):
     if name.startswith("test_"):

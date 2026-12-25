@@ -7,11 +7,15 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => { if (msg === "film
   const { tmdbId, tmdbType } = document.body.dataset;
   const tmdb = tmdbType === "tv" ? 0 : Number(tmdbId) || 0;
   const imdb = document.querySelector('a[href*="imdb.com/title/tt"]')?.href.match(/tt\d+/)?.[0] || "";
-  if (!tmdb && !imdb) return; // not a film page (a bot check, an error)
+  if (!tmdbId && !imdb) return; // not a film page (a bot check, an error)
+  // Opened from cinecrab's list: save under the ids cinecrab has, so the film it asked for is the one that gets the rating.
+  const [, askedImdb = "", askedTmdb = ""] = location.hash.match(/^#cinecrab=(tt\d+)?:(\d+)?$/) || [];
+  const ids = { tmdb: Number(askedTmdb) || tmdb, imdb: askedImdb || imdb };
+  if (!ids.tmdb && !ids.imdb) return;
   const data = [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => s.textContent).join();
   const found = data.match(/"ratingValue"\s*:\s*([\d.]+)/)?.[1]
     || document.querySelector('meta[name="twitter:data2"]')?.content.match(/([\d.]+) out of 5/)?.[1];
-  const r = await chrome.runtime.sendMessage({ type: "page", page: { slug, tmdb, imdb, rating: found ? Number(found) : null } });
+  const r = await chrome.runtime.sendMessage({ type: "page", page: { slug, ...ids, seen: { tmdb, imdb }, rating: found ? Number(found) : null } });
   if (!r) return;
   const box = document.createElement("div");
   box.id = "cinecrab-ratings";

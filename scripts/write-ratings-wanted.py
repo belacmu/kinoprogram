@@ -2,7 +2,8 @@
 """site/ratings-wanted.json: the films whose Letterboxd rating extension/ should fetch when its user opens their pages.
 
 Films with an IMDb or TMDB id that have tickets on sale, or are already out somewhere (a re-release: it has ratings, so it's
-wanted as soon as it shows up). One is wanted when it was never asked, or has a rating over a month old. One without a rating
+wanted as soon as it shows up). One is wanted when it was never asked, or its rating is over a month old; for a film out more than
+three months, over a year old and only if it has a showing again. One without a rating
 is asked again weekly, but not before its first release, and then from that day. Never asked come first. Reads site/data/*.json (scraper/build.py) and
 state/film-registry.json.
 """
@@ -12,7 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NO_RATING_DAYS = 7
-RATED_DAYS = 30
+RATED_DAYS = 30       # a film out in the last NEW_DAYS
+OLD_RATED_DAYS = 365  # an older one, and only when it's showing again
+NEW_DAYS = 91
 
 
 def wanted(films, cards, today):
@@ -27,7 +30,11 @@ def wanted(films, cards, today):
             continue
         at = meta.get("lbAt") or ""
         rated = bool(meta.get("lbRating"))
-        fresh = at > (today - timedelta(days=RATED_DAYS if rated else NO_RATING_DAYS)).isoformat()
+        aged = released < (today - timedelta(days=NEW_DAYS)).isoformat() if released else old
+        days = NO_RATING_DAYS if not rated else OLD_RATED_DAYS if aged else RATED_DAYS
+        fresh = at > (today - timedelta(days=days)).isoformat()
+        if rated and aged and not f.get("shows"):
+            continue
         premiere = released or ("" if old else f.get("premiere") or "")  # a re-release's premiere here says nothing
         if at and not rated and premiere:
             if premiere > today.isoformat():
