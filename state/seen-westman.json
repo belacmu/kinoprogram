@@ -1,6 +1,6 @@
 {
  "baseline": "2026-10-01T07:04",
- "lastDigest": "2026-12-25T12:45",
+ "lastDigest": "2026-12-26T11:52",
  "films": {
   "cc-four-christmases-2008": {
    "since": "2026-12-10T20:39",
@@ -24,11 +24,11 @@
   },
   "cl-hechizo-bienvenidos-hexe": {
    "since": "2026-10-24T12:05",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "since": "2026-10-28T11:53",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "cl-spider-man-brand-new-day": {
    "since": "2026-12-01T23:27",
@@ -36,31 +36,31 @@
   },
   "ev-dancing-on-the-elephant": {
    "since": "2026-11-30T23:42",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "ev-the-stunt-driver": {
    "since": "2026-11-30T23:42",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-BVI20200545": {
    "since": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20240689": {
    "since": "2026-12-18T11:47",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250282": {
    "since": "2026-12-17T12:14",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250806": {
    "since": "2026-11-05T13:24",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20251026": {
    "since": "2026-10-22T10:44",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20251675": {
    "since": "2026-10-27T11:07",
@@ -76,11 +76,11 @@
   },
   "fw-EDI20261256": {
    "since": "2026-12-19T10:55",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20261752": {
    "since": "2026-11-30T23:42",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-UIP20241680": {
    "since": "2026-12-09T11:40",
@@ -92,11 +92,11 @@
   },
   "https-moviescout-ca-movies-10003355": {
    "since": "2026-12-23T12:54",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "https-moviescout-ca-movies-10003552": {
    "since": "2026-12-04T11:59",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "https-moviescout-ca-movies-23692": {
    "since": "2026-12-17T12:14",
@@ -334,7 +334,7 @@
   },
   "cl-hechizo-bienvenidos-hexe": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "cl-hope": {
    "first": "2026-10-01T07:04",
@@ -342,7 +342,7 @@
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "first": "2026-10-01T08:12",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "cl-spider-man-brand-new-day": {
    "first": "2026-10-01T07:04",
@@ -366,7 +366,7 @@
   },
   "ev-dancing-on-the-elephant": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "ev-once-upon-a-time-in-a-cinema": {
    "first": "2026-10-01T07:04",
@@ -386,7 +386,7 @@
   },
   "ev-the-stunt-driver": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "ev-tow": {
    "first": "2026-10-01T07:04",
@@ -394,31 +394,31 @@
   },
   "fw-BVI20200545": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20240689": {
    "first": "2026-10-08T12:40",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20240731": {
    "first": "2026-10-15T12:57",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250047": {
    "first": "2026-10-08T12:40",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250146": {
    "first": "2026-10-01T08:12",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250282": {
    "first": "2026-10-20T13:12",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20250806": {
    "first": "2026-10-01T08:12",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20251018": {
    "first": "2026-10-01T07:04",
@@ -426,7 +426,7 @@
   },
   "fw-EDI20251026": {
    "first": "2026-10-01T08:12",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20251675": {
    "first": "2026-10-24T12:05",
@@ -438,11 +438,11 @@
   },
   "fw-EDI20260132": {
    "first": "2026-10-15T12:57",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20260432": {
    "first": "2026-10-08T12:40",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20260848": {
    "first": "2026-10-01T07:04",
@@ -454,7 +454,7 @@
   },
   "fw-EDI20261052": {
    "first": "2026-10-15T12:57",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20261191": {
    "first": "2026-10-01T07:04",
@@ -466,7 +466,7 @@
   },
   "fw-EDI20261256": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20261593": {
    "first": "2026-10-01T07:04",
@@ -478,7 +478,7 @@
   },
   "fw-EDI20261752": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "fw-EDI20261844": {
    "first": "2026-10-01T07:04",
@@ -602,7 +602,7 @@
   },
   "https-moviescout-ca-movies-10003355": {
    "first": "2026-10-08T12:40",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "https-moviescout-ca-movies-10003378": {
    "first": "2026-10-01T07:04",
@@ -654,7 +654,7 @@
   },
   "https-moviescout-ca-movies-10003552": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-25T12:44"
+   "last": "2026-12-26T11:51"
   },
   "https-moviescout-ca-movies-10003556": {
    "first": "2026-11-06T12:45",
@@ -737,7 +737,7 @@
    "last": "2026-11-20T16:50"
   }
  },
- "lastRun": "2026-12-25T12:44",
+ "lastRun": "2026-12-26T11:51",
  "lastWeekly": "2026-12-25T12:45",
  "shows": {
   "cc-four-christmases-2008": {
@@ -774,7 +774,7 @@
    }
   },
   "cl-hechizo-bienvenidos-hexe": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-08T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
     "2027-01-09T13:30|Gaiety (Glenboro)": "2026-12-20T11:09",
@@ -782,15 +782,15 @@
     "2027-01-08T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-09T14:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-09T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
-    "2027-01-10T13:30|Gaiety (Glenboro)": "2026-12-21T15:14"
+    "2027-01-10T13:30|Gaiety (Glenboro)": "2026-12-21T15:14",
+    "2027-01-01T19:30|Avalon (Souris)": "2026-12-26T11:51"
    }
   },
   "cl-juegos-hambre-amanecer-cosecha": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-01T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-02T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
-    "2026-12-25T16:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-26T14:15|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-27T14:15|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-28T14:15|Landmark Brandon": "2026-12-23T12:54",
@@ -806,7 +806,7 @@
    }
   },
   "ev-dancing-on-the-elephant": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-15T19:30|Evans Theatre": "",
     "2027-01-16T19:30|Evans Theatre": "",
@@ -814,7 +814,7 @@
    }
   },
   "ev-the-stunt-driver": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-22T19:30|Evans Theatre": "",
     "2027-01-23T19:30|Evans Theatre": "",
@@ -822,11 +822,8 @@
    }
   },
   "fw-EDI20250282": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
-    "2026-12-25T15:50|Landmark Brandon": "2026-12-23T12:54",
-    "2026-12-25T18:20|Landmark Brandon": "2026-12-23T12:54",
-    "2026-12-26T11:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-26T13:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-26T15:50|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-26T18:20|Landmark Brandon": "2026-12-23T12:54",
@@ -852,12 +849,11 @@
    }
   },
   "fw-EDI20250806": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2026-12-28T19:30|Gaiety (Glenboro)": "",
     "2026-12-29T19:30|Gaiety (Glenboro)": "",
     "2026-12-30T19:30|Gaiety (Glenboro)": "",
-    "2026-12-26T10:20|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-27T10:20|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-28T10:20|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-29T10:20|Landmark Brandon": "2026-12-23T12:54",
@@ -883,7 +879,7 @@
    }
   },
   "fw-EDI20261256": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-02T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
     "2027-01-03T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
@@ -891,7 +887,7 @@
    }
   },
   "fw-EDI20261752": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
     "2027-01-08T19:30|Evans Theatre": "",
     "2027-01-09T19:30|Evans Theatre": "",
@@ -911,11 +907,8 @@
    }
   },
   "https-moviescout-ca-movies-10003355": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
-    "2026-12-25T15:05|Landmark Brandon": "",
-    "2026-12-25T18:30|Landmark Brandon": "",
-    "2026-12-25T22:20|Landmark Brandon": "",
     "2026-12-26T13:40|Landmark Brandon": "",
     "2026-12-26T16:35|Landmark Brandon": "",
     "2026-12-26T18:30|Landmark Brandon": "",
@@ -943,9 +936,8 @@
    }
   },
   "https-moviescout-ca-movies-10003552": {
-   "last": "2026-12-25T12:44",
+   "last": "2026-12-26T11:51",
    "shows": {
-    "2026-12-26T10:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-27T10:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-28T10:00|Landmark Brandon": "2026-12-23T12:54",
     "2026-12-29T10:00|Landmark Brandon": "2026-12-23T12:54",
@@ -968,6 +960,20 @@
  },
  "events": [
   {
+   "id": "showings|https-moviescout-ca-movies-10003552|2026-12-25T12:44",
+   "type": "showings",
+   "film": "https-moviescout-ca-movies-10003552",
+   "at": "2026-12-25T12:44",
+   "before": 4,
+   "n": 1,
+   "cinemas": [
+    "Landmark Brandon"
+   ],
+   "keys": [
+    "2026-12-31T10:00|Landmark Brandon"
+   ]
+  },
+  {
    "id": "showings|https-moviescout-ca-movies-10003552|2026-12-24T12:43",
    "type": "showings",
    "film": "https-moviescout-ca-movies-10003552",
@@ -987,12 +993,11 @@
    "film": "https-moviescout-ca-movies-10003552",
    "at": "2026-12-23T12:54",
    "before": 2,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2026-12-26T10:00|Landmark Brandon",
     "2026-12-27T10:00|Landmark Brandon",
     "2026-12-28T10:00|Landmark Brandon",
     "2026-12-29T10:00|Landmark Brandon"
@@ -1004,12 +1009,11 @@
    "film": "fw-EDI20250806",
    "at": "2026-12-23T12:54",
    "before": 4,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2026-12-26T10:20|Landmark Brandon",
     "2026-12-27T10:20|Landmark Brandon",
     "2026-12-28T10:20|Landmark Brandon",
     "2026-12-29T10:20|Landmark Brandon"
@@ -1021,14 +1025,11 @@
    "film": "fw-EDI20250282",
    "at": "2026-12-23T12:54",
    "before": 3,
-   "n": 18,
+   "n": 15,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2026-12-25T15:50|Landmark Brandon",
-    "2026-12-25T18:20|Landmark Brandon",
-    "2026-12-26T11:00|Landmark Brandon",
     "2026-12-26T13:00|Landmark Brandon",
     "2026-12-26T15:50|Landmark Brandon",
     "2026-12-26T18:20|Landmark Brandon",
@@ -1052,12 +1053,11 @@
    "film": "cl-juegos-hambre-amanecer-cosecha",
    "at": "2026-12-23T12:54",
    "before": 3,
-   "n": 5,
+   "n": 4,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2026-12-25T16:00|Landmark Brandon",
     "2026-12-26T14:15|Landmark Brandon",
     "2026-12-27T14:15|Landmark Brandon",
     "2026-12-28T14:15|Landmark Brandon",
@@ -4871,36 +4871,6 @@
    "type": "leaving",
    "film": "https-moviescout-ca-movies-22242",
    "at": "2026-10-28T00:00"
-  },
-  {
-   "id": "sale|fw-EDI20251675|2026-10-27T11:07",
-   "type": "sale",
-   "film": "fw-EDI20251675",
-   "at": "2026-10-27T11:07"
-  },
-  {
-   "id": "leaving|fw-UIP20221470|2026-10-27T00:00",
-   "type": "leaving",
-   "film": "fw-UIP20221470",
-   "at": "2026-10-27T00:00"
-  },
-  {
-   "id": "leaving|ev-behind-the-castle-doors|2026-10-27T00:00",
-   "type": "leaving",
-   "film": "ev-behind-the-castle-doors",
-   "at": "2026-10-27T00:00"
-  },
-  {
-   "id": "leaving|cc-the-eyes-of-ghana-2025|2026-10-27T00:00",
-   "type": "leaving",
-   "film": "cc-the-eyes-of-ghana-2025",
-   "at": "2026-10-27T00:00"
-  },
-  {
-   "id": "leaving|cc-behind-the-castle-doors-the-origin-of-the-hilarious-house-of-frightenstein-2025|2026-10-27T00:00",
-   "type": "leaving",
-   "film": "cc-behind-the-castle-doors-the-origin-of-the-hilarious-house-of-frightenstein-2025",
-   "at": "2026-10-27T00:00"
   }
  ]
 }
