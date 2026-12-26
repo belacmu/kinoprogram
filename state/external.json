@@ -3771,6 +3771,12 @@
 "v": 4,
 "checked": "2026-10-05"
 },
+"fw-EDI20261062": {
+"v": 4,
+"checked": "2026-12-26",
+"tmdbChecked": "2026-12-26",
+"tv": 3
+},
 "fw-EDI20261073": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -4724,23 +4730,6 @@
 "checked": "2026-12-21",
 "tmdbChecked": "2026-12-21",
 "tv": 3
-},
-"fw-EUR20000181": {
-"imdb": "tt0268509",
-"imdbAll": [
-"tt0268509"
-],
-"lb": "cabin-fever-2000",
-"rt": null,
-"mc": null,
-"en": "Cabin Fever",
-"v": 4,
-"checked": "2026-11-24",
-"tmdbChecked": "2026-11-24",
-"tv": 3,
-"tmdb": 99216,
-"lang": "no",
-"enFrom": "tmdb"
 },
 "fw-FID20210220": {
 "imdb": "tt13322726",
