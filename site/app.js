@@ -2090,7 +2090,8 @@ function toggleMenu(btn, menu) {
   (menu.querySelector('[aria-checked="true"]') || menu.querySelector("button, a"))?.focus();
 }
 document.addEventListener("click", (e) => {
-  if (!e.target.closest(".dd")) closeMenus();
+  // a click that redrew its own menu (the calendar's month arrows) has left the page by now: it wasn't outside
+  if (e.target.isConnected && !e.target.closest(".dd")) closeMenus();
 });
 document.addEventListener("keydown", (e) => {
   const menu = e.target.closest?.(".menu:not(.cal)");  // the date picker has its own arrow keys
