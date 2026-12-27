@@ -255,7 +255,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
   On first sign-in the device's list is added to the account (existing accounts get it merged in).
 - **Not showing in <location>**: at the top of the Watchlist tab, above the day, a section of the watchlist films this location
   doesn't list (any more, or yet), **shut by default** (its header shows the count and a few titles; not remembered across reloads,
-  like other sections). Not while searching. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
+  like other sections). Not while searching, or with a date picked. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
   showings here"). **Only this location counts: nothing says where else a film plays or played.** Hearts work as usual; there's no
   hide button. The films are looked up with `resolve_films` (one call for all the ids, once per visit), so an old id still finds its
   film; needs Supabase configured (else the section isn't there). Films with no TMDB match show their title card and year only.

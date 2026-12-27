@@ -580,9 +580,9 @@ function renderGrid() {
   const today = localNow().slice(0, 10), chosen = chosenDay(today);
   const withDay = dayMode() && !(state.onlyWatch && !watchedHere()) && !(state.onlyFriends && !friendsHere());
   if (withDay && sections[0]?.key !== DAY_KEY) sections.unshift({ key: DAY_KEY, label: dayTitle(chosen, today), rows: [] });
-  // Watchlist tab: films on it that this location doesn't list, above everything, shut until opened. Not while searching.
+  // Watchlist tab: films on it that this location doesn't list, above everything, shut until opened. Not while searching or with a date picked.
   const listed = sections.length;
-  if (state.onlyWatch && !state.q.trim()) {
+  if (state.onlyWatch && !state.q.trim() && !picked) {
     ensureGhosts();
     const gone = goneHere();
     if (gone.length) sections.unshift({ key: GONE_KEY, label: `Not showing in ${state.data.location}`, rows: gone.map((g) => ({ f: g, ghost: true, onSale: false, hidden: false, meta: ghostMeta(g) })) });

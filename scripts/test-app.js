@@ -117,6 +117,14 @@ async function site() {
     check(calls.length === 1 && calls[0].length === 4 && !calls[0].includes(here.id), `one lookup, only for the ids Oslo doesn't list: ${JSON.stringify(calls[0])}`);
     await shot("1-shut.png");
 
+    const gone = await page.evaluate(() => {
+      const has = () => [...document.querySelectorAll("#grid .sec .lbl")].some((l) => l.textContent.startsWith("Not showing"));
+      setDay(state.data.films.flatMap((f) => f.shows.map((s) => s.t.slice(0, 10))).sort().find((d) => d > localNow().slice(0, 10)));
+      const picked = has();
+      setDay("");
+      return { picked, after: has() };
+    });
+    check(!gone.picked && gone.after, `with a date picked it's left out, and comes back without (${JSON.stringify(gone)})`);
     await page.click("#grid .sec:first-of-type h2 button");
     await page.waitForSelector("#grid .sec:first-of-type .card");
     const cards = await page.$$eval("#grid .sec:first-of-type .card", (cs) => cs.map((c) => ({ id: c.dataset.id, meta: c.querySelector(".m").textContent,
