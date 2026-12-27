@@ -397,6 +397,14 @@ async function site() {
       return { sections: document.querySelectorAll("#grid .sec").length, cards: document.querySelectorAll("#grid .sec .card").length,
         toggle: !!document.querySelector("#grid .sec [data-sec]"), clear: document.querySelector("#grid [data-dayclear]")?.textContent };
     });
+    await page.click("#dayBtn");
+    const month = () => page.$eval("#calMenu .calhead b", (b) => b.textContent);
+    const before = await month(), next = "#calMenu [data-calnav='1']:not(:disabled)";
+    if (await page.$(next)) {
+      await page.click(next);
+      check(await page.isVisible("#calMenu") && await month() !== before, `next month: the calendar stays open (${before} to ${await month()})`);
+    }
+    await page.keyboard.press("Escape");
     check(picked.sections === 1 && picked.cards > 0 && !picked.toggle && picked.clear === "Show all dates", `a picked date: its day only, can't be collapsed, offers all dates (${JSON.stringify(picked)})`);
     await page.click("#grid [data-dayclear]");
     check(await page.evaluate(() => state.day === "" && !document.querySelector("#grid [data-dayclear]") && !!document.querySelector("#grid .sec [data-sec]")), "Show all dates drops the date; sections collapse as before");
