@@ -6,7 +6,7 @@
 "checked": "2026-12-25"
 },
 "cc-avengers-doomsday-2026": {
-"tmdbChecked": "2026-12-26",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "tmdb": 1003596,
 "imdb": "tt21357150",
@@ -16,7 +16,7 @@
 "tt21357150"
 ],
 "v": 4,
-"checked": "2026-12-26",
+"checked": "2026-12-27",
 "source": "moviescout"
 },
 "cc-behemoth-2026": {
@@ -26,8 +26,8 @@
 "tt36415529"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -50,8 +50,8 @@
 "tt31378509"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -62,8 +62,8 @@
 "tt38773219"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -74,8 +74,8 @@
 "tt34966140"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -86,8 +86,8 @@
 "tt38077943"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -98,8 +98,8 @@
 "tt11995650"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -116,10 +116,26 @@
 "tt26735127"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
+},
+"cc-king-2026": {
+"imdb": "tt28228084",
+"imdbAll": [
+"tt28228084"
+],
+"lb": "king-2026",
+"rt": "m/king_2026",
+"mc": "movie/king",
+"en": "King",
+"v": 4,
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
+"tv": 3,
+"tmdb": 1145110,
+"lang": "hi"
 },
 "cc-mr-irrelevant-2026": {
 "imdb": "tt30093348",
@@ -128,8 +144,8 @@
 "tt30093348"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -151,8 +167,8 @@
 "tt34385689"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -163,8 +179,8 @@
 "tt32557122"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -175,8 +191,8 @@
 "tt2321555"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -187,8 +203,8 @@
 "tt34718200"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -199,27 +215,27 @@
 "tt32558705"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
-"cc-violent-night-2-2026": {
-"imdb": "tt32432428",
-"tmdb": 1078446,
+"cc-werwulf-2026": {
+"imdb": "tt35514120",
+"tmdb": 1421903,
 "imdbAll": [
-"tt32432428"
+"tt35514120"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
 "cc-you-can-see-everything-2026": {
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "tmdb": 1765072,
 "lang": "en",
@@ -238,8 +254,8 @@
 "tt34491649"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -2431,8 +2447,8 @@
 },
 "ev-you-can-see-everything": {
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "tmdb": 1765072,
 "lang": "en",
@@ -4436,24 +4452,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261882": {
-"imdb": "tt38708063",
-"imdbAll": [
-"tt38708063"
-],
-"lb": null,
-"rt": "m/the_assassins_2026",
-"mc": null,
-"en": "The Assassin(s)",
-"v": 4,
-"checked": "2026-12-27",
-"tmdbChecked": "2026-12-27",
-"tv": 3,
-"conflict": [
-"tt38708063",
-"tt40378088"
-]
-},
 "fw-EDI20261883": {
 "tmdbChecked": "2026-12-27",
 "tv": 3,
@@ -5025,21 +5023,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-UAV20180266": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 5961,
-"imdb": "tt0083922",
-"en": "Fanny and Alexander",
-"imdbAll": [
-"tt0083922"
-],
-"lb": "fanny-and-alexander",
-"rt": "m/fanny_and_alexander",
-"mc": "movie/fanny-and-alexander",
-"v": 4,
-"checked": "2026-10-03"
-},
 "fw-UAV20237568": {
 "tmdbChecked": "2026-12-27",
 "tv": 3,
@@ -5246,7 +5229,7 @@
 "checked": "2026-12-24"
 },
 "https-moviescout-ca-movies-10002913": {
-"tmdbChecked": "2026-12-26",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "tmdb": 1003596,
 "imdb": "tt21357150",
@@ -5256,7 +5239,7 @@
 "tt21357150"
 ],
 "v": 4,
-"checked": "2026-12-26",
+"checked": "2026-12-27",
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003032": {
@@ -5266,8 +5249,8 @@
 "tt38773219"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5278,8 +5261,8 @@
 "tt2321555"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5290,8 +5273,8 @@
 "tt34966140"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5302,8 +5285,8 @@
 "tt32558705"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5314,8 +5297,8 @@
 "tt11995650"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5326,8 +5309,8 @@
 "tt36415529"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5338,15 +5321,15 @@
 "tt34385689"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003243": {
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "tmdb": 1765072,
 "lang": "en",
@@ -5365,8 +5348,8 @@
 "tt35514120"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5377,8 +5360,8 @@
 "tt34718200"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5389,8 +5372,8 @@
 "tt26735127"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5401,20 +5384,8 @@
 "tt30093348"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003357": {
-"imdb": "tt32432428",
-"tmdb": 1078446,
-"imdbAll": [
-"tt32432428"
-],
-"v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5425,8 +5396,8 @@
 "tt35606013"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5437,8 +5408,8 @@
 "tt6779038"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5449,8 +5420,8 @@
 "tt5500064"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5461,8 +5432,8 @@
 "tt36593129"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5473,8 +5444,8 @@
 "tt34512981"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5485,8 +5456,8 @@
 "tt32557122"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5497,8 +5468,8 @@
 "tt38077943"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5509,8 +5480,8 @@
 "tt34491649"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
@@ -5532,8 +5503,8 @@
 "tt31378509"
 ],
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "source": "moviescout"
 },
