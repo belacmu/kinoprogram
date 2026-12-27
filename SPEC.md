@@ -79,7 +79,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
 - Poster grid; clicking a poster opens the film with all its showings grouped by day, each with a
   ticket link. Deep link: `#film/<id>`. A Share button (the system share sheet on touch devices, "Copy link" on a computer) gives `f/<region>/<id>/` instead: a small generated page (scripts/write-film-pages.py, run by both deploy workflows) with that film's title, text and poster for link previews, which then opens the film; chat apps never see the `#` part.
 - Region switcher (Oslo / Westman / Winnipeg / Costa del Sol), remembered per browser; `?r=westman` links to a region.
-- **One grid with section headers, by when films play**: Playing from today (or tomorrow, or the picked day) · From later this week · From next week ·
+- **One grid with section headers, by when films play**: Playing from today (or tomorrow; a picked day says Playing on it) · From later this week · From next week ·
   Later in <month> · <month>… A film "starts" at its first showing, or its confirmed premiere if
   earlier. Films without a date are left out (they appear only when you search for them).
   - The first section is a chosen day, Today by default (so nothing asks you to pick); once nothing
@@ -255,7 +255,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
   On first sign-in the device's list is added to the account (existing accounts get it merged in).
 - **Not showing in <location>**: at the top of the Watchlist tab, above the day, a section of the watchlist films this location
   doesn't list (any more, or yet), **shut by default** (its header shows the count and a few titles; not remembered across reloads,
-  like other sections). Not while searching. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
+  like other sections). Not while searching, or with a date picked. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
   showings here"). **Only this location counts: nothing says where else a film plays or played.** Hearts work as usual; there's no
   hide button. The films are looked up with `resolve_films` (one call for all the ids, once per visit), so an old id still finds its
   film; needs Supabase configured (else the section isn't there). Films with no TMDB match show their title card and year only.

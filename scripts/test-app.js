@@ -117,6 +117,14 @@ async function site() {
     check(calls.length === 1 && calls[0].length === 4 && !calls[0].includes(here.id), `one lookup, only for the ids Oslo doesn't list: ${JSON.stringify(calls[0])}`);
     await shot("1-shut.png");
 
+    const dated = await page.evaluate(() => {
+      const has = () => [...document.querySelectorAll("#grid .sec .lbl")].some((l) => l.textContent.startsWith("Not showing"));
+      setDay(state.data.films.flatMap((f) => f.shows.map((s) => s.t.slice(0, 10))).sort().find((d) => d > localNow().slice(0, 10)));
+      const picked = has();
+      setDay("");
+      return { picked, after: has() };
+    });
+    check(!dated.picked && dated.after, `with a date picked it's left out, and comes back without (${JSON.stringify(dated)})`);
     await page.click("#grid .sec:first-of-type h2 button");
     await page.waitForSelector("#grid .sec:first-of-type .card");
     const cards = await page.$$eval("#grid .sec:first-of-type .card", (cs) => cs.map((c) => ({ id: c.dataset.id, meta: c.querySelector(".m").textContent,
@@ -395,7 +403,7 @@ async function site() {
       state.collapsed.add(DAY_KEY);  // collapsed before the date was picked: still shown
       setDay(day);
       return { sections: document.querySelectorAll("#grid .sec").length, cards: document.querySelectorAll("#grid .sec .card").length,
-        toggle: !!document.querySelector("#grid .sec [data-sec]"), clear: document.querySelector("#grid [data-dayclear]")?.textContent };
+        title: document.querySelector("#grid .sec .lbl").textContent, toggle: !!document.querySelector("#grid .sec [data-sec]"), clear: document.querySelector("#grid [data-dayclear]")?.textContent };
     });
     await page.click("#dayBtn");
     const month = () => page.$eval("#calMenu .calhead b", (b) => b.textContent);
@@ -405,7 +413,7 @@ async function site() {
       check(await page.isVisible("#calMenu") && await month() !== before, `next month: the calendar stays open (${before} to ${await month()})`);
     }
     await page.keyboard.press("Escape");
-    check(picked.sections === 1 && picked.cards > 0 && !picked.toggle && picked.clear === "Show all dates", `a picked date: its day only, can't be collapsed, offers all dates (${JSON.stringify(picked)})`);
+    check(picked.sections === 1 && picked.cards > 0 && /^Playing (on |tomorrow)/.test(picked.title) && !picked.toggle && picked.clear === "Show all dates", `a picked date: its day only, can't be collapsed, offers all dates (${JSON.stringify(picked)})`);
     await page.click("#grid [data-dayclear]");
     check(await page.evaluate(() => state.day === "" && !document.querySelector("#grid [data-dayclear]") && !!document.querySelector("#grid .sec [data-sec]")), "Show all dates drops the date; sections collapse as before");
 
