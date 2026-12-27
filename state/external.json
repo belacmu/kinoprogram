@@ -439,10 +439,10 @@
 "enFrom": "tmdb"
 },
 "cl-scrooge-fantasmas-navidad": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "cl-vengadores-doomsday": {
 "tmdbChecked": "2026-11-17",
@@ -489,10 +489,10 @@
 "lang": "no"
 },
 "cm-2027-troll-i-eske-januar": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "cm-a-well-for-the-thirsty": {
 "v": 4,
@@ -541,7 +541,7 @@
 },
 "cm-alle-os-og-siloen": {
 "v": 4,
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "tmdb": 1620138,
@@ -802,8 +802,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -1298,7 +1298,7 @@
 },
 "cm-letters-from-vancouver": {
 "v": 4,
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "tmdbChecked": "2026-12-11",
 "tv": 3,
 "tmdb": 787782,
@@ -1527,10 +1527,10 @@
 "enFrom": "tmdb"
 },
 "cm-neighbors-one-week": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "cm-network": {
 "imdb": "tt0074958",
@@ -2029,10 +2029,10 @@
 "lang": "fr"
 },
 "cm-uten-tittel-xviiii": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "cm-where-dragons-live": {
 "v": 4,
@@ -2343,10 +2343,10 @@
 "tv": 3
 },
 "dm-2359315877": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "dm-2372748934": {
 "imdb": "tt29612071",
@@ -2383,10 +2383,10 @@
 "enFrom": "tmdb"
 },
 "dm-2587171187": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "dm-2681277605": {
 "tmdbChecked": "2026-12-25",
@@ -2407,10 +2407,10 @@
 "checked": "2026-12-25"
 },
 "dm-3448715013": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "ev-dancing-on-the-elephant": {
 "tmdbChecked": "2026-12-25",
@@ -2574,13 +2574,13 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20240549": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
 },
 "fw-EDI20240550": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -2789,7 +2789,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20250681": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3017,7 +3017,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20251442": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3040,7 +3040,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20251576": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3102,7 +3102,7 @@
 "en": null
 },
 "fw-EDI20251749": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3138,7 +3138,7 @@
 "checked": "2026-10-04"
 },
 "fw-EDI20260041": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3169,7 +3169,7 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20260207": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -3450,22 +3450,22 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20260715": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "fw-EDI20260748": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
 },
 "fw-EDI20260755": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "fw-EDI20260767": {
 "tmdbChecked": "2026-10-01",
@@ -3513,13 +3513,13 @@
 "checked": "2026-10-05"
 },
 "fw-EDI20260830": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
 },
 "fw-EDI20260840": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-22"
@@ -3672,7 +3672,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20260919": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4072,7 +4072,7 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261520": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4139,8 +4139,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4148,7 +4148,7 @@
 ]
 },
 "fw-EDI20261614": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4446,8 +4446,8 @@
 "mc": null,
 "en": "The Assassin(s)",
 "v": 4,
-"checked": "2026-12-26",
-"tmdbChecked": "2026-12-26",
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "conflict": [
 "tt38708063",
@@ -4455,10 +4455,10 @@
 ]
 },
 "fw-EDI20261883": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-19"
+"checked": "2026-12-27"
 },
 "fw-EDI20261885": {
 "tmdbChecked": "2026-12-20",
@@ -4785,7 +4785,7 @@
 "checked": "2026-12-24"
 },
 "fw-LIV20200059": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4806,13 +4806,13 @@
 "tmdb": 1261032
 },
 "fw-MMF20210051": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
 },
 "fw-MMF20210053": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4866,7 +4866,7 @@
 "enFrom": "tmdb"
 },
 "fw-NOR20230680": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -4940,7 +4940,7 @@
 "enFrom": "tmdb"
 },
 "fw-NOR20240728": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -5041,7 +5041,7 @@
 "checked": "2026-10-03"
 },
 "fw-UAV20237568": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
@@ -5240,7 +5240,7 @@
 "enFrom": "tmdb"
 },
 "fw-YME20240132": {
-"tmdbChecked": "2026-12-19",
+"tmdbChecked": "2026-12-27",
 "tv": 3,
 "v": 4,
 "checked": "2026-12-24"
