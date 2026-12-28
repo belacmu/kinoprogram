@@ -159,7 +159,8 @@ select { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid
 .poster img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
 .card > a:hover .poster img { transform: scale(1.03); }
 .poster .ph { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 10px;
-  font: 800 22px/0.95 var(--display); text-transform: uppercase; color: var(--muted); }
+  font: 800 22px/0.95 var(--display); text-transform: uppercase; color: var(--muted); container-type: inline-size; }
+.poster .ph span { width: 100%; overflow-wrap: anywhere; font-size: clamp(.4em, calc(100cqw / (var(--n) * .56)), 1em); }
 .flag { position: absolute; left: 6px; top: 6px; background: var(--accent); color: var(--accent-ink);
   font: 600 11px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-radius: 3px; }
 .kind { position: absolute; left: 6px; bottom: 6px; background: rgba(10, 12, 16, .7); color: #fff;

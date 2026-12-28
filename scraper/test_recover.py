@@ -53,6 +53,23 @@ def test_recovers_films_from_the_history():
     assert set(created) <= reg.touched and reg.new_aliases["fw-GRI20171335"] == ("cm-pans-labyrint", "history")
 
 
+def test_a_version_falls_back_to_its_film():
+    plain = lambda title: (external.without_edition({"title": title, "alt": "", "runtime": 133}) or {}).get("title")
+    assert plain("Donnie Darko - Director's Cut") == "Donnie Darko"
+    assert plain("Blade Runner: The Final Cut") == "Blade Runner"
+    assert plain("Aliens (Extended Edition)") == "Aliens"
+    assert plain("Vinyl 25th Anniversary Re-Release") == "Vinyl"
+    assert plain("Final Cut") is None and plain("Apocalypse Now Redux") is None and plain("Heat") is None
+    asked = []
+    listing = {"title": "Donnie Darko - Director's Cut", "alt": "", "runtime": 133}
+    look = lambda f: asked.append((f["title"], f["runtime"])) or ({"tmdb": 141} if f["title"] == "Donnie Darko" else None)
+    assert external.first_match(look, listing) == {"tmdb": 141}
+    assert asked == [(listing["title"], 133), ("Donnie Darko", 0)], asked
+    asked.clear()
+    assert external.first_match(lambda f: asked.append(f["title"]) or {"tmdb": 1}, listing) == {"tmdb": 1}
+    assert asked == [listing["title"]], asked  # a version with its own entry keeps it
+
+
 def test_budget_and_no_tmdb():
     reg, asked = registry(), []
     external.tmdb_get = tmdb(asked)

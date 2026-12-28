@@ -52,6 +52,7 @@ are theirs, so the scrapers don't collect them, and a film not matched on TMDB h
 A film shown at more than one source is merged into one entry (normalised title, production year within ±1, so
 two different films with the same title stay separate). Version suffixes such as "– 70mm" and a
 trailing "(1946)" in the title are ignored when matching; the latter is used as the year.
+Another version ("Donnie Darko - Director's Cut", "... Extended Edition") is looked up by its full title first; if nothing matches, as the film itself, without comparing running times. It keeps its listing title.
 
 ## Meal packages
 
@@ -77,7 +78,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
 ## Site (GitHub Pages)
 
 - Poster grid; clicking a poster opens the film with all its showings grouped by day, each with a
-  ticket link. Deep link: `#film/<id>`. A Share button (the system share sheet on touch devices, "Copy link" on a computer) gives `f/<region>/<id>/` instead: a small generated page (scripts/write-film-pages.py, run by both deploy workflows) with that film's title, text and poster for link previews, which then opens the film; chat apps never see the `#` part.
+  ticket link. Deep link: `#film/<id>`. Its "…" menu also has **Google search** (the title and year, in a new tab). A Share button (the system share sheet on touch devices, "Copy link" on a computer) gives `f/<region>/<id>/` instead: a small generated page (scripts/write-film-pages.py, run by both deploy workflows) with that film's title, text and poster for link previews, which then opens the film; chat apps never see the `#` part.
 - Region switcher (Oslo / Westman / Winnipeg / Costa del Sol), remembered per browser; `?r=westman` links to a region.
 - **One grid with section headers, by when films play**: Playing from today (or tomorrow; a picked day says Playing on it) · From later this week · From next week ·
   Later in <month> · <month>… A film "starts" at its first showing, or its confirmed premiere if
