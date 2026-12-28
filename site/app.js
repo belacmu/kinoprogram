@@ -505,10 +505,12 @@ function cardMeta(row) {
 }
 
 let posterEager = 0;  // the first posters of a render load at once; the rest as they near the screen
+// The title on a poster with no image. --n, its longest word's length, shrinks the type until that word fits (.ph in style.css).
+const phText = (title) => `<span style="--n:${Math.max(1, ...title.split(/[\s-]+/).map((w) => w.length))}">${esc(title)}</span>`;
 function posterHtml(f) {
   return `<div class="poster">${f.poster
     ? `<img ${posterEager-- > 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} src="${esc(f.poster)}" alt="" onerror="${f.poster2 ? `this.onerror=function(){this.remove()};this.src='${esc(f.poster2)}'` : "this.remove()"}">`
-    : ""}<div class="ph"${f.poster ? ' aria-hidden="true" style="z-index:-1"' : ""}>${esc(titleOf(f))}</div></div>`;
+    : ""}<div class="ph"${f.poster ? ' aria-hidden="true" style="z-index:-1"' : ""}>${phText(titleOf(f))}</div></div>`;
 }
 
 // Letterboxd rating on the poster: the number, then a star (the star only ever means a rating).
@@ -916,7 +918,7 @@ function renderSkeleton() {
 // One showing as a row: poster | date, time · cinema (+ who is going), film. Opens the showing. For Coming up and for feed posts.
 function comingRow(r, compact) {
   const f = findFilm(r.film), d = asDate(r.at);
-  const poster = compact ? "" : f ? posterHtml(f) : `<div class="poster"><div class="ph" aria-hidden="true">${esc(r.title)}</div></div>`;  // a small poster, when we have the film
+  const poster = compact ? "" : f ? posterHtml(f) : `<div class="poster"><div class="ph" aria-hidden="true">${phText(r.title)}</div></div>`;  // a small poster, when we have the film
   // Status, not a button: if you're going, only that. Signed in, it also says whether it's in your friends' feeds: green with people,
   // or green with the lock in plain ink (private); a guest gets a green check. Otherwise who is going, so you can see it's open to you.
   const fn = r.friends.map((x) => shortName(x.name)), fwho = fn.length > 2 ? `${fn.slice(0, 2).join(", ")} +${fn.length - 2}` : fn.join(", ");
