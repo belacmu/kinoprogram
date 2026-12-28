@@ -91,6 +91,34 @@ class Registry:
         self.kinds.setdefault(alias, kind)
         self.new_aliases[alias] = (fid, self.kinds[alias])
 
+    # What a listing put on a card: dropped when it turns out to have been another film's, to be filled in again.
+    FROM_LISTING = ("director", "runtime", "poster", "countries", "genres", "blurb", "last", "tmdbAt")
+
+    def forget(self, fid):
+        meta = self.films[fid].get("meta") or {}
+        self.films[fid]["meta"] = {k: v for k, v in meta.items() if k not in self.FROM_LISTING}
+        self.films[fid]["year"] = (meta.get("released") or "")[:4]
+        self.touched.add(fid)
+
+    def is_one_of(self, fid, ids):
+        f = self.films.get(fid) or {}
+        return f.get("tmdb") in ids - {None} or f.get("imdb") in ids - {None}
+
+    def move(self, listings, tmdb, now_iso):
+        """Listings that were on the wrong film go to the film with their TMDB id, or a new one. Returns (old, new)."""
+        old = self.film_of(listings[0])
+        for i in listings:
+            del self.aliases[i]
+        new = self.by_ext("tmdb", tmdb)
+        if not new or new == old:
+            new = self.mint(listings[0], now_iso)
+            self.films[new]["tmdb"] = tmdb
+        for i in listings:
+            self.add_alias(i, new, "listing")
+        self.forget(old)
+        print(f"  film ids: {', '.join(listings)} taken off {old}, now {new}")
+        return old, new
+
     def mint(self, listing, now_iso):
         fid, n = listing, 1
         while fid in self.films or fid in self.aliases:
@@ -358,12 +386,48 @@ def showing_id(reg, by_key, fid, s, region):
     return sid
 
 
+def separate(reg, regions, now_iso):
+    """Take listings off a film they have been found not to be (external.refused). Their showings go with them, so plans for
+    them follow. A film named after such a listing keeps its id and gets the right TMDB id instead; the listings that do
+    belong to the old one move off."""
+    corrected = {}  # film id -> the TMDB id it was wrongly given
+    for region, films in regions.items():
+        for f in films:
+            bad = f.get("rejected") or set()
+            wrong = [i for i in f["ids"] if reg.film_of(i) and reg.is_one_of(reg.film_of(i), bad)]
+            if not wrong:
+                continue
+            old, tmdb = reg.film_of(wrong[0]), _ext(f)[0]
+            if old in wrong:
+                corrected[old] = reg.films[old].get("tmdb")
+                reg.films[old]["tmdb"], reg.films[old]["imdb"] = _ext(f)
+                reg.forget(old)
+                continue
+            move_showings(reg, region, f, *reg.move(wrong, tmdb, now_iso))
+    for region, films in regions.items():
+        for f in films:
+            tmdb = _ext(f)[0]
+            mine = [i for i in f["ids"] if reg.film_of(i) in corrected and i != reg.film_of(i) and tmdb == corrected[reg.film_of(i)]]
+            if mine:
+                move_showings(reg, region, f, *reg.move(mine, tmdb, now_iso))
+
+
+def move_showings(reg, region, f, old, new):
+    times = {(s["cinema"], s["t"]) for s in f["shows"]}
+    for sid, (fid, cinema, starts, r, gone) in list(reg.shows.items()):
+        if reg.canon(fid) == old and r == region and (cinema, starts) in times:
+            reg.shows[sid] = (new, cinema, starts, r, gone)
+
+
 def resolve(reg, regions, now_iso, history=None):
     """Give every film in `regions` ({region: [films]}) its stable id. f["ids"] comes in as the film's listing ids and goes out as
     every id the film is known by, the stable id first. Each region's list is combined (see combine()). Returns {region: films}."""
+    separate(reg, regions, now_iso)  # first, so a film's right listings aren't resolved against the wrong ones
     for films in regions.values():
         for f in films:
             f["listings"] = list(f["ids"])
+    for films in regions.values():
+        for f in films:
             f["id"] = resolve_film(reg, f, now_iso)
     if history:
         add_history(reg, history)

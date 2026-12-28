@@ -53,6 +53,7 @@ A film shown at more than one source is merged into one entry (normalised title,
 two different films with the same title stay separate). Version suffixes such as "– 70mm" and a
 trailing "(1946)" in the title are ignored when matching; the latter is used as the year.
 Another version ("Donnie Darko - Director's Cut", "... Extended Edition") is looked up by its full title first; if nothing matches, as the film itself, without comparing running times. It keeps its listing title.
+Matching doesn't settle anything for good. A year taken from the premiere only matches a film's own title. A match is thrown out as soon as the listing's production year and director both contradict it; the listing is matched again, never to that film, and taken off the film record it had joined (its showings, and plans for them, go with it).
 
 ## Meal packages
 

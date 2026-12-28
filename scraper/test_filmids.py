@@ -192,6 +192,35 @@ def test_merged_film_keeps_both_cards():
     assert reg.films["fw-h1"]["meta"] == {"poster": "https://p", "blurb": "Cops.", "last": {"oslo": "2026-11-16"}}
 
 
+def test_a_refused_listing_is_taken_off_the_wrong_film():
+    reg = filmids.Registry()
+    wrong = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=1417668, shows=[("2027-02-17T18:00", "Cinemateket")])
+    filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668), wrong]}, NOW)
+    reg = roundtrip(reg)
+    reg.films["fw-new"]["meta"] = {"director": "George Lucas", "runtime": 121, "released": "2027-05-26", "lb": "star-wars-starfighter"}
+    sid = next(iter(reg.shows))
+    right = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=11, shows=[("2027-02-17T18:00", "Cinemateket")])
+    right["rejected"] = {1417668, "tt28069611"}
+    out = filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668), right]}, LATER)["oslo"]
+    sf, sw = out
+    assert sf["id"] == "fw-new" and sw["id"] == "fw-star" and not set(sf["ids"]) & set(sw["ids"]), (sf["ids"], sw["ids"])
+    assert reg.films["fw-new"]["tmdb"] == 1417668 and reg.films["fw-star"]["tmdb"] == 11
+    assert reg.films["fw-new"]["meta"] == {"released": "2027-05-26", "lb": "star-wars-starfighter"}
+    assert sw["shows"][0]["id"] == sid and reg.shows[sid][0] == "fw-star"  # the same showing, so plans follow
+    assert reg.new_aliases["cm-star-wars"] == ("fw-star", "listing")
+
+
+def test_a_film_named_after_the_wrong_listing_is_corrected():
+    reg = filmids.Registry()
+    filmids.resolve(reg, {"oslo": [film("Star Wars", ["cm-star-wars"], tmdb=1417668)]}, NOW)
+    filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668)]}, LATER)
+    right = film("Star Wars", ["cm-star-wars"], tmdb=11)
+    right["rejected"] = {1417668}
+    out = filmids.resolve(reg, {"oslo": [right, film("Starfighter", ["fw-new"], tmdb=1417668)]}, LATER)["oslo"]
+    assert [f["id"] for f in out] == ["cm-star-wars", "fw-new"] and len(out) == 2, [f["ids"] for f in out]
+    assert reg.films["cm-star-wars"]["tmdb"] == 11 and reg.films["fw-new"]["tmdb"] == 1417668
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

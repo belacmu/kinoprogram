@@ -71,7 +71,8 @@ LISTING_SUFFIX = re.compile(r"\s+[-–]\s+(?:(?:Tamil|Telugu|Malayalam|Hindi|Kan
 # full title matches nothing, since a few versions are films of their own in the databases.
 EDITION = re.compile(r"(?:(?:\s+[-–]|:|\s*\()\s*(?:the\s+)?(?:director['’]?s cut|final cut|ultimate cut|redux|extended(?: cut| edition| version)?"
                      r"|remastered|4k(?: restoration| restored| remaster(?:ed)?)?)"
-                     r"|\s+(?:[-–]\s*|\()?\d+(?:th|st|nd|rd) anniversary(?: edition| re-?release)?)\)?\s*$", re.I)
+                     r"|\s+(?:[-–]\s*|\()?\d+(?:th|st|nd|rd) anniversary(?: edition| re-?release)?"
+                     r"|\s+(?:[-–]\s*|\()?(?:\d+[- ]?års?[- ]?jubileum(?:sutgave|svisning)?|jubileumsutgave|jubileumsvisning))\)?\s*$", re.I)
 
 
 def search_title(t):
@@ -80,12 +81,12 @@ def search_title(t):
 
 
 def without_edition(f):
-    """The listing as the film it's a version of, or None if its title names none. A different cut has its own running
-    time, so none is compared."""
+    """The listing as the film it's a version of, or None if its title names none. A version has its own running time and
+    premiere, so neither is compared (nor the premiere's year taken for the film's)."""
     plain = {k: EDITION.sub("", search_title(f.get(k))) for k in ("title", "alt")}
     if not any(plain[k] != search_title(f.get(k)) for k in plain):
         return None
-    return {**f, **plain, "runtime": 0}
+    return {**f, **plain, "runtime": 0, "premiere": ""}
 
 
 def first_match(look, f):
@@ -132,8 +133,9 @@ def english_title(labels, original_langs, original_titles):
     return en
 
 
-def wikidata(title, year, runtime=0):
-    """Return the one confident match for (title, year), or None. Year is required."""
+def wikidata(title, year, runtime=0, guessed=False):
+    """Return the one confident match for (title, year), or None. Year is required. When it is only guessed (from the
+    premiere), the title must be the film's own, not one of its other names."""
     if not year:
         return None
     q = search_title(title)
@@ -177,7 +179,8 @@ def wikidata(title, year, runtime=0):
         first_year = min((y for y in years if y.isdigit()), default="")
         labels = ents[i].get("labels", {})
         names = {_norm(l["value"]) for l in labels.values()}
-        names |= {_norm(a["value"]) for al in ents[i].get("aliases", {}).values() for a in al}
+        if not guessed:
+            names |= {_norm(a["value"]) for al in ents[i].get("aliases", {}).values() for a in al}
         hits.append({"imdb": imdb, "imdbAll": imdb_all,
                      "lb": next(iter(vals("P6127")), None),
                      "rt": next(iter(vals("P1258")), None),
@@ -188,7 +191,7 @@ def wikidata(title, year, runtime=0):
                      "exact": _norm(q) in names,
                      "runtimeOk": bool(runtime and mins),          # runtime known on both sides and matching
                      "yearExact": first_year == str(year)})
-    if len(hits) > 1:
+    if len(hits) > 1 or guessed:
         hits = [h for h in hits if h["exact"]]
     # Ties between same-title films (Taxi Driver 1976 vs a 1977 Malayalam film): take the single
     # candidate whose running time is confirmed, else the single one first released in our year.
@@ -260,7 +263,8 @@ def tmdb(f, today=None):
                      append_to_response="external_ids,translations,release_dates,alternative_titles")
         names = {_norm(d.get("title")), _norm(d.get("original_title"))}
         names |= {_norm(t["data"].get("title")) for t in d.get("translations", {}).get("translations", []) if t["data"].get("title")}
-        names |= {_norm(a.get("title")) for a in d.get("alternative_titles", {}).get("titles", [])}
+        if f["year"] or not year:  # a year guessed from the premiere: the film's own title only, not its other names
+            names |= {_norm(a.get("title")) for a in d.get("alternative_titles", {}).get("titles", [])}
         if not ours & names:
             continue  # TMDB search is fuzzy; we need an exact title in some language
         rt = d.get("runtime") or 0
@@ -360,6 +364,53 @@ def film_year(f):
     return f["year"] or (f["premiere"][:4] if f.get("premiere") else "")
 
 
+def refused(f, cache):
+    """The TMDB / IMDb ids this listing has been found not to be."""
+    return {x for i in f["ids"] for x in (cache.get(i) or {}).get("rejected", [])}
+
+
+def refuse(f, cache, no, today):
+    """Forget a listing's match; with `v` and `tv` left out, both passes look again this run."""
+    for i in f["ids"]:
+        cache[i] = {"rejected": sorted(no, key=str)}
+
+
+def contradicted(f, rec):
+    """True when the listing's own production year and director both say its match is another film. Asks TMDB about the
+    matched film once, kept in the record."""
+    if not (f.get("year") and f.get("director") and rec.get("tmdb")):
+        return False
+    theirs = rec.get("theirs") or {}
+    if theirs.get("tmdb") != rec["tmdb"]:
+        d = tmdb_get(f"/movie/{rec['tmdb']}", language="en-US", append_to_response="credits")
+        theirs = rec["theirs"] = {
+            "tmdb": rec["tmdb"], "year": (d.get("release_date") or "")[:4],
+            "directors": [c.get("name") for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"]}
+    ours = directors(f["director"])
+    if not (ours and theirs["directors"] and theirs["year"].isdigit() and str(f["year"]).isdigit()):
+        return False
+    return abs(int(theirs["year"]) - int(f["year"])) > 1 and \
+        not same_director(ours, [set(_norm(n).split()) for n in theirs["directors"]])
+
+
+def check_matches(films, cache, today):
+    """Throw out every match the listing now contradicts, however and whenever it was made."""
+    if not tmdb_enabled():
+        return
+    for f in films:
+        rec = next((cache[i] for i in f["ids"] if i in cache), None)
+        if not rec or f.get("knownIds"):
+            continue
+        try:
+            if not contradicted(f, rec):
+                continue
+        except Exception as e:
+            print(f"  ! checking {f['title']}'s match: {e}", file=sys.stderr)
+            continue
+        print(f"  ? {f['title']} ({f['year']}, {f['director']}) isn't tmdb {rec['tmdb']}; matching again")
+        refuse(f, cache, refused(f, cache) | {x for x in (rec.get("tmdb"), rec.get("imdb")) if x}, today)
+
+
 def enrich(films, now, keep_prefixes=()):
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     today = now.strftime("%Y-%m-%d")
@@ -381,6 +432,9 @@ def enrich(films, now, keep_prefixes=()):
         for i in f["ids"]:
             cache[i] = rec
 
+    check_matches(films, cache, today)
+    no = {i: refused(f, cache) for f in films for i in f["ids"]}  # kept here: the passes below rebuild records
+
     todo = []
     for f in films:
         rec = next((cache[i] for i in f["ids"] if i in cache), None)
@@ -396,7 +450,7 @@ def enrich(films, now, keep_prefixes=()):
         for t in [f["alt"], f["title"]]:
             if t:
                 time.sleep(LOOKUP_PAUSE)
-                hit = wikidata(t, film_year(f), f["runtime"])
+                hit = wikidata(t, film_year(f), f["runtime"], guessed=not f["year"])
                 if hit:
                     return hit
         return {}
@@ -415,6 +469,8 @@ def enrich(films, now, keep_prefixes=()):
             print(f"  ! wikidata {f['title']}: {e}", file=sys.stderr)
             continue
         looked += 1
+        if hit and no.get(f["ids"][0], set()) & set(hit.get("imdbAll") or []):
+            hit = {}
         old = next((cache[i] for i in f["ids"] if i in cache), {})
         if hit and not old.get("conflict") and old.get("imdb") in hit["imdbAll"]:
             # The film we already had: keep what TMDB and Letterboxd added (TMDB's IMDb id wins for duplicates).
@@ -449,6 +505,8 @@ def enrich(films, now, keep_prefixes=()):
                 t = first_match(lambda x: tmdb(x, now), f)
                 if not t and old.get("imdb") and not old.get("conflict"):
                     t = tmdb_by_imdb(old["imdb"], f)
+                if t and no.get(f["ids"][0], set()) & {t["tmdb"], t["imdb"]}:
+                    t = None
             except urllib.error.HTTPError as e:
                 print(f"  ! tmdb {f['title']}: {e}", file=sys.stderr)
                 if e.code in (401, 429):
@@ -479,6 +537,18 @@ def enrich(films, now, keep_prefixes=()):
                         rec["enFrom"] = "tmdb"
             for i in f["ids"]:
                 cache[i] = rec
+
+    check_matches(films, cache, today)  # what was matched just now, too
+    for f in films:
+        bad = no.get(f["ids"][0], set()) | refused(f, cache)
+        if not bad:
+            continue
+        f["rejected"] = bad
+        rec = next((cache[i] for i in f["ids"] if i in cache), {})
+        if bad & {rec.get("tmdb"), rec.get("imdb")}:
+            rec = {"v": 4, "checked": today, "tmdbChecked": today, "tv": TMDB_VERSION}
+        for i in f["ids"]:
+            cache[i] = {**rec, "rejected": sorted(bad, key=str)}
 
     matched = 0
     for f in films:
