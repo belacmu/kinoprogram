@@ -67,20 +67,32 @@ LISTING_SUFFIX = re.compile(r"\s+[-–]\s+(?:(?:Tamil|Telugu|Malayalam|Hindi|Kan
                             r"(?:\s+(?:Film|Movie|Version))?|Filmklubben)\s*$", re.I)
 
 
-# Another cut of the same film: "Donnie Darko - Director's Cut", "Blade Runner: The Final Cut". Matched as the film, whatever
-# its running time, and it keeps the listing's title.
-EDITION = re.compile(r"(?:\s+[-–]|:|\s*\()\s*(?:the\s+)?(?:director['’]?s cut|final cut|redux)\)?\s*$", re.I)
+# Another version of a film, named after it: "Donnie Darko - Director's Cut", "Aliens (Extended Edition)". Only used when the
+# full title matches nothing, since a few versions are films of their own in the databases.
+EDITION = re.compile(r"(?:(?:\s+[-–]|:|\s*\()\s*(?:the\s+)?(?:director['’]?s cut|final cut|ultimate cut|redux|extended(?: cut| edition| version)?"
+                     r"|remastered|4k(?: restoration| restored| remaster(?:ed)?)?)"
+                     r"|\s+(?:[-–]\s*|\()?\d+(?:th|st|nd|rd) anniversary(?: edition| re-?release)?)\)?\s*$", re.I)
 
 
 def search_title(t):
-    """The title to look a film up by: without a trailing "(1977)", a listing suffix or the name of a cut."""
-    t = re.sub(r"\s*\(\d{4}\)\s*$", "", t or "")
-    return EDITION.sub("", LISTING_SUFFIX.sub("", t)).strip()
+    """The title to look a film up by: without a trailing "(1977)" or a listing suffix."""
+    return LISTING_SUFFIX.sub("", re.sub(r"\s*\(\d{4}\)\s*$", "", t or "")).strip()
 
 
-def as_film(f):
-    """The listing as it's compared with the film databases: a different cut has its own running time, so none is compared."""
-    return {**f, "runtime": 0} if EDITION.search(f["title"]) else f
+def without_edition(f):
+    """The listing as the film it's a version of, or None if its title names none. A different cut has its own running
+    time, so none is compared."""
+    plain = {k: EDITION.sub("", search_title(f.get(k))) for k in ("title", "alt")}
+    if not any(plain[k] != search_title(f.get(k)) for k in plain):
+        return None
+    return {**f, **plain, "runtime": 0}
+
+
+def first_match(look, f):
+    """look(listing) with the full title, then without the name of its version."""
+    hit = look(f)
+    plain = without_edition(f)
+    return hit or (look(plain) if plain else hit)
 
 
 LANG_CODES = {"Q9027": "sv", "Q9035": "da", "Q188": "de", "Q150": "fr", "Q1321": "es", "Q652": "it",
@@ -381,7 +393,6 @@ def enrich(films, now, keep_prefixes=()):
     todo = todo[:MAX_LOOKUPS]
 
     def look(f):
-        f = as_film(f)
         for t in [f["alt"], f["title"]]:
             if t:
                 time.sleep(LOOKUP_PAUSE)
@@ -393,7 +404,7 @@ def enrich(films, now, keep_prefixes=()):
     looked = 0
     for f in todo:
         try:
-            hit = look(f)
+            hit = first_match(look, f)
         except urllib.error.HTTPError as e:
             if e.code == 429:
                 print("  ! Wikidata asked us to slow down; continuing next run", file=sys.stderr)
@@ -435,7 +446,7 @@ def enrich(films, now, keep_prefixes=()):
                     not stale(old.get("tmdbChecked"), RECHECK_MATCHED_DAYS if old.get("tmdb") else RECHECK_MISSING_DAYS):
                 continue
             try:
-                t = tmdb(as_film(f), now)
+                t = first_match(lambda x: tmdb(x, now), f)
                 if not t and old.get("imdb") and not old.get("conflict"):
                     t = tmdb_by_imdb(old["imdb"], f)
             except urllib.error.HTTPError as e:

@@ -52,7 +52,7 @@ are theirs, so the scrapers don't collect them, and a film not matched on TMDB h
 A film shown at more than one source is merged into one entry (normalised title, production year within ±1, so
 two different films with the same title stay separate). Version suffixes such as "– 70mm" and a
 trailing "(1946)" in the title are ignored when matching; the latter is used as the year.
-Another cut ("Donnie Darko - Director's Cut", "... Final Cut") is matched to TMDB as the film itself, without comparing running times, and keeps its listing title.
+Another version ("Donnie Darko - Director's Cut", "... Extended Edition") is looked up by its full title first; if nothing matches, as the film itself, without comparing running times. It keeps its listing title.
 
 ## Meal packages
 
