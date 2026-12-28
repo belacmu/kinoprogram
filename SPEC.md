@@ -53,6 +53,7 @@ A film shown at more than one source is merged into one entry (normalised title,
 two different films with the same title stay separate). Version suffixes such as "– 70mm" and a
 trailing "(1946)" in the title are ignored when matching; the latter is used as the year.
 Another version ("Donnie Darko - Director's Cut", "... Extended Edition") is looked up by its full title first; if nothing matches, as the film itself, without comparing running times. It keeps its listing title.
+A listing the matching gets wrong can be pinned to the right film (`PINNED` in `external.py`); it is then taken off the film it was wrongly joined to.
 
 ## Meal packages
 

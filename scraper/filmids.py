@@ -91,6 +91,27 @@ class Registry:
         self.kinds.setdefault(alias, kind)
         self.new_aliases[alias] = (fid, self.kinds[alias])
 
+    def unlink(self, listings, tmdb, now_iso):
+        """Take listings whose film is now pinned (external.PINNED) off a film with another TMDB id: they were never that film.
+        They go to the film with the right id, or a new one; their showings go too, so plans for them follow. What the wrong
+        listing put on the other film's card is dropped, to be filled in again from its own listing."""
+        wrong = [i for i in listings if self.film_of(i) not in (None, i) and self.films[self.film_of(i)].get("tmdb") not in (None, tmdb)]
+        if not wrong:
+            return
+        old = self.film_of(wrong[0])
+        for i in wrong:
+            del self.aliases[i]
+        new = self.by_ext("tmdb", tmdb) or self.mint(wrong[0], now_iso)
+        self.films[new]["tmdb"] = tmdb
+        for i in wrong:
+            self.add_alias(i, new, "listing")
+        meta = self.films[old].get("meta") or {}
+        self.films[old]["meta"] = {k: v for k, v in meta.items() if k not in ("director", "runtime", "poster", "countries", "last", "tmdbAt")}
+        self.films[old]["year"] = (meta.get("released") or "")[:4]
+        self.touched |= {old, new}
+        print(f"  film ids: {', '.join(wrong)} taken off {old}, now {new}")
+        return old, new
+
     def mint(self, listing, now_iso):
         fid, n = listing, 1
         while fid in self.films or fid in self.aliases:
@@ -361,9 +382,22 @@ def showing_id(reg, by_key, fid, s, region):
 def resolve(reg, regions, now_iso, history=None):
     """Give every film in `regions` ({region: [films]}) its stable id. f["ids"] comes in as the film's listing ids and goes out as
     every id the film is known by, the stable id first. Each region's list is combined (see combine()). Returns {region: films}."""
+    for r, films in regions.items():  # first, so a film's right listings aren't resolved against the wrong ones
+        for f in films:
+            if not f.get("pinned"):
+                continue
+            moved = reg.unlink(f["ids"], _ext(f)[0], now_iso)
+            if not moved:
+                continue
+            times = {(s["cinema"], s["t"]) for s in f["shows"]}
+            for sid, (fid, cinema, starts, region, gone) in list(reg.shows.items()):
+                if reg.canon(fid) == moved[0] and region == r and (cinema, starts) in times:
+                    reg.shows[sid] = (moved[1], cinema, starts, region, gone)
     for films in regions.values():
         for f in films:
             f["listings"] = list(f["ids"])
+    for films in regions.values():
+        for f in films:
             f["id"] = resolve_film(reg, f, now_iso)
     if history:
         add_history(reg, history)

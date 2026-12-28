@@ -95,6 +95,26 @@ def first_match(look, f):
     return hit or (look(plain) if plain else hit)
 
 
+# Listings the matching gets wrong, by listing id: the right film, instead of whatever was matched. filmids.py also takes a
+# pinned listing off the film it was wrongly joined to.
+STAR_WARS = {"tmdb": 11, "imdb": "tt0076759", "en": "Star Wars", "lang": "en"}
+PINNED = {
+    # "Star Wars (50 års jubileum)": the 1977 film, matched to Star Wars: Starfighter (the year taken from its 2027 premiere).
+    "cm-star-wars": STAR_WARS,
+    "fw-EDI20261859": STAR_WARS,
+}
+
+
+def pin(films, cache, today):
+    for f in films:
+        right = next((PINNED[i] for i in f["ids"] if i in PINNED), None)
+        if right:
+            f["pinned"] = True
+            rec = {**right, "v": 4, "checked": today, "tmdbChecked": today, "tv": TMDB_VERSION}
+            for i in f["ids"]:
+                cache[i] = rec
+
+
 LANG_CODES = {"Q9027": "sv", "Q9035": "da", "Q188": "de", "Q150": "fr", "Q1321": "es", "Q652": "it",
               "Q5146": "pt", "Q7411": "nl", "Q1412": "fi", "Q809": "pl", "Q9043": "nb", "Q25167": "nb"}
 
@@ -480,6 +500,7 @@ def enrich(films, now, keep_prefixes=()):
             for i in f["ids"]:
                 cache[i] = rec
 
+    pin(films, cache, today)
     matched = 0
     for f in films:
         rec = next((cache[i] for i in f["ids"] if i in cache), None)
@@ -490,7 +511,7 @@ def enrich(films, now, keep_prefixes=()):
             matched += 1
             f["ext"] = {k: rec.get(k) for k in ("imdb", "tmdb", "rt", "mc", "lang") if rec.get(k)}
             en = rec.get("en") or ""
-            if en and len(en) < 120 and not EDITION.search(f["title"]) and _norm(en) not in (_norm(f["title"]), _norm(f["alt"])):
+            if en and len(en) < 120 and not (EDITION.search(f["title"]) or f.get("pinned")) and _norm(en) not in (_norm(f["title"]), _norm(f["alt"])):
                 f["ext"]["en"] = en
     # Details (poster, description, …) and Letterboxd are steps 2 and 3 now (details.py, letterboxd.py), kept on each film's card.
     # What this cache held of them goes to their migrate() once, through `legacy`, and is dropped here.
