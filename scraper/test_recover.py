@@ -1,6 +1,9 @@
 """Tests for external.recover_films (watchlist films from before the film registry) and film cards keeping Letterboxd ratings.
 Run: python3 scraper/test_recover.py"""
+import json
+import tempfile
 import sys
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -59,6 +62,7 @@ def test_a_version_falls_back_to_its_film():
     assert plain("Blade Runner: The Final Cut") == "Blade Runner"
     assert plain("Aliens (Extended Edition)") == "Aliens"
     assert plain("Vinyl 25th Anniversary Re-Release") == "Vinyl"
+    assert plain("Star Wars (50 års jubileum)") == "Star Wars"
     assert plain("Final Cut") is None and plain("Apocalypse Now Redux") is None and plain("Heat") is None
     asked = []
     listing = {"title": "Donnie Darko - Director's Cut", "alt": "", "runtime": 133}
@@ -68,6 +72,39 @@ def test_a_version_falls_back_to_its_film():
     asked.clear()
     assert external.first_match(lambda f: asked.append(f["title"]) or {"tmdb": 1}, listing) == {"tmdb": 1}
     assert asked == [listing["title"]], asked  # a version with its own entry keeps it
+
+
+def test_a_contradicted_match_is_thrown_out_and_made_again():
+    """A 50th anniversary listing had been matched to a new film with the same name, by the year of its premiere."""
+    films = {11: ("Star Wars", "1977-05-25", "George Lucas", []),
+             1417668: ("Star Wars: Starfighter", "2027-05-26", "Shawn Levy", ["Star Wars"])}
+
+    def get(path, **params):
+        if path == "/search/movie":
+            return {"results": [{"id": i, "title": t, "original_title": t, "release_date": d} for i, (t, d, _, _) in films.items()]}
+        t, day, director, also = films[int(path.split("/")[-1])]
+        return {"title": t, "original_title": t, "release_date": day, "runtime": 121,
+                "alternative_titles": {"titles": [{"title": a} for a in also]},
+                "credits": {"crew": [{"job": "Director", "name": director}]},
+                "external_ids": {"imdb_id": f"tt{int(path.split('/')[-1]):07d}"}}
+
+    saved = external.tmdb_get, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE
+    with tempfile.TemporaryDirectory() as tmp:
+        external.tmdb_get, external.tmdb_enabled, external.wikidata = get, lambda: True, lambda *a, **k: None
+        external.CACHE, external.LOOKUP_PAUSE = Path(tmp) / "external.json", 0
+        old = {"tmdb": 1417668, "imdb": "tt1417668", "v": 4, "checked": "2026-12-20", "tmdbChecked": "2026-12-20", "tv": 3}
+        external.CACHE.write_text(json.dumps({"cm-star-wars": old}))
+        f = {"id": "cm-star-wars", "ids": ["cm-star-wars"], "title": "Star Wars (50 års jubileum)", "alt": "", "year": "1977",
+             "director": "George Lucas", "runtime": 121, "premiere": "", "status": "on_sale", "shows": []}
+        try:
+            for day in (28, 29):  # and it stays that way
+                external.enrich([f], datetime(2026, 12, day))
+                assert f["ext"]["tmdb"] == 11 and 1417668 in f["rejected"], f
+            # A year guessed from the premiere doesn't match by one of a film's other names.
+            guess = {**f, "title": "Star Wars", "year": "", "director": "", "runtime": 0, "premiere": "2027-02-19"}
+            assert external.tmdb(guess, datetime(2026, 12, 28)) is None
+        finally:
+            external.tmdb_get, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE = saved
 
 
 def test_budget_and_no_tmdb():
