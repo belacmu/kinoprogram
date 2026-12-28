@@ -259,6 +259,218 @@
 "tv": 3,
 "source": "moviescout"
 },
+"cl-angry-birds-3-pelicula": {
+"imdb": "tt32557122",
+"imdbAll": [
+"tt32557122"
+],
+"lb": "the-angry-birds-movie-3",
+"rt": "m/the_angry_birds_movie_3",
+"mc": null,
+"en": "The Angry Birds Movie 3",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1300926,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-ano-cero-nacimiento-cristo": {
+"imdb": "tt34491649",
+"imdbAll": [
+"tt34491649"
+],
+"lb": "zero-ad",
+"rt": "m/zero_ad",
+"mc": null,
+"en": "Zero A.D.: The Birth of Christ",
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1408207,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-bola-negra": {
+"imdb": "tt35511966",
+"imdbAll": [
+"tt35511966"
+],
+"lb": "the-black-ball-2026",
+"rt": "m/la_bola_negra",
+"mc": "movie/the-black-ball",
+"en": "La bola negra",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1422041,
+"lang": "es"
+},
+"cl-bts-world-tour-arirang-in-jakarta": {
+"tmdbChecked": "2026-12-03",
+"tv": 3,
+"v": 4,
+"checked": "2026-11-28",
+"tmdb": 1820088,
+"lang": "ko",
+"imdb": "tt50488328",
+"en": null
+},
+"cl-charlie-superperro": {
+"imdb": "tt29612071",
+"imdbAll": [
+"tt29612071"
+],
+"lb": "charlie-the-wonderdog",
+"rt": "m/charlie_the_wonderdog",
+"mc": "movie/charlie-the-wonderdog",
+"en": "Charlie the Wonderdog",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1276521,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-concierto-fin-ano-26-27": {
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3
+},
+"cl-dune-parte-tres": {
+"tmdbChecked": "2026-11-17",
+"tv": 3,
+"v": 4,
+"checked": "2026-11-13",
+"tmdb": 1170608,
+"lang": "en",
+"imdb": "tt31378509",
+"en": "Dune: Part Three",
+"enFrom": "tmdb"
+},
+"cl-gato-sombrero": {
+"imdb": "tt2321555",
+"imdbAll": [
+"tt2321555"
+],
+"lb": "the-cat-in-the-hat-2026",
+"rt": "m/the_cat_in_the_hat",
+"mc": "movie/the-cat-in-the-hat-2026",
+"en": "The Cat in the Hat",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1117898,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-hechizo-bienvenidos-hexe": {
+"imdb": "tt38077943",
+"imdbAll": [
+"tt38077943"
+],
+"lb": "hexed-2026",
+"rt": "m/hexed_2026",
+"mc": "movie/hexed",
+"en": "Hexed",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1538497,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-juegos-hambre-amanecer-cosecha": {
+"imdb": "tt32558705",
+"imdbAll": [
+"tt32558705"
+],
+"lb": "the-hunger-games-sunrise-on-the-reaping",
+"rt": "m/the_hunger_games_sunrise_on_the_reaping",
+"mc": "movie/the-hunger-games-sunrise-on-the-reaping",
+"en": "The Hunger Games: Sunrise on the Reaping",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1300968,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-jumanji-mundo-abierto": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1260649,
+"lang": "en",
+"imdb": "tt26735127",
+"en": "Jumanji: Open World",
+"enFrom": "tmdb"
+},
+"cl-licantropo": {
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1421903,
+"lang": "en",
+"imdb": "tt35514120",
+"en": "Werwulf",
+"enFrom": "tmdb"
+},
+"cl-puedes-verlo-todo": {
+"imdb": "tt45368240",
+"imdbAll": [
+"tt45368240"
+],
+"lb": "you-can-see-everything",
+"rt": "m/you_can_see_everything",
+"mc": "movie/you-can-see-everything",
+"en": "You Can See Everything",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1765072,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cl-ratones-ataque-operacion-navidad": {
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1427833,
+"lang": "no",
+"imdb": "tt35727399",
+"en": "A Mouse Hunt for Christmas",
+"enFrom": "tmdb"
+},
+"cl-scrooge-fantasmas-navidad": {
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3
+},
+"cl-vengadores-doomsday": {
+"tmdbChecked": "2026-11-17",
+"tv": 3,
+"v": 4,
+"checked": "2026-11-13",
+"tmdb": 1003596,
+"lang": "en",
+"imdb": "tt21357150",
+"en": "Avengers: Doomsday",
+"enFrom": "tmdb"
+},
 "cm-12-edsvorne-menn": {
 "imdb": "tt0050083",
 "imdbAll": [
@@ -606,8 +818,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-27",
-"tmdbChecked": "2026-12-27",
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
 "tv": 3,
 "conflict": [
 "tt0240433",
@@ -3124,6 +3336,22 @@
 "tmdb": 1309373,
 "enFrom": "tmdb"
 },
+"fw-EDI20260564": {
+"imdb": "tt25399154",
+"imdbAll": [
+"tt25399154"
+],
+"lb": "rose-2026",
+"rt": "m/rose_2026",
+"mc": "movie/rose-2026",
+"en": null,
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1176962,
+"lang": "de"
+},
 "fw-EDI20260565": {
 "tmdbChecked": "2026-10-01",
 "tv": 2,
@@ -3217,6 +3445,23 @@
 "mc": null,
 "v": 4,
 "checked": "2026-10-05"
+},
+"fw-EDI20260632": {
+"imdb": "tt39368552",
+"imdbAll": [
+"tt39368552"
+],
+"lb": "siri-hustvedt-dance-around-the-self",
+"rt": null,
+"mc": null,
+"en": "Siri Hustvedt – Dance Around the Self",
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1616153,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260645": {
 "tmdbChecked": "2026-10-01",
@@ -3943,8 +4188,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-27",
-"tmdbChecked": "2026-12-27",
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
 "tv": 3,
 "conflict": [
 "tt1764551",
@@ -4247,10 +4492,10 @@
 "checked": "2026-12-27"
 },
 "fw-EDI20261885": {
-"tmdbChecked": "2026-12-20",
+"tmdbChecked": "2026-12-28",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-20"
+"checked": "2026-12-28"
 },
 "fw-EDI20261899": {
 "v": 4,
@@ -4800,12 +5045,6 @@
 "tmdb": 1124,
 "lang": "en",
 "enFrom": "tmdb"
-},
-"fw-UAV20237568": {
-"tmdbChecked": "2026-12-27",
-"tv": 3,
-"v": 4,
-"checked": "2026-12-24"
 },
 "fw-UIP20120756": {
 "imdb": "tt2194499",
