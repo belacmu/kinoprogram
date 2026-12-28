@@ -347,6 +347,9 @@ async function site() {
     });
     await page.waitForSelector("#film[open] .ph9");
     const one = await page.evaluate(() => ({ hash: location.hash, back: !!document.querySelector("#film .backrow"), list: !!document.querySelector("#film .days") }));
+    const google = await page.$$eval('#sheetMoreMenu a[role="menuitem"]', (as) => { const a = as.find((x) => x.textContent.startsWith("Google search")); return a && { q: new URL(a.href).searchParams.get("q"), target: a.target }; });
+    const wanted = await page.evaluate(() => { const f = state.data.films.find((x) => "#film/" + encodeURIComponent(x.id) === location.hash.split("/").slice(0, 2).join("/")); return f && [titleOf(f), f.year].filter(Boolean).join(" "); });
+    check(google?.target === "_blank" && !!google.q && (!wanted || google.q === wanted), `the menu's Google search: title and year, in a new tab (${JSON.stringify(google)})`);
     check(one.hash === single && !one.back && !one.list, `one showing: opens straight on its page, no All showings pill (${JSON.stringify(one)})`);
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
