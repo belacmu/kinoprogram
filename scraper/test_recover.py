@@ -53,6 +53,16 @@ def test_recovers_films_from_the_history():
     assert set(created) <= reg.touched and reg.new_aliases["fw-GRI20171335"] == ("cm-pans-labyrint", "history")
 
 
+def test_a_cut_matches_its_film():
+    assert external.search_title("Donnie Darko - Director's Cut") == "Donnie Darko"
+    assert external.search_title("Blade Runner: The Final Cut") == "Blade Runner"
+    assert external.search_title("Apocalypse Now Redux") == "Apocalypse Now Redux"  # part of the name
+    assert external.search_title("Final Cut") == "Final Cut"
+    listing = {"title": "Donnie Darko - Director's Cut", "runtime": 133}
+    assert external.as_film(listing)["runtime"] == 0 and listing["runtime"] == 133
+    assert external.as_film({"title": "Heat", "runtime": 170})["runtime"] == 170
+
+
 def test_budget_and_no_tmdb():
     reg, asked = registry(), []
     external.tmdb_get = tmdb(asked)
