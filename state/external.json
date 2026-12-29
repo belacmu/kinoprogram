@@ -1,4 +1,21 @@
 {
+"cc-angry-birds-3-2026": {
+"imdb": "tt32557122",
+"imdbAll": [
+"tt32557122"
+],
+"lb": "the-angry-birds-movie-3",
+"rt": "m/the_angry_birds_movie_3",
+"mc": "movie/the-angry-birds-movie-3",
+"en": "The Angry Birds Movie 3",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1300926,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "cc-athimanoharam-2026": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
@@ -126,6 +143,22 @@
 "tv": 4,
 "source": "moviescout"
 },
+"cc-kabhi-khushi-kabhie-gham-2001": {
+"imdb": "tt0248126",
+"imdbAll": [
+"tt0248126"
+],
+"lb": "kabhi-khushi-kabhie-gham",
+"rt": "m/kabhi_khushi_kabhie_gham",
+"mc": null,
+"en": "Sometimes Happiness Sometimes Sadness...",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 10757,
+"lang": "hi"
+},
 "cc-king-2026": {
 "imdb": "tt28228084",
 "imdbAll": [
@@ -176,6 +209,23 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "source": "moviescout"
+},
+"cc-pendulum-2026": {
+"imdb": "tt34378250",
+"imdbAll": [
+"tt34378250"
+],
+"lb": "pendulum-1",
+"rt": "m/pendulum_2027",
+"mc": "movie/pendulum",
+"en": "Pendulum",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1380163,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "cc-the-angry-birds-movie-3-2026": {
 "imdb": "tt32557122",
@@ -5261,17 +5311,6 @@
 "tv": 3,
 "tmdb": 1061798,
 "lang": "fr"
-},
-"fw-EDI20261798": {
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 1820088,
-"lang": "en",
-"imdb": "tt50488328",
-"en": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-"enFrom": "tmdb"
 },
 "fw-EDI20261800": {
 "imdb": "tt0464106",
