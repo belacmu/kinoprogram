@@ -1790,7 +1790,7 @@ function route() {
     openFilm(hashParts().id || m[1]);
     return;
   }
-  if ($("film").open) $("film").close();
+  if ($("film").open) { state.closedByRoute = true; $("film").close(); }
   if (location.hash === "#feed" || location.hash === "#new") setPage("feed");  // #new: the old "What's new" link
   else setPage("films");
 }
@@ -1802,7 +1802,11 @@ $("film").addEventListener("close", () => {
   state.sheetCinemas.clear();
   state.sheetTags.clear();
   state.sheetDay = "";
-  if (location.hash.startsWith("#film/")) history.pushState("", document.title, location.pathname + location.search + (state.page === "films" ? "#films" : "#feed"));
+  // Closed by hand: take the film out of the address. Not when route() closed it: the address has moved on, and since this
+  // event arrives late, it may already name the next film, which this would undo.
+  const byRoute = state.closedByRoute;
+  state.closedByRoute = false;
+  if (!byRoute && !$("film").open && location.hash.startsWith("#film/")) history.pushState("", document.title, location.pathname + location.search + (state.page === "films" ? "#films" : "#feed"));
   render();  // back in the feed or list: show any heart or hide changes
 });
 // ---------------------------------------------------------------- the page behind an open dialog stays still

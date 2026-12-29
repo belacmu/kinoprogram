@@ -339,6 +339,15 @@ async function site() {
     check(pageOf.edge === "dotted", `the showing page's card has the dotted ticket edge (${pageOf.edge})`);
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
+    // A sheet closed by its address, and another asked for before the close event has arrived: the second one opens.
+    await page.evaluate((h) => { location.hash = h; }, many.hash);
+    await page.waitForSelector("#film[open] .ph9");
+    await page.evaluate((h) => { location.hash = ""; route(); location.hash = h; }, many.hash);
+    await page.waitForTimeout(300);
+    const reopened = await page.evaluate(() => ({ open: $("film").open, hash: location.hash }));
+    check(reopened.open && reopened.hash === many.hash, `a film asked for straight after closing one opens (${JSON.stringify(reopened)})`);
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(200);
     const single = await page.evaluate(() => {
       const now = localNow(), f = state.data.films.find((x) => x.shows.some((s) => s.t >= now));
       f.shows = [f.shows.find((s) => s.t >= now)];
@@ -374,6 +383,7 @@ async function site() {
     }));
     await inView.click();
     await page.waitForSelector("#film[open]");
+    const opened = await page.evaluate(() => ({ pinnedAt, height: parseInt(document.body.style.top) && document.body.scrollHeight }));
     const kb = async (height) => {
       await page.evaluate((h) => { __vv.height = h; __vv.dispatchEvent(new Event("resize")); }, height);
       await page.waitForTimeout(100);
@@ -396,7 +406,9 @@ async function site() {
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
     const after = await page.evaluate(() => ({ pinned: document.body.style.position, y: window.scrollY }));
-    check(after.pinned === "" && after.y === listAt, `closed: the page is free again, where it was (${JSON.stringify(after)}, was ${listAt})`);
+    // (The detail after "was": this has failed now and then in CI only, and says whether the page was short or moved.)
+    const detail = await page.evaluate(() => ({ height: document.documentElement.scrollHeight, cards: document.querySelectorAll("#grid .card").length }));
+    check(after.pinned === "" && after.y === listAt, `closed: the page is free again, where it was (${JSON.stringify(after)}, was ${listAt}; ${JSON.stringify({ opened, detail })})`);
     await shot("6-phone.png");
 
     // A picked date lists that day only, in a section that can't be collapsed, and ends with a way to drop the date.
