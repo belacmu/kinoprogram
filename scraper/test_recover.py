@@ -107,6 +107,24 @@ def test_a_contradicted_match_is_thrown_out_and_made_again():
             external.tmdb_get, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE = saved
 
 
+def test_new_matching_rules_retry_the_misses_at_once():
+    saved = external.tmdb, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE
+    asked = []
+    with tempfile.TemporaryDirectory() as tmp:
+        external.tmdb = lambda f, now=None: asked.append(f["title"])
+        external.tmdb_enabled, external.wikidata = lambda: True, lambda *a, **k: None
+        external.CACHE, external.LOOKUP_PAUSE = Path(tmp) / "external.json", 0
+        done = {"v": 4, "checked": "2026-12-28", "tmdbChecked": "2026-12-28", "tv": 3}
+        external.CACHE.write_text(json.dumps({"fw-miss": done, "fw-hit": {**done, "tmdb": 1, "imdb": "tt0000001"}}))
+        films = [{"id": i, "ids": [i], "title": i, "alt": "", "year": "2001", "director": "", "runtime": 0, "premiere": "",
+                  "status": "on_sale", "shows": []} for i in ("fw-miss", "fw-hit")]
+        try:
+            external.enrich(films, datetime(2026, 12, 29))
+            assert asked == ["fw-miss"], asked  # a match made under the old rules stands until its normal re-check
+        finally:
+            external.tmdb, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE = saved
+
+
 def test_budget_and_no_tmdb():
     reg, asked = registry(), []
     external.tmdb_get = tmdb(asked)

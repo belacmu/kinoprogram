@@ -208,6 +208,14 @@ def test_a_refused_listing_is_taken_off_the_wrong_film():
     assert reg.films["fw-new"]["meta"] == {"released": "2027-05-26", "lb": "star-wars-starfighter"}
     assert sw["shows"][0]["id"] == sid and reg.shows[sid][0] == "fw-star"  # the same showing, so plans follow
     assert reg.new_aliases["cm-star-wars"] == ("fw-star", "listing")
+    json.dumps(out)  # the films go into the data files as they are
+
+    # The listing was moved but its region's showings weren't written: the next run still moves them.
+    reg.shows[sid] = ("fw-new", *reg.shows[sid][1:])
+    again = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=11, shows=[("2027-02-17T18:00", "Cinemateket")])
+    again["rejected"] = {1417668}
+    out = filmids.resolve(reg, {"oslo": [again]}, LATER)["oslo"]
+    assert out[0]["shows"][0]["id"] == sid and reg.shows[sid][0] == "fw-star" and "rejected" not in out[0]
 
 
 def test_a_film_named_after_the_wrong_listing_is_corrected():

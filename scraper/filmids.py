@@ -403,19 +403,29 @@ def separate(reg, regions, now_iso):
                 reg.films[old]["tmdb"], reg.films[old]["imdb"] = _ext(f)
                 reg.forget(old)
                 continue
-            move_showings(reg, region, f, *reg.move(wrong, tmdb, now_iso))
+            reg.move(wrong, tmdb, now_iso)
     for region, films in regions.items():
         for f in films:
             tmdb = _ext(f)[0]
             mine = [i for i in f["ids"] if reg.film_of(i) in corrected and i != reg.film_of(i) and tmdb == corrected[reg.film_of(i)]]
             if mine:
-                move_showings(reg, region, f, *reg.move(mine, tmdb, now_iso))
+                old, new = reg.move(mine, tmdb, now_iso)
+                move_showings(reg, region, f, lambda film: film == old)
+    for region, films in regions.items():
+        for f in films:
+            # Also in a later run than the one that moved the listing (a region whose data couldn't be written that time).
+            bad = f.pop("rejected", None)  # (not for the data files)
+            if bad:
+                move_showings(reg, region, f, lambda film: reg.is_one_of(film, bad))
 
 
-def move_showings(reg, region, f, old, new):
+def move_showings(reg, region, f, was):
+    """The listing's showings still under a film it was taken off (`was(film id)`) go to its own film, keeping their ids."""
+    new = next((reg.film_of(i) for i in f["ids"] if reg.film_of(i)), None)
     times = {(s["cinema"], s["t"]) for s in f["shows"]}
     for sid, (fid, cinema, starts, r, gone) in list(reg.shows.items()):
-        if reg.canon(fid) == old and r == region and (cinema, starts) in times:
+        old = reg.canon(fid)
+        if new and old != new and r == region and (cinema, starts) in times and was(old):
             reg.shows[sid] = (new, cinema, starts, r, gone)
 
 
