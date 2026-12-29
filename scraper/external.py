@@ -209,7 +209,7 @@ def wikidata(title, year, runtime=0, guessed=False):
 # ---------------------------------------------------------------- TMDB (optional, needs a key)
 
 TMDB = "https://api.themoviedb.org/3"
-TMDB_VERSION = 3  # bump to re-check films on TMDB after a rule change (3: title folding, suffixes, no-year, IMDb, director)
+TMDB_VERSION = 4  # bump to re-check films on TMDB after a rule change (4: versions of a film, guessed years)
 # A film with no year matches only a TMDB film that is the single one with exactly its title, and is either well known
 # or new (released within this many days, or coming): a new film named like an old one must not get the old one's page.
 NO_YEAR_MIN_VOTES = 1000
@@ -498,7 +498,7 @@ def enrich(films, now, keep_prefixes=()):
                 continue
             old = next((cache[i] for i in f["ids"] if i in cache), {})
             # A film matched under the old rules keeps its match until its normal re-check; one not matched is tried again.
-            if (old.get("tv") == TMDB_VERSION or (old.get("tmdb") and old.get("tv") == 2)) and \
+            if (old.get("tv") == TMDB_VERSION or (old.get("tmdb") and old.get("tv") in (2, 3))) and \
                     not stale(old.get("tmdbChecked"), RECHECK_MATCHED_DAYS if old.get("tmdb") else RECHECK_MISSING_DAYS):
                 continue
             try:
