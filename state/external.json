@@ -2027,6 +2027,30 @@
 ]
 }
 },
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 14499,
+"year": "1987",
+"directors": [
+"Vladimir Grammatikov"
+]
+}
+},
 "cm-monty-pythons-the-meaning-of-life": {
 "imdb": "tt0085959",
 "imdbAll": [
