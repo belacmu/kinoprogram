@@ -518,6 +518,9 @@ dialog { overscroll-behavior: contain; }
 .stub.going:has(.pr) { padding-right: 11px; }
 /* Kinoklubb, under a film's poster. */
 .card .m .club { display: table; margin-top: 4px; padding: 3px 5px; border-radius: 3px; background: var(--chip); color: var(--ink); font: 600 10px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; }
+.card .m .sale svg { vertical-align: -4px; margin-left: 2px; }
+.card .m .sale svg > circle:first-child { fill: var(--soon); }
+.card .m .sale path, .card .m .sale circle ~ circle { fill: none; stroke: var(--bg); stroke-width: 2; stroke-linecap: round; }
 /* The showing's page: the chip by the date, and what a price takes under the details. */
 .ph9 .dtrow { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 4px 8px; }
 .ph9 .how { margin-top: 3px; font-size: 12px; line-height: 1.35; color: var(--soon); }
