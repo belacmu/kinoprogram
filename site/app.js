@@ -133,7 +133,7 @@ function priceMark(s) {
 const priceNeeds = (s) => !priceMark(s) || s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
 const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}${priceNeeds(s) ? " cond" : ""}">${esc(priceMark(s))}</span>` : "";
 // On the showing's own page the chip sits by the date; under the showing's details, what it takes and where to get it.
-const KINOKLUBB_URL = "https://www.kinoklubb.no/artikkel/slik-kjoper-du-billett-til-halv-pris";  // how members get half price
+const KINOKLUBB_URL = "https://www.kinoklubb.no/";
 function priceHowHtml(s) {
   if (!priceMark(s)) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
