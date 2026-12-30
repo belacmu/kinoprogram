@@ -309,12 +309,23 @@ def same_named(reg, f):
     return found[0] if len(found) == 1 else None
 
 
+def borrow(f, film):
+    """A listing joined by title takes what a matched listing would have had: the ids (details.apply and letterboxd.apply give
+    the poster, description and rating to listings that have them) and what else it lacks from the film's card. Its title
+    stays as listed, so the next new listing is found the same way."""
+    f["ext"] = {k: film[k] for k in ("tmdb", "imdb") if film.get(k)}
+    meta = film.get("meta") or {}
+    for k in ("director", "genres", "countries", "runtime"):
+        f[k] = f.get(k) or meta.get(k) or f.get(k)
+
+
 def resolve_film(reg, f, now_iso):
     """The stable id for one scraped film (its listing ids are f["ids"]). Records new aliases and merges in `reg`."""
     listings = list(f["ids"])
     tmdb, imdb = _ext(f)
+    named = same_named(reg, f)
     cands = []
-    for c in [reg.film_of(i) for i in listings] + [reg.by_ext("tmdb", tmdb), reg.by_ext("imdb", imdb), same_named(reg, f)]:
+    for c in [reg.film_of(i) for i in listings] + [reg.by_ext("tmdb", tmdb), reg.by_ext("imdb", imdb), named]:
         if c and c not in cands:
             cands.append(c)
     if not cands:
@@ -341,6 +352,8 @@ def resolve_film(reg, f, now_iso):
             reg.add_alias(i, fid, "listing")
         # A listing already belonging to a different film (a clash above) stays where it is.
     film = reg.films[fid]
+    if named and reg.canon(named) == fid:
+        borrow(f, film)
     # One title for the film whatever region ran last: the English one if known, else the first seen.
     film["title"] = (f.get("ext") or {}).get("en") or film.get("title") or f["title"]
     film["year"] = f.get("year") or film.get("year", "")

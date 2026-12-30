@@ -1323,3 +1323,6 @@ div.jointile.prow2 { flex-direction: row; }
 .cu .cstat .cfeed { display: inline-flex; }
 .cu .cstat .cfeed svg { width: 14px; height: 14px; }
 .cu .cstat.you.private .cfeed { color: var(--ink); }
+/* Screenshots in a "What's new" post. */
+.upshot { display: block; margin-top: 12px; }
+.upshot img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }

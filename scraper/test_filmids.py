@@ -59,6 +59,7 @@ def test_listing_without_ids_takes_the_known_film_of_the_same_title_and_year():
     reg = roundtrip(reg)
     out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-1"], shows=[("2027-01-24T12:00", "Deichman Bjørvika")])]}, LATER)
     assert out["oslo"][0]["id"] == "fw-shaun", out["oslo"][0]["id"]
+    assert out["oslo"][0]["ext"] == {"tmdb": 1477104}, out["oslo"][0]["ext"]  # so it gets the poster and rating
     # One registered on its own earlier joins it too.
     reg.mint("dm-2", NOW)
     out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-2"])]}, LATER)
