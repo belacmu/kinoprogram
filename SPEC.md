@@ -77,10 +77,10 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
 - **Campaigns**: `scraper/campaigns.json`, kept by hand, a list of `{"from", "to", "price" or "half": true, "cinemas", "label",
   "url", "need"}` (`need`: what it takes, if not everyone gets it; dates YYYY-MM-DD, `cinemas` empty for all). Den store kinodagen (first Saturday of November, Nordisk and ODEON) is built in.
 - **Kinoklubb** comes from Filmweb's flag on each showing.
-- A price not everyone gets says so: the chip is hollow and the ticket reads "with Kinoklubb" or "with LetsDeal code"; a
+- A price not everyone gets says so: the chip is hollow and the ticket reads "* with Kinoklubb" or "* with LetsDeal code"; a
   solid chip is a price anyone pays.
 - On the site: a chip on the showing's ticket and page ("Free", "½ price", or the price when it is cheap, needs a code, or
-  is over 250 kr), a "Kinoklubb" band on the poster (which says nothing about price), and a **Price: Cheap** filter (kept on the device; the email ignores it).
+  is over 250 kr), "Kinoklubb" under the film's poster (which says nothing about price), and a **Price: Cheap** filter (kept on the device; the email ignores it).
 
 ## Definitions
 
@@ -346,7 +346,9 @@ Data (Supabase):
 Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
 - **A film's id** is the first listing id it was ever seen with (e.g. `fw-EDI20261336`), frozen, and the same in every region. Every
   listing id it has had since is an alias. A new listing joins a known film through a known listing id, else its TMDB id, else its
-  IMDb id; never by title. Two known films that turn out to be one are merged: the newer points at the older, nothing is deleted.
+  IMDb id. By title only in one case: a listing with no TMDB or IMDb id takes the known film with the same title (or English
+  title) and year, when the running times agree and there is only one such film (small venues often list a film by its
+  Norwegian title alone). Two known films that turn out to be one are merged: the newer points at the older, nothing is deleted.
 - **In the JSON**, `id` is the film's id and `ids` every id it is known by (its id first, then its listing ids, then older aliases),
   so anything saved under an old id (watchlists, hidden films, links) still finds the film. Entries of one region that are the same
   film (same TMDB id, e.g. a film and its IMAX re-release) are one entry. Each showing has an `id`: `"<film id>|<start>|<cinema>"`

@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import deichman  # noqa: E402
 import sources  # noqa: E402
 
 # A Cinemateket film page, shortened. Like the real one, it links each series twice (here Die Hard's).
@@ -22,6 +23,12 @@ CINE_PAGE = """
 <a class="page-film__concepts-link" href="/serier/mannsroller">Mannsroller</a>
 <a class="page-film__concepts-link" href="/serier/jul">Jul på Cinemateket</a>
 """
+
+
+def test_deichman_day_and_time_left_off():
+    for name in ("Barnas kino: Sauen Shaun. Lør kl. 14:00", "Barnas kino: Sauen Shaun lør kl. 14", "Barnas kino: Sauen Shaun,  søn. kl. 12"):
+        assert deichman.parse_name(name) == ("Sauen Shaun", True), deichman.parse_name(name)
+    assert deichman.parse_name("Mannen som klarte alt") == ("Mannen som klarte alt", False)
 
 
 def test_cinemateket_series_once():

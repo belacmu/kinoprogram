@@ -153,7 +153,8 @@ No dashboard settings are needed for any of this, as far as I can tell. I'll say
 ## Risks
 
 - **Wrong merges stick.** A wrong TMDB match, or `merge()` joining two different films by title, now merges ids for
-  good (undoing means a manual SQL fix). Mitigation: TMDB/IMDb only, never title-only, for linking across runs.
+  good (undoing means a manual SQL fix). Mitigation: TMDB/IMDb, never title-only, for linking across runs; the one exception (`same_named`) needs
+  title, year and running time to agree with exactly one film that has such an id.
 - **Showing ids depend on cinema names.** Renaming a cinema in the scraper makes all its showings new (old marked gone).
 - **Supabase outages.** Browsing never depends on it; ids come from the local registry copy.
 - **Testing limits.** No Postgres here: SQL is reviewed, not executed. The Supabase sync can only really run in

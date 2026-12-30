@@ -53,6 +53,24 @@ def test_tmdb_arriving_later_merges_into_older_film():
     assert reg.new_aliases["cc-new"] == ("cm-old", "merged") and reg.merges.count(("cc-new", "cm-old")) == 1
 
 
+def test_listing_without_ids_takes_the_known_film_of_the_same_title_and_year():
+    reg = filmids.Registry()
+    filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["fw-shaun"], tmdb=1477104)]}, NOW)
+    reg = roundtrip(reg)
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-1"], shows=[("2027-01-24T12:00", "Deichman Bjørvika")])]}, LATER)
+    assert out["oslo"][0]["id"] == "fw-shaun", out["oslo"][0]["id"]
+    # One registered on its own earlier joins it too.
+    reg.mint("dm-2", NOW)
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-2"])]}, LATER)
+    assert out["oslo"][0]["id"] == "fw-shaun"
+    # Another year, or two films of that name and year: not guessed.
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-3"], year="2015")]}, LATER)
+    assert out["oslo"][0]["id"] == "dm-3"
+    filmids.resolve(reg, {"oslo": [film("Twin", ["a"], tmdb=1), film("Twin", ["b"], tmdb=2)]}, NOW)
+    out = filmids.resolve(reg, {"oslo": [film("Twin", ["dm-4"])]}, LATER)
+    assert out["oslo"][0]["id"] == "dm-4"
+
+
 def test_different_tmdb_never_merged():
     reg = filmids.Registry()
     filmids.resolve(reg, {"oslo": [film("A", ["fw-a"], tmdb=1), film("B", ["fw-b"], tmdb=2)]}, NOW)
