@@ -516,9 +516,12 @@ dialog { overscroll-behavior: contain; }
 /* The chip has the top right corner, so who is going moves to its own line. */
 .stub:has(.pr) .sgoers { position: static; margin-top: 4px; align-self: flex-start; }
 .stub.going:has(.pr) { padding-right: 11px; }
-.price { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; font-size: 12px; }
-.price .how { color: var(--muted); }
-.price .how a { color: inherit; }
+/* Kinoklubb, under a film's poster. */
+.card .m .club { display: table; margin-top: 4px; padding: 3px 5px; border-radius: 3px; background: var(--chip); color: var(--ink); font: 600 10px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; }
+/* The showing's page: the chip by the date, and what a price takes under the details. */
+.ph9 .dtrow { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 4px 8px; }
+.ph9 .how { margin-top: 3px; font-size: 12px; line-height: 1.35; color: var(--soon); }
+.ph9 .how a { color: inherit; }
 /* the type label (Shorts, Live & stage, ...) sits beside the hide button */
 .card.hid .poster img, .card.hid .poster .ph, .card.hid .m, .card.hid h3 { opacity: .45; }
 #toast .linkbtn { flex: none; color: inherit; font-weight: 700; text-decoration: none; padding: 6px 12px; border-radius: 8px; background: color-mix(in srgb, currentColor 16%, transparent); }
@@ -1320,9 +1323,3 @@ div.jointile.prow2 { flex-direction: row; }
 .cu .cstat .cfeed { display: inline-flex; }
 .cu .cstat .cfeed svg { width: 14px; height: 14px; }
 .cu .cstat.you.private .cfeed { color: var(--ink); }
-
-/* Kinoklubb: a band along the poster's foot; what sits in the bottom corners moves up above it. */
-.poster .kkband { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; background: rgba(10, 12, 16, .82); color: #fff;
-  font: 700 10px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; text-align: center; padding: 5px 2px; }
-.poster:has(.kkband) :is(.hide, .pillr, .kind, .fstack) { bottom: 26px; }
-.poster:has(.kkband):has(.pillr) .fstack { bottom: 50px; }

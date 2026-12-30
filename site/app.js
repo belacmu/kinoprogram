@@ -132,13 +132,13 @@ function priceMark(s) {
 // hollow, and the ticket says what it takes; a solid chip is a price anyone pays.
 const priceNeeds = (s) => !priceMark(s) || s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
 const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}${priceNeeds(s) ? " cond" : ""}">${esc(priceMark(s))}</span>` : "";
-// On the showing's own page: the same marks, and how to get a price that takes a step.
+// On the showing's own page the chip sits by the date; under the showing's details, what it takes and where to get it.
 function priceHowHtml(s) {
-  const mark = priceMarkHtml(s);
-  if (!mark) return "";
+  if (!priceMark(s)) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
-  const how = [s.offer ? link(s.offer.label, s.offer.url) : "", s.kk ? link("Needs a Kinoklubb membership", "https://www.kinoklubb.no/") : ""].filter(Boolean);
-  return `<div class="price">${mark}${how.length ? `<span class="how">${how.join(" · ")}</span>` : ""}</div>`;
+  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, link("Kinoklubb members only", "https://www.kinoklubb.no/")] : null]
+    .filter(Boolean).map(([condition, html]) => `<div>${condition ? "* " : ""}${html}</div>`);
+  return how.length ? `<div class="how">${how.join("")}</div>` : "";
 }
 const isWatched = (f) => f.ids.some((id) => state.watchlist.has(id));
 // The watchlist is one list across regions (ids are per cinema listing); only the films in the region being viewed count.
@@ -589,12 +589,12 @@ function cardHtml(row) {
   const { f } = row;
   const flag = (isNew(f) ? `<span class="flag">New</span>` : "") + (KIND_BADGE[f.kind] ? `<span class="kind">${KIND_BADGE[f.kind]}</span>` : "")
     + ratingHtml(f)
-    + (state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="kkband">Kinoklubb</span>` : "")
     + (row.ghost ? "" : `<button type="button" class="hide" data-hide="${esc(f.id)}" aria-label="${row.hidden ? "Show" : "Hide"} this film" title="${row.hidden ? "Show this film again" : "Hide this film"}">${row.hidden ? eyeOn : eyeOff}</button>`);
   const on = isWatched(f);
+  const club = state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="club">Kinoklubb</span>` : "";
   return `<li class="card${row.onSale ? "" : " nosale"}${row.hidden ? " hid" : ""}" data-id="${esc(f.id)}">
     <a href="#film/${esc(f.id)}">${posterHtml(f).replace('<div class="poster">', `<div class="poster">${flag}${friendsStack(f)}`)}
-      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}</div></a>
+      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}${club}</div></a>
     <button class="star${on ? " on" : ""}" data-star="${esc(f.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from" : "Add to"} watchlist" title="${on ? "On your watchlist" : "Add to watchlist"}">${heart(on)}</button>
   </li>`;
 }
@@ -1256,7 +1256,7 @@ function stubHtml(s, f) {
   const tags = showTags(s);
   const inner = `<span class="trow"><span class="t">${hhmm(s.t)}</span>${priceMarkHtml(s)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
     + (tags.length ? `<span class="tg">${esc(tags.map((t) => (t === MEAL_TAG ? "🍽 " : "") + t).join(" · "))}</span>` : "")
-    + (priceNeeds(s) ? `<span class="need">with ${esc(priceNeeds(s))}</span>` : "")
+    + (priceNeeds(s) ? `<span class="need">* with ${esc(priceNeeds(s))}</span>` : "")
     + (s.note ? `<span class="nt">${esc(s.note)}</span>` : "")
     + (!s.ticket ? `<span class="c">${esc(s.status || "Not on sale yet")}</span>` : "");
   return `<a class="stub${s.ticket ? "" : " nosale"}${planOf(f, s)?.going ? " going" : ""}" href="${showHref(f, s)}">${inner}${stubGoers(f, s)}</a>`;
@@ -1600,7 +1600,7 @@ function showingPage(f, s, dlg) {
   setSheet(dlg, `<form method="dialog" class="dlg-close"><button class="x" aria-label="Close">×</button></form>
     ${filmHead(f)}
     <div class="showpage">${more ? `<div class="backrow"><a class="pill sm back" href="#film/${encodeURIComponent(f.id)}"><span aria-hidden="true">‹</span> All showings</a></div>` : ""}
-    <div class="plan9${on ? " going" : ""}"><div class="ph9"><div class="l"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${sub}</div>` : ""}${priceHowHtml(s)}${s.note ? `<div class="nt">${esc(s.note)}</div>` : ""}</div>${buy}</div>
+    <div class="plan9${on ? " going" : ""}"><div class="ph9"><div class="l"><div class="dtrow"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div>${priceMarkHtml(s)}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${sub}</div>` : ""}${priceHowHtml(s)}${s.note ? `<div class="nt">${esc(s.note)}</div>` : ""}</div>${buy}</div>
       <div class="plist">${goneNote}${people.length ? `<div class="wh"><h4>Going · ${people.length}</h4>${invite}</div>` : ""}${mine}${others.map(row).join("")}</div></div></div>
     <form method="dialog" class="sheetbar"><button class="btn ghost">Close</button></form>`);
   if (!dlg.open) { dlg.showModal(); dlg.scrollTop = 0; dlg.setAttribute("tabindex", "-1"); dlg.focus({ preventScroll: true }); }  // focus the sheet, not the ×, so no ring on it
