@@ -587,14 +587,13 @@ function friendsStack(f) {
   return `<span class="fstack" role="img" aria-label="${esc(friendsLine(fs))}" title="${esc(friendsLine(fs))}">${dots}</span>`;
 }
 
-// A poster's sale mark: some of the showings it lists are cheap and some aren't, so there is one to pick. A film that's cheap
-// wherever you see it has none (nothing to choose between, and it would be on most posters).
+// A poster's sale mark: at least one of the showings it lists is cheap.
 function saleMarkHtml(row) {
   if (state.region !== "oslo" || row.ghost) return "";
   const day = dayMode() ? pickedDay(localNow().slice(0, 10)) : "";
   const shows = (row.shows || []).filter((s) => !isBaby(s) && (!day || s.t.startsWith(day)));
-  if (!shows.some(isCheap) || shows.every(isCheap)) return "";
-  return ` <span class="sale" role="img" aria-label="Some showings are cheaper" title="Some showings are cheaper"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></svg></span>`;
+  if (!shows.some(isCheap)) return "";
+  return ` <span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></svg></span>`;
 }
 
 function cardHtml(row) {
