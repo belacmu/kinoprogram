@@ -13,6 +13,7 @@ python3 scraper/test_letterboxd.py | tail -1
 python3 scraper/test_ratings_manual.py | tail -1
 python3 scraper/test_recover.py | tail -1
 python3 scraper/test_sources.py | tail -1
+python3 scraper/test_prices.py | tail -1
 echo "== app (syntax)"
 for f in extension/*.js; do node --check "$f"; done
 node --check site/app.js && echo "site/app.js ok"

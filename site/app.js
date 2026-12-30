@@ -64,6 +64,7 @@ const state = {
   tix: local.get("tix", "all"),
   within: local.get("within2", "rating"),
   onlyWatch: false,
+  cheap: local.get("cheap", false),  // Oslo: only cheap showings (kept on this device, like the Tickets filter)
   friendSel: [],        // Friends tab, in the filters: ids of the friends picked (none = all friends)
   page: "films",        // the films list (default) or the feed
   friendEvents: [],     // what friends added to their watchlists: {id, name, film, at}
@@ -111,7 +112,29 @@ function showMatches(s, now) {
   if (state.region === "costadelsol" && p.audioEnNo && !UNDERSTOOD_AUDIO.includes(s.lang)) return false;  // English or Norwegian audio
   if (DUBBING_REGIONS.includes(state.region) && p.hideDubbed && s.dub) return false;  // "Original language only"
   if (state.region === "oslo" && p.englishSubs && !s.en) return false;
+  if (cheapOnly() && !isCheap(s)) return false;
   return true;
+}
+// Cheaper tickets, Oslo (scraper/prices.py; SPEC.md, "Cheaper tickets"). Babykino is for parents with babies, so it never counts.
+const CHEAP_MAX = 160, DEAR_OVER = 250;
+const cheapOnly = () => state.region === "oslo" && state.cheap;
+const isBaby = (s) => s.tags.some((t) => /babykino/i.test(t));
+const isCheap = (s) => !isBaby(s) && !!(s.kk || s.offer?.half || (s.price != null && s.price <= CHEAP_MAX));
+// What a showing's ticket says: a price only when it's cheap, takes a step to get, or is well above normal.
+function priceMarks(s) {
+  if (isBaby(s)) return [];
+  const p = s.price;
+  const price = p == null ? (s.offer?.half ? "Half price" : "") : p === 0 ? "Free" : p <= CHEAP_MAX || p > DEAR_OVER || s.offer ? `${p} kr` : "";
+  return [price, s.kk ? "Kinoklubb half price" : ""].filter(Boolean);
+}
+const priceMarkHtml = (s) => priceMarks(s).map((m) => `<span class="pr${isCheap(s) ? "" : " dear"}">${esc(m)}</span>`).join("");
+// On the showing's own page: the same marks, and how to get a price that takes a step.
+function priceHowHtml(s) {
+  const marks = priceMarkHtml(s);
+  if (!marks) return "";
+  const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
+  const how = [s.offer ? link(s.offer.label, s.offer.url) : "", s.kk ? link("For Kinoklubb members", "https://www.kinoklubb.no/") : ""].filter(Boolean);
+  return `<div class="price">${marks}${how.length ? `<span class="how">${how.join(" · ")}</span>` : ""}</div>`;
 }
 const isWatched = (f) => f.ids.some((id) => state.watchlist.has(id));
 // The watchlist is one list across regions (ids are per cinema listing); only the films in the region being viewed count.
@@ -258,6 +281,7 @@ function filmShows(f, now, from, q = "", all = false) {
   if (!all && state.onlyFriends && !friendsShown(f).length) return null;
   const shows = f.shows.filter((s) => s.t >= from && showMatches(s, now));
   if (f.shows.length && !shows.length) return null; // has showings, none match the filters
+  if (cheapOnly() && !shows.length && !q) return null;  // nothing on sale or announced yet: no cheap showing to list
   const bookable = shows.filter((s) => s.ticket);
   const onSale = f.status === "on_sale" && bookable.length > 0;
   if (!all && state.tix === "on" && !onSale) return null;
@@ -311,6 +335,7 @@ function activeFilters() {
     + (myCinemas().length ? 1 : 0)
     + (DUBBING_REGIONS.includes(state.region) && state.prefs.hideDubbed ? 1 : 0)
     + (state.region === "oslo" && state.prefs.englishSubs ? 1 : 0)
+    + (cheapOnly() ? 1 : 0)
     + (state.region === "costadelsol" && state.prefs.audioEnNo ? 1 : 0)
     + (state.onlyFriends && state.friendSel.length ? 1 : 0);
 }
@@ -438,6 +463,10 @@ function renderFilters() {
     <fieldset class="fg"><legend>Tickets</legend>
       ${TIX.map(([v, l]) => radio(`name="tix" data-f="tix" value="${v}"`, state.tix === v, l)).join("")}
     </fieldset>
+    <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Price</legend>
+      ${radioD('name="price" data-f="price" value="any"', !state.cheap, "Any", "")}
+      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Free, up to ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
+    </fieldset>
     <fieldset class="fg"${DUBBING_REGIONS.includes(state.region) ? "" : " hidden"}><legend>Spoken language</legend>
       ${spokenOptions.map(([v, l, d]) => radioD(`name="spoken" data-f="spoken" value="${v}"`, spokenNow === v, l, d)).join("")}
     </fieldset>
@@ -556,6 +585,7 @@ function cardHtml(row) {
   const { f } = row;
   const flag = (isNew(f) ? `<span class="flag">New</span>` : "") + (KIND_BADGE[f.kind] ? `<span class="kind">${KIND_BADGE[f.kind]}</span>` : "")
     + ratingHtml(f)
+    + (state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="kk">Kinoklubb</span>` : "")
     + (row.ghost ? "" : `<button type="button" class="hide" data-hide="${esc(f.id)}" aria-label="${row.hidden ? "Show" : "Hide"} this film" title="${row.hidden ? "Show this film again" : "Hide this film"}">${row.hidden ? eyeOn : eyeOff}</button>`);
   const on = isWatched(f);
   return `<li class="card${row.onSale ? "" : " nosale"}${row.hidden ? " hid" : ""}" data-id="${esc(f.id)}">
@@ -1190,7 +1220,7 @@ function openGhost(id) {
 }
 
 // The tags a showing's stub shows. "Norsk tekst" is left out: nearly every Oslo showing has it.
-const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst"), s.dub ? "Dubbed" : ""].filter(Boolean);
+const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst" && !(s.kk && t === "Kinoklubben")), s.dub ? "Dubbed" : ""].filter(Boolean);  // the Kinoklubb mark says it
 const tagKey = (t) => t.toLowerCase();  // Filmweb spells some tags several ways ("MIRAGE", "Mirage")
 const hasTag = (s, k) => showTags(s).some((t) => tagKey(t) === k);
 
@@ -1222,6 +1252,7 @@ function stubHtml(s, f) {
   const tags = showTags(s);
   const inner = `<span class="t">${hhmm(s.t)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
     + (tags.length ? `<span class="tg">${esc(tags.map((t) => (t === MEAL_TAG ? "🍽 " : "") + t).join(" · "))}</span>` : "")
+    + priceMarkHtml(s)
     + (s.note ? `<span class="nt">${esc(s.note)}</span>` : "")
     + (!s.ticket ? `<span class="c">${esc(s.status || "Not on sale yet")}</span>` : "");
   return `<a class="stub${s.ticket ? "" : " nosale"}${planOf(f, s)?.going ? " going" : ""}" href="${showHref(f, s)}">${inner}${stubGoers(f, s)}</a>`;
@@ -1565,7 +1596,7 @@ function showingPage(f, s, dlg) {
   setSheet(dlg, `<form method="dialog" class="dlg-close"><button class="x" aria-label="Close">×</button></form>
     ${filmHead(f)}
     <div class="showpage">${more ? `<div class="backrow"><a class="pill sm back" href="#film/${encodeURIComponent(f.id)}"><span aria-hidden="true">‹</span> All showings</a></div>` : ""}
-    <div class="plan9${on ? " going" : ""}"><div class="ph9"><div class="l"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${sub}</div>` : ""}${s.note ? `<div class="nt">${esc(s.note)}</div>` : ""}</div>${buy}</div>
+    <div class="plan9${on ? " going" : ""}"><div class="ph9"><div class="l"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${sub}</div>` : ""}${priceHowHtml(s)}${s.note ? `<div class="nt">${esc(s.note)}</div>` : ""}</div>${buy}</div>
       <div class="plist">${goneNote}${people.length ? `<div class="wh"><h4>Going · ${people.length}</h4>${invite}</div>` : ""}${mine}${others.map(row).join("")}</div></div></div>
     <form method="dialog" class="sheetbar"><button class="btn ghost">Close</button></form>`);
   if (!dlg.open) { dlg.showModal(); dlg.scrollTop = 0; dlg.setAttribute("tabindex", "-1"); dlg.focus({ preventScroll: true }); }  // focus the sheet, not the ×, so no ring on it
@@ -1963,6 +1994,7 @@ function setCinemas(next) {
 
 function resetFilters() {
   state.tix = "all"; state.friendSel = [];
+  state.cheap = false; local.set("cheap", false);
   state.prefs.hideDubbed = false; state.prefs.englishSubs = false; state.prefs.audioEnNo = false;
   state.prefs.cinemas = state.prefs.cinemas.filter((c) => !state.data.cinemas.includes(c));
   local.set("tix", "all"); savePrefs(); render();
@@ -1973,6 +2005,7 @@ function activeChips() {
   if (state.tix !== "all") chips.push(["tix", state.tix === "on" ? "Tickets on sale" : "Not on sale yet"]);
   if (DUBBING_REGIONS.includes(state.region) && state.prefs.hideDubbed) chips.push(["dub", "Original language only"]);
   if (state.region === "oslo" && state.prefs.englishSubs) chips.push(["en", "English subtitles only"]);
+  if (cheapOnly()) chips.push(["cheap", "Cheap"]);
   if (state.region === "costadelsol" && state.prefs.audioEnNo) chips.push(["audio", "English or Norwegian audio"]);
   const mine = myCinemas();  // several cinemas are one chip, to keep the line short (the panel lists them)
   if (mine.length === 1) chips.push(["cinema:" + mine[0], mine[0]]);
@@ -2012,6 +2045,7 @@ function removeChip(k) {
   if (k === "tix") { state.tix = "all"; local.set("tix", "all"); }
   else if (k === "dub") state.prefs.hideDubbed = false;
   else if (k === "en") state.prefs.englishSubs = false;
+  else if (k === "cheap") { state.cheap = false; local.set("cheap", false); }
   else if (k === "audio") state.prefs.audioEnNo = false;
   else if (k === "cinemas") setCinemas(state.prefs.cinemas.filter((x) => !state.data.cinemas.includes(x)));  // this region's cinemas
   else if (k.startsWith("cinema:")) setCinemas(state.prefs.cinemas.filter((x) => x !== k.slice(7)));
@@ -2036,6 +2070,7 @@ $("filtersBody").addEventListener("change", (e) => {
   const el = e.target, f = el.dataset.f;
   if (f === "within") { state.within = el.value; local.set("within2", state.within); render(); return; }
   if (f === "tix") { state.tix = el.value; local.set("tix", state.tix); }
+  else if (f === "price") { state.cheap = el.value === "cheap"; local.set("cheap", state.cheap); }
   else if (f === "friend") state.friendSel = el.checked ? [...new Set([...state.friendSel, el.value])] : state.friendSel.filter((x) => x !== el.value);
   else if (f === "cinema") {
     const list = state.prefs.cinemas;
@@ -2043,7 +2078,7 @@ $("filtersBody").addEventListener("change", (e) => {
   } else if (f === "spoken") {
     state.prefs.hideDubbed = el.value === "original"; state.prefs.audioEnNo = el.value === "audio";
   } else if (f === "subs") state.prefs.englishSubs = el.value === "subs";
-  if (f !== "tix" && f !== "friend") savePrefs();
+  if (f !== "tix" && f !== "friend" && f !== "price") savePrefs();
   render();
 });
 const setFiltersOpen = (open) => {
