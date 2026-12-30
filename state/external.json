@@ -1065,7 +1065,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-22"
+"checked": "2026-12-30"
 },
 "cm-citizen-kane": {
 "imdb": "tt0033467",
@@ -1182,8 +1182,8 @@
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-29",
-"tmdbChecked": "2026-12-29",
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
 "tv": 4,
 "conflict": [
 "tt0240433",
@@ -3772,7 +3772,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-22"
+"checked": "2026-12-30"
 },
 "fw-EDI20250448": {
 "imdb": "tt35621542",
@@ -4575,7 +4575,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-22"
+"checked": "2026-12-30"
 },
 "fw-EDI20260846": {
 "imdb": "tt2056785",
@@ -4919,23 +4919,6 @@
 "v": 4,
 "checked": "2026-10-05"
 },
-"fw-EDI20261192": {
-"imdb": "tt0066993",
-"imdbAll": [
-"tt0066993"
-],
-"lb": "the-devils",
-"rt": "m/the_devils",
-"mc": "movie/the-devils",
-"en": "The Devils",
-"v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3,
-"tmdb": 31767,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20261219": {
 "v": 4,
 "checked": "2026-11-10",
@@ -5205,8 +5188,8 @@
 "mc": "movie/psycho-killer",
 "en": "Psycho Killer",
 "v": 4,
-"checked": "2026-12-29",
-"tmdbChecked": "2026-12-29",
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
 "tv": 4,
 "conflict": [
 "tt1764551",
@@ -5346,7 +5329,7 @@
 },
 "fw-EDI20261830": {
 "v": 4,
-"checked": "2026-12-22",
+"checked": "2026-12-30",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1764175,
