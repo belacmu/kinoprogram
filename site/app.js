@@ -471,7 +471,7 @@ function renderFilters() {
     </fieldset>
     <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Price</legend>
       ${radioD('name="price" data-f="price" value="any"', !state.cheap, "Any", "")}
-      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Free, up to ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
+      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Up to ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
     </fieldset>
     <fieldset class="fg"${DUBBING_REGIONS.includes(state.region) ? "" : " hidden"}><legend>Spoken language</legend>
       ${spokenOptions.map(([v, l, d]) => radioD(`name="spoken" data-f="spoken" value="${v}"`, spokenNow === v, l, d)).join("")}
