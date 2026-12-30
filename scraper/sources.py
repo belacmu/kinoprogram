@@ -104,7 +104,7 @@ def fetch_filmweb(location):
                 "ticket": s.get("ticketSaleUrl") or "",
                 "dub": "Norsk tale" in tags and not norwegian,
                 "en": "Engelsk tekst" in tags,
-                **({"kk": True} if s.get("isKinoklubb") else {}),
+                **({"kk": True} if s.get("isKinoklubb") or "Kinoklubben" in tags else {}),
             })
         films.append(filmweb_film(m, shows))
     # Filmweb's upcoming list is national (the city is ignored), so for films premiering around now,

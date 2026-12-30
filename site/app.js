@@ -121,20 +121,21 @@ const cheapOnly = () => state.region === "oslo" && state.cheap;
 const isBaby = (s) => s.tags.some((t) => /babykino/i.test(t));
 const isCheap = (s) => !isBaby(s) && !!(s.kk || s.offer?.half || (s.price != null && s.price <= CHEAP_MAX));
 // What a showing's ticket says: a price only when it's cheap, takes a step to get, or is well above normal.
-function priceMarks(s) {
-  if (isBaby(s)) return [];
+function priceMark(s) {
+  if (isBaby(s)) return "";
   const p = s.price;
-  const price = p == null ? (s.offer?.half ? "Half price" : "") : p === 0 ? "Free" : p <= CHEAP_MAX || p > DEAR_OVER || s.offer ? `${p} kr` : "";
-  return [price, s.kk ? "Kinoklubb half price" : ""].filter(Boolean);
+  if (p === 0) return "Free";
+  if (s.kk || (p == null && s.offer?.half)) return "Half price";
+  return p != null && (p <= CHEAP_MAX || p > DEAR_OVER || s.offer) ? `${p} kr` : "";
 }
-const priceMarkHtml = (s) => priceMarks(s).map((m) => `<span class="pr${isCheap(s) ? "" : " dear"}">${esc(m)}</span>`).join("");
+const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}">${esc(priceMark(s))}</span>` : "";
 // On the showing's own page: the same marks, and how to get a price that takes a step.
 function priceHowHtml(s) {
-  const marks = priceMarkHtml(s);
-  if (!marks) return "";
+  const mark = priceMarkHtml(s);
+  if (!mark) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
   const how = [s.offer ? link(s.offer.label, s.offer.url) : "", s.kk ? link("For Kinoklubb members", "https://www.kinoklubb.no/") : ""].filter(Boolean);
-  return `<div class="price">${marks}${how.length ? `<span class="how">${how.join(" · ")}</span>` : ""}</div>`;
+  return `<div class="price">${mark}${how.length ? `<span class="how">${how.join(" · ")}</span>` : ""}</div>`;
 }
 const isWatched = (f) => f.ids.some((id) => state.watchlist.has(id));
 // The watchlist is one list across regions (ids are per cinema listing); only the films in the region being viewed count.
@@ -585,7 +586,7 @@ function cardHtml(row) {
   const { f } = row;
   const flag = (isNew(f) ? `<span class="flag">New</span>` : "") + (KIND_BADGE[f.kind] ? `<span class="kind">${KIND_BADGE[f.kind]}</span>` : "")
     + ratingHtml(f)
-    + (state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="kk">Kinoklubb</span>` : "")
+    + (state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="kkband">Kinoklubb</span>` : "")
     + (row.ghost ? "" : `<button type="button" class="hide" data-hide="${esc(f.id)}" aria-label="${row.hidden ? "Show" : "Hide"} this film" title="${row.hidden ? "Show this film again" : "Hide this film"}">${row.hidden ? eyeOn : eyeOff}</button>`);
   const on = isWatched(f);
   return `<li class="card${row.onSale ? "" : " nosale"}${row.hidden ? " hid" : ""}" data-id="${esc(f.id)}">
@@ -1220,7 +1221,7 @@ function openGhost(id) {
 }
 
 // The tags a showing's stub shows. "Norsk tekst" is left out: nearly every Oslo showing has it.
-const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst" && !(s.kk && t === "Kinoklubben")), s.dub ? "Dubbed" : ""].filter(Boolean);  // the Kinoklubb mark says it
+const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst" && t !== "Kinoklubben"), s.dub ? "Dubbed" : ""].filter(Boolean);  // the price mark says Kinoklubb's
 const tagKey = (t) => t.toLowerCase();  // Filmweb spells some tags several ways ("MIRAGE", "Mirage")
 const hasTag = (s, k) => showTags(s).some((t) => tagKey(t) === k);
 
@@ -1250,9 +1251,8 @@ function stubGoers(f, s) {
 function stubHtml(s, f) {
   const screen = s.screen && s.screen !== s.cinema ? s.screen.replace(s.cinema, "").trim() : "";
   const tags = showTags(s);
-  const inner = `<span class="t">${hhmm(s.t)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
+  const inner = `<span class="trow"><span class="t">${hhmm(s.t)}</span>${priceMarkHtml(s)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
     + (tags.length ? `<span class="tg">${esc(tags.map((t) => (t === MEAL_TAG ? "🍽 " : "") + t).join(" · "))}</span>` : "")
-    + priceMarkHtml(s)
     + (s.note ? `<span class="nt">${esc(s.note)}</span>` : "")
     + (!s.ticket ? `<span class="c">${esc(s.status || "Not on sale yet")}</span>` : "");
   return `<a class="stub${s.ticket ? "" : " nosale"}${planOf(f, s)?.going ? " going" : ""}" href="${showHref(f, s)}">${inner}${stubGoers(f, s)}</a>`;

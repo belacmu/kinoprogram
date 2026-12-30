@@ -423,7 +423,7 @@ async function site() {
       b.shows.forEach((s) => { s.price = 200; });
       state.cheap = true; render();
       const listed = [...document.querySelectorAll("#grid .card")].map((c) => c.dataset.id);
-      const tag = !!document.querySelector(`#grid .card[data-id="${CSS.escape(a.id)}"] .poster .kk`);
+      const tag = !!document.querySelector(`#grid .card[data-id="${CSS.escape(a.id)}"] .poster .kkband`);
       location.hash = "#film/" + encodeURIComponent(a.id);
       return { a: a.id, listed, tag };
     });
@@ -431,7 +431,7 @@ async function site() {
     check(cheap.tag, "a Kinoklubb film says so on its poster");
     await page.waitForSelector("#film[open] .stub");
     const priced = await page.$eval("#film .stub", (el) => [...el.querySelectorAll(".pr")].map((e) => e.textContent));
-    check(JSON.stringify(priced) === JSON.stringify(["100 kr", "Kinoklubb half price"]), `the ticket says its price (${JSON.stringify(priced)})`);
+    check(JSON.stringify(priced) === JSON.stringify(["Half price"]), `the ticket says its price (${JSON.stringify(priced)})`);
     await shot("7-cheap.png");
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
