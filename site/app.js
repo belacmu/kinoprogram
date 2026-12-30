@@ -79,6 +79,7 @@ const state = {
   collapsed: new Set(), // "view:sectionKey" of collapsed sections; deliberately not remembered across reloads
   showAll: false,       // film sheet: show showings hidden by filters
   sheetCinemas: new Set(), // film sheet: cinema tags clicked to narrow its showings
+  sheetCheap: false,      // film sheet: only its cheap showings
   sheetTags: new Set(),    // film sheet: format tags (IMAX, Engelsk tekst, …) picked to narrow its showings, by tagKey
   sheetDay: "",            // film sheet: the one day whose showings are listed; "" = all days
   user: null,           // { id, email }
@@ -1349,7 +1350,11 @@ function openFilm(id) {
   // Opened while a day is picked on the main page: list that day (if the film plays then), otherwise all days.
   if (!dlg.open) state.sheetDay = dayMode() && pickedDay(today) && all.some((s) => s.t.startsWith(pickedDay(today))) ? pickedDay(today) : "";
   const filtered = state.showAll ? all : all.filter((s) => showMatches(s, now));
-  const atPicked = state.sheetCinemas.size ? filtered.filter((s) => state.sheetCinemas.has(s.cinema)) : filtered;
+  const atCinemas = state.sheetCinemas.size ? filtered.filter((s) => state.sheetCinemas.has(s.cinema)) : filtered;
+  // The Cheap toggle is offered where there's something to pick: some showings cheap, some not (as for the poster's mark).
+  const ordinary = filtered.filter((s) => !isBaby(s));
+  const canCheap = ordinary.some(isCheap) && !ordinary.every(isCheap);
+  const atPicked = canCheap && state.sheetCheap ? atCinemas.filter(isCheap) : atCinemas;
   const withTags = (keys) => atPicked.filter((s) => keys.every((k) => hasTag(s, k)));
   const shown = withTags([...state.sheetTags]);  // picked tags all apply: "IMAX" + "Engelsk tekst" = IMAX with English subtitles
   const listed = state.sheetDay ? shown.filter((s) => s.t.startsWith(state.sheetDay)) : shown;
@@ -1368,12 +1373,12 @@ function openFilm(id) {
   if (!all.length && f.scope === "Canada" && ahead) empty = `<p class="hiddenNote">Opens in Canadian cinemas ${dayLabel(f.premiere)}. No ${esc(state.data.location)} cinema has scheduled it yet; it moves to On sale as soon as one lists showtimes.${on ? "" : " Add it to your watchlist to have it highlighted then."}</p>`;
   else if (!all.length && (ahead || !f.premiere)) empty = `<p class="hiddenNote">${ahead ? `Cinema premiere ${dayLabel(f.premiere)}${f.premiereConfirmed ? "" : " (not confirmed)"}. ` : ""}No showings announced in ${esc(state.data.location)} yet.${on ? " You'll see it marked as new when tickets go on sale." : " Add it to your watchlist to have it highlighted when tickets go on sale."}</p>`;
   else if (!all.length) empty = `<p class="hiddenNote">No showings in ${esc(state.data.location)} right now.${on ? " You'll see it marked as new when tickets go on sale." : " Add it to your watchlist to have it highlighted when tickets go on sale."}</p>`;
-  if (all.length && !listed.length && (state.sheetCinemas.size || state.sheetTags.size || state.sheetDay)) empty = `<p class="hiddenNote">No showings match what you picked. <button class="linkbtn" data-sheetclear="1">Show all</button></p>`;
+  if (all.length && !listed.length && (state.sheetCinemas.size || state.sheetTags.size || state.sheetDay || (canCheap && state.sheetCheap))) empty = `<p class="hiddenNote">No showings match what you picked. <button class="linkbtn" data-sheetclear="1">Show all</button></p>`;
   const hiddenNote = hidden ? `<p class="hiddenNote">${hidden} showing${hidden > 1 ? "s" : ""} hidden by your filters. <button class="linkbtn" data-showall="1">Show all</button></p>`
     : state.showAll && all.some((s) => !showMatches(s, now)) ? `<p class="hiddenNote"><button class="linkbtn" data-showall="0">Apply my filters</button></p>` : "";
   // Badges that only describe the film; under the poster, the menus and day strip that narrow its showings.
   const info = isNew(f) ? `<span class="badge new">${f.status === "on_sale" ? "New on sale" : "Newly announced"}</span>` : "";
-  const ext = extLinks(f), picks = sheetPicks(all, shown, withTags, today);
+  const ext = extLinks(f), picks = sheetPicks(all, shown, withTags, today, canCheap);
   const stripAt = dlg.open ? dlg.querySelector(".dstrip")?.scrollLeft : undefined;  // re-rendering: keep the strip where it was
   setSheet(dlg, `<form method="dialog" class="dlg-close"><button class="x" aria-label="Close">×</button></form>
     ${filmHead(f)}
@@ -1793,7 +1798,7 @@ addEventListener("resize", () => { const strip = $("film").querySelector(".dstri
 
 // The film sheet's Cinemas and Format menus (pick several in each) and its strip of days (one, or all).
 // Menus only appear when they can narrow something: two or more cinemas, a tag on some showings but not all.
-function sheetPicks(all, shown, withTags, today) {
+function sheetPicks(all, shown, withTags, today, canCheap) {
   const cinemas = Object.entries(all.reduce((a, s) => ((a[s.cinema] = (a[s.cinema] || 0) + 1), a), {}));
   const tags = sheetTagList(all), cin = [...state.sheetCinemas], fmt = tags.filter((e) => state.sheetTags.has(e.k));
   const item = (attr, on, label, n, extra = "") => `<button role="menuitemcheckbox" aria-checked="${on}" ${attr}${extra}>${esc(label)}${n ? ` <span class="n">${n}</span>` : ""}</button>`;
@@ -1811,6 +1816,7 @@ function sheetPicks(all, shown, withTags, today) {
       const on = state.sheetTags.has(e.k), alone = !on && !withTags([...state.sheetTags, e.k]).length;
       return item(`data-sheettag="${esc(e.k)}"`, on, e.label, e.n, alone ? ` class="alone" title="None of these is also ${esc(fmt.map((x) => x.label).join(" + "))}; picks ${esc(e.label)} alone"` : "");
     }).join(""));
+  if (canCheap) menus += `<button type="button" class="pill sm${state.sheetCheap ? " on" : ""}" data-sheetcheap="1" aria-pressed="${state.sheetCheap}">Cheap</button>`;
   // Days with showings under what's picked; a picked day stays even if nothing is left on it, so it can be unpicked.
   const days = [...new Set(shown.map((s) => s.t.slice(0, 10)).concat(state.sheetDay || []))].sort();
   const dayBtn = (day, top, bottom) => `<button data-sheetday="${day || "all"}" aria-pressed="${state.sheetDay === day}"><span>${top}</span><b>${bottom}</b></button>`;
@@ -1849,6 +1855,7 @@ $("film").addEventListener("close", () => {
   state.blurbOpen = "";
   state.sheetCinemas.clear();
   state.sheetTags.clear();
+  state.sheetCheap = false;
   state.sheetDay = "";
   // Closed by hand: take the film out of the address. Not when route() closed it: the address has moved on, and since this
   // event arrives late, it may already name the next film, which this would undo.
@@ -1913,7 +1920,7 @@ function setCollapsed(key, shut) {
 const sectionShut = (key) => (key === GONE_KEY ? !state.collapsed.has(GONE_OPEN) : state.collapsed.has(key));
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-dayclear],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-goconfirm],[data-gocancel],[data-goedit],[data-chip],[data-open-prefs],button[data-f]");
+  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetcheap],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-dayclear],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-goconfirm],[data-gocancel],[data-goedit],[data-chip],[data-open-prefs],button[data-f]");
   if (!t) return;
   if (t.dataset.zoom) { openZoom(t.dataset.zoom, t); return; }
   if (t.dataset.going || t.dataset.sharershow || t.dataset.moveplan || t.dataset.goconfirm || t.dataset.gocancel || t.dataset.goedit) { planClick(t); return; }
@@ -1974,9 +1981,10 @@ document.addEventListener("click", (e) => {
   } else if (t.dataset.daynav) {
     const strip = t.parentElement.querySelector(".dstrip");
     strip.scrollBy({ left: Math.sign(+t.dataset.daynav) * strip.clientWidth * 0.8, behavior: "smooth" }); return;
-  } else if (t.dataset.sheetcinema || t.dataset.sheettag || t.dataset.sheetclear || t.dataset.sheetday) {
-    const { sheetcinema: c, sheettag: k, sheetclear: clear, sheetday: day } = t.dataset;
+  } else if (t.dataset.sheetcinema || t.dataset.sheettag || t.dataset.sheetcheap || t.dataset.sheetclear || t.dataset.sheetday) {
+    const { sheetcinema: c, sheettag: k, sheetcheap: cheap, sheetclear: clear, sheetday: day } = t.dataset;
     if (c) state.sheetCinemas.has(c) ? state.sheetCinemas.delete(c) : state.sheetCinemas.add(c);
+    else if (cheap) state.sheetCheap = !state.sheetCheap;
     else if (k) {
       if (state.sheetTags.has(k)) state.sheetTags.delete(k);
       else if (t.classList.contains("alone")) state.sheetTags = new Set([k]);
@@ -1985,6 +1993,7 @@ document.addEventListener("click", (e) => {
     else {
       if (clear !== "formats") state.sheetCinemas.clear();
       if (clear !== "cinemas") state.sheetTags.clear();
+      if (clear === "1") state.sheetCheap = false;
       if (clear === "1") state.sheetDay = "";
     }
     // A menu stays open while picking in it, with the same item focused.
