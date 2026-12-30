@@ -444,7 +444,17 @@ async function site() {
     await shot("7-cheap.png");
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
-    await page.evaluate(() => { state.cheap = false; render(); });
+    // The film page's own Cheap toggle: only where some showings are cheap and some aren't.
+    await page.evaluate((id) => { state.cheap = false; const f = findFilm(id); f.shows.forEach((s) => { delete s.kk; s.price = 200; }); f.shows.find((s) => s.t >= localNow()).price = 100; render(); location.hash = "#film/" + encodeURIComponent(id); }, cheap.a);
+    await page.waitForSelector("#film[open] [data-sheetcheap]");
+    const stubs = () => page.$$eval("#film .stub", (els) => els.length);
+    const every = await stubs();
+    await page.click("#film [data-sheetcheap]");
+    const on = [await stubs(), await page.getAttribute("#film [data-sheetcheap]", "aria-pressed")];
+    await page.click("#film [data-sheetcheap]");
+    check(on[0] === 1 && on[1] === "true" && every > 1 && (await stubs()) === every, `the film page's Cheap toggle narrows the showings and back (${every}, ${JSON.stringify(on)})`);
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(200);
 
     // A picked date lists that day only, in a section that can't be collapsed, and ends with a way to drop the date.
     await page.evaluate(() => { state.q = ""; state.onlyWatch = false; state.onlyFriends = false; setPage("films"); });
