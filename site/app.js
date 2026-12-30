@@ -125,16 +125,19 @@ function priceMark(s) {
   if (isBaby(s)) return "";
   const p = s.price;
   if (p === 0) return "Free";
-  if (s.kk || (p == null && s.offer?.half)) return "Half price";
+  if (s.kk || (p == null && s.offer?.half)) return "½ price";
   return p != null && (p <= CHEAP_MAX || p > DEAR_OVER || s.offer) ? `${p} kr` : "";
 }
-const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}">${esc(priceMark(s))}</span>` : "";
+// What it takes to get the price shown, when not everyone does: a membership, or a code to buy first. The chip is then
+// hollow, and the ticket says what it takes; a solid chip is a price anyone pays.
+const priceNeeds = (s) => !priceMark(s) || s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
+const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}${priceNeeds(s) ? " cond" : ""}">${esc(priceMark(s))}</span>` : "";
 // On the showing's own page: the same marks, and how to get a price that takes a step.
 function priceHowHtml(s) {
   const mark = priceMarkHtml(s);
   if (!mark) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
-  const how = [s.offer ? link(s.offer.label, s.offer.url) : "", s.kk ? link("For Kinoklubb members", "https://www.kinoklubb.no/") : ""].filter(Boolean);
+  const how = [s.offer ? link(s.offer.label, s.offer.url) : "", s.kk ? link("Needs a Kinoklubb membership", "https://www.kinoklubb.no/") : ""].filter(Boolean);
   return `<div class="price">${mark}${how.length ? `<span class="how">${how.join(" · ")}</span>` : ""}</div>`;
 }
 const isWatched = (f) => f.ids.some((id) => state.watchlist.has(id));
@@ -1253,6 +1256,7 @@ function stubHtml(s, f) {
   const tags = showTags(s);
   const inner = `<span class="trow"><span class="t">${hhmm(s.t)}</span>${priceMarkHtml(s)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
     + (tags.length ? `<span class="tg">${esc(tags.map((t) => (t === MEAL_TAG ? "🍽 " : "") + t).join(" · "))}</span>` : "")
+    + (priceNeeds(s) ? `<span class="need">with ${esc(priceNeeds(s))}</span>` : "")
     + (s.note ? `<span class="nt">${esc(s.note)}</span>` : "")
     + (!s.ticket ? `<span class="c">${esc(s.status || "Not on sale yet")}</span>` : "");
   return `<a class="stub${s.ticket ? "" : " nosale"}${planOf(f, s)?.going ? " going" : ""}" href="${showHref(f, s)}">${inner}${stubGoers(f, s)}</a>`;

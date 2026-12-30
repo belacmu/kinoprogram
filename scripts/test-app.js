@@ -431,7 +431,9 @@ async function site() {
     check(cheap.tag, "a Kinoklubb film says so on its poster");
     await page.waitForSelector("#film[open] .stub");
     const priced = await page.$eval("#film .stub", (el) => [...el.querySelectorAll(".pr")].map((e) => e.textContent));
-    check(JSON.stringify(priced) === JSON.stringify(["Half price"]), `the ticket says its price (${JSON.stringify(priced)})`);
+    check(JSON.stringify(priced) === JSON.stringify(["½ price"]), `the ticket says its price (${JSON.stringify(priced)})`);
+    const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
+    check(need[0] === "with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
     await shot("7-cheap.png");
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);

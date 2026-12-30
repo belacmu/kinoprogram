@@ -75,9 +75,11 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
 - **ODEON deal**: each run searches LetsDeal. While a deal runs, ODEON showings get its price and a link: the premium ticket for
   IMAX, iSense, ScreenX, LUXE and VIP, the weekday ticket Monday to Thursday.
 - **Campaigns**: `scraper/campaigns.json`, kept by hand, a list of `{"from", "to", "price" or "half": true, "cinemas", "label",
-  "url"}` (dates YYYY-MM-DD, `cinemas` empty for all). Den store kinodagen (first Saturday of November, Nordisk and ODEON) is built in.
+  "url", "need"}` (`need`: what it takes, if not everyone gets it; dates YYYY-MM-DD, `cinemas` empty for all). Den store kinodagen (first Saturday of November, Nordisk and ODEON) is built in.
 - **Kinoklubb** comes from Filmweb's flag on each showing.
-- On the site: a chip on the showing's ticket and page ("Free", "Half price", or the price when it is cheap, needs a code, or
+- A price not everyone gets says so: the chip is hollow and the ticket reads "with Kinoklubb" or "with LetsDeal code"; a
+  solid chip is a price anyone pays.
+- On the site: a chip on the showing's ticket and page ("Free", "½ price", or the price when it is cheap, needs a code, or
   is over 250 kr), a "Kinoklubb" band on the poster (which says nothing about price), and a **Price: Cheap** filter (kept on the device; the email ignores it).
 
 ## Definitions

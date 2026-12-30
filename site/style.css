@@ -511,6 +511,8 @@ dialog { overscroll-behavior: contain; }
 .stub .trow + .c { color: var(--ink); font-weight: 600; }
 .pr { padding: 4px 6px; border-radius: 5px; font: 700 11px/1 var(--body); background: var(--soon); color: var(--bg); white-space: nowrap; }
 .pr.dear { background: var(--chip-on); color: var(--chip-on-ink); }
+.pr.cond { background: transparent; color: var(--soon); box-shadow: inset 0 0 0 1.5px var(--soon); }
+.stub .need { margin-top: 2px; font-size: 11px; color: var(--soon); }
 /* The chip has the top right corner, so who is going moves to its own line. */
 .stub:has(.pr) .sgoers { position: static; margin-top: 4px; align-self: flex-start; }
 .stub.going:has(.pr) { padding-right: 11px; }

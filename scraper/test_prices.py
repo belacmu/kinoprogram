@@ -49,7 +49,7 @@ def test_mark():
              show("Vega Kino", ticket="u", tags=["Babykino"]), show("Vega Kino", ticket="u")]
     prices.mark(shows, {"u": {"price": 180}}, deal, [])
     assert [s.get("price") for s in shows] == [99, 119, 159, 0, 120, None, None, 180]
-    assert shows[0]["offer"]["url"] == deal["url"] and "offer" not in shows[5]
+    assert shows[0]["offer"]["url"] == deal["url"] and shows[0]["offer"]["need"] == "LetsDeal code" and "offer" not in shows[5]
     prices.mark(shows, {}, None, [])  # the deal has ended: nothing left over from it
     assert "price" not in shows[0] and "offer" not in shows[0]
 

@@ -172,10 +172,11 @@ def mark(shows, cache, deal, found):
         if c:
             if c.get("price") is not None:
                 s["price"] = min(c["price"], s.get("price", c["price"]))
-            s["offer"] = {"label": c["label"], "url": c.get("url", ""), **({"half": True} if c.get("half") else {})}
+            s["offer"] = {"label": c["label"], "url": c.get("url", ""), **({"half": True} if c.get("half") else {}),
+                          **({"need": c["need"]} if c.get("need") else {})}
         elif offer:
             s["price"] = offer[0]
-            s["offer"] = {"label": f"With a LetsDeal code ({offer[1]})", "url": deal["url"]}
+            s["offer"] = {"label": f"With a LetsDeal code ({offer[1]})", "url": deal["url"], "need": "LetsDeal code"}
 
 
 def apply(films, now):
