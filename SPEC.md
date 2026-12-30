@@ -67,7 +67,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
 
 The point is to make cheaper alternatives easy to spot, not to compare every price (scraper/prices.py).
 
-- **Cheap**: free, 160 kr or less for an ordinary adult ticket, or half price with Kinoklubb. Babykino never counts (it is for
+- **Cheap**: free, under 160 kr for an ordinary adult ticket, or half price with Kinoklubb. Babykino never counts (it is for
   parents with babies); seniorkino does.
 - **Prices** are read from the ticket page at Cinemateket, Vega and Kunstnernes Hus (read again after 14 days; up to 250 pages
   a run, soonest showings first). Deichman is free, Nordisk's seniorkino 120 kr. Other Nordisk and ODEON showings have no price:
