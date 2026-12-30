@@ -136,7 +136,7 @@ const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : 
 function priceHowHtml(s) {
   if (!priceMark(s)) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
-  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, link("Kinoklubb members only", "https://www.kinoklubb.no/")] : null]
+  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, "Kinoklubb members only"] : null]
     .filter(Boolean).map(([condition, html]) => `<div>${condition ? "* " : ""}${html}</div>`);
   return how.length ? `<div class="how">${how.join("")}</div>` : "";
 }
