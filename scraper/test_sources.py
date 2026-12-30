@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import deichman  # noqa: E402
 import sources  # noqa: E402
 
 # A Cinemateket film page, shortened. Like the real one, it links each series twice (here Die Hard's).
