@@ -1,11 +1,37 @@
 [
-  {
-    "at": "2026-11-13T12:00",
-    "title": "Going to showings",
-    "bullets": [
-      "Open any showing to see who's going, and add your seats.",
-      "Invite friends with a private link. They don't need an account.",
-      "Coming up, at the top of Films, shows the showings you and your friends are going to."
-    ]
-  }
+ {
+  "at": "2026-12-30T15:55",
+  "title": "Cheaper tickets in Oslo",
+  "bullets": [
+   "Showings now say when they're cheap: Free, the price when it's 160 kr or less, or ½ price.",
+   "A * means there's a condition. ½ price with Kinoklubb takes a membership, and those films say Kinoklubb under their poster.",
+   "To see only the cheap showings: Filters, then Price, then Cheap.",
+   "Many ODEON and Nordisk Film Kino showings have no price here, so no mark doesn't mean expensive."
+  ],
+  "images": [
+   {
+    "src": "updates/cheap-tickets-light.png",
+    "dark": "updates/cheap-tickets-dark.png",
+    "w": 358,
+    "h": 201,
+    "alt": "Showings marked 100 kr, Free and ½ price with Kinoklubb"
+   },
+   {
+    "src": "updates/cheap-filter-light.png",
+    "dark": "updates/cheap-filter-dark.png",
+    "w": 358,
+    "h": 125,
+    "alt": "The Price filter set to Cheap"
+   }
+  ]
+ },
+ {
+  "at": "2026-11-13T12:00",
+  "title": "Going to showings",
+  "bullets": [
+   "Open any showing to see who's going, and add your seats.",
+   "Invite friends with a private link. They don't need an account.",
+   "Coming up, at the top of Films, shows the showings you and your friends are going to."
+  ]
+ }
 ]
