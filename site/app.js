@@ -590,13 +590,16 @@ function friendsStack(f) {
 // A poster's price mark, after its details: a circled percent sign when a showing it lists is cheap; when one of them is half
 // price for members, a "Kinoklubb %" badge instead.
 const PERCENT = `<path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/>`;
+// The space before the mark is its own (wider) one: it vanishes when the mark starts a line, and the mark then sits a touch left
+// of the text, so that its rounded edge looks aligned with it.
+const MARK_GAP = `<span class="mgap"> </span>`;
 function saleMarkHtml(row) {
   if (state.region !== "oslo" || row.ghost) return "";
   const now = localNow(), day = dayMode() ? pickedDay(now.slice(0, 10)) : "";
   const shows = (row.shows || row.f.shows || []).filter((s) => !isBaby(s) && s.t >= now && (!day || s.t.startsWith(day)));
-  if (shows.some((s) => s.kk)) return ` <span class="club">Kinoklubb<svg viewBox="6 6 12 12" aria-hidden="true">${PERCENT}</svg></span>`;
+  if (shows.some((s) => s.kk)) return `${MARK_GAP}<span class="club">Kinoklubb<svg viewBox="6 6 12 12" aria-hidden="true">${PERCENT}</svg></span>`;
   if (!shows.some(isCheap)) return "";
-  return ` <span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/>${PERCENT}</svg></span>`;
+  return `${MARK_GAP}<span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/>${PERCENT}</svg></span>`;
 }
 
 function cardHtml(row) {
