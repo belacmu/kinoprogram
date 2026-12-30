@@ -24,6 +24,12 @@ CINE_PAGE = """
 """
 
 
+def test_deichman_day_and_time_left_off():
+    for name in ("Barnas kino: Sauen Shaun. Lør kl. 14:00", "Barnas kino: Sauen Shaun lør kl. 14", "Barnas kino: Sauen Shaun,  søn. kl. 12"):
+        assert deichman.parse_name(name) == ("Sauen Shaun", True), deichman.parse_name(name)
+    assert deichman.parse_name("Mannen som klarte alt") == ("Mannen som klarte alt", False)
+
+
 def test_cinemateket_series_once():
     url = "https://www.cinemateket.no/filmer/die-hard"
     get = sources.get

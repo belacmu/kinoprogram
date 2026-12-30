@@ -286,12 +286,35 @@ def _ext(f):
     return tmdb, imdb
 
 
+def _name(title):
+    return re.sub(r"[^\w]+", " ", (title or "").lower()).strip()
+
+
+def same_named(reg, f):
+    """A film already known by TMDB/IMDb id that a listing without one is plainly of: the same title and year, running times
+    that agree, and no second such film. For the small venues' listings, which often have only the Norwegian title."""
+    if not f.get("year") or any(_ext(f)):
+        return None
+    names = {_name(f.get("title")), _name(f.get("alt"))} - {""}
+    found = []
+    for fid, x in reg.films.items():
+        meta = x.get("meta") or {}
+        if x.get("merged") or not (x.get("tmdb") or x.get("imdb")) or x.get("year") != f["year"]:
+            continue
+        if not names & {_name(x.get("title")), _name(meta.get("en"))}:
+            continue
+        if f.get("runtime") and meta.get("runtime") and abs(f["runtime"] - meta["runtime"]) > 10:
+            continue
+        found.append(fid)
+    return found[0] if len(found) == 1 else None
+
+
 def resolve_film(reg, f, now_iso):
     """The stable id for one scraped film (its listing ids are f["ids"]). Records new aliases and merges in `reg`."""
     listings = list(f["ids"])
     tmdb, imdb = _ext(f)
     cands = []
-    for c in [reg.film_of(i) for i in listings] + [reg.by_ext("tmdb", tmdb), reg.by_ext("imdb", imdb)]:
+    for c in [reg.film_of(i) for i in listings] + [reg.by_ext("tmdb", tmdb), reg.by_ext("imdb", imdb), same_named(reg, f)]:
         if c and c not in cands:
             cands.append(c)
     if not cands:

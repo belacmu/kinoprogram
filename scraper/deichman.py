@@ -43,7 +43,8 @@ def parse_name(name):
     """"Barnas kino: Toy story 5. Lør kl. 14:00" -> "Toy story 5"; "Film fra Sør: X" -> "X". A "Film og samtale" or
     a night of several films keeps its whole name, and is returned as not a single film."""
     name = name.strip()
-    name = re.sub(r"\.\s*(?:man|tir|ons|tor|fre|lør|søn)\w*\.?\s*kl\.?.*$", "", name, flags=re.I)
+    # "… Lør kl. 14:00", with a stop, a comma or nothing before the day
+    name = re.sub(r"[.,]?\s+(?:man|tir|ons|tor|fre|lør|søn)(?:dag)?\.?\s+kl\.?\s*\d.*$", "", name, flags=re.I)
     m = re.match(r"^(Barnas kino|Film fra Sør|Filmvisning):\s*(.+)$", name)
     return (m[2].strip(), True) if m else (name, False)
 
