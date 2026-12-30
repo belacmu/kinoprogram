@@ -582,6 +582,10 @@ dialog { overscroll-behavior: contain; }
 .pill.sm { height: 32px; padding: 0 12px; font-size: 13px; }
 .pill.sm .lbl { overflow: hidden; text-overflow: ellipsis; max-width: 180px; }
 .pill.sm.on { background: var(--accent-tint); border-color: var(--accent); }
+/* The film page's Cheap toggle, in the price marks' green: a light fill with a percent sign; solid when on. */
+.pill.sm[data-sheetcheap] { color: var(--soon); background: color-mix(in srgb, var(--soon) 16%, transparent); }
+.pill.sm[data-sheetcheap] svg { width: 11px; height: 11px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.pill.sm[data-sheetcheap].on { color: var(--bg); background: var(--soon); border-color: var(--soon); }
 .pmenus .menu { max-height: min(360px, 60vh); overflow-y: auto; max-width: calc(100vw - 32px); }
 .pmenus .menu button { display: flex; gap: 12px; align-items: baseline; }
 .pmenus .menu .n { margin-left: auto; color: var(--muted); font-weight: 400; font-size: 12px; font-variant-numeric: tabular-nums; }
