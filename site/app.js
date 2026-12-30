@@ -587,13 +587,16 @@ function friendsStack(f) {
   return `<span class="fstack" role="img" aria-label="${esc(friendsLine(fs))}" title="${esc(friendsLine(fs))}">${dots}</span>`;
 }
 
-// A poster's sale mark: at least one of the showings it lists is cheap.
+// A poster's price mark, after its details: a percent sign when a showing it lists is cheap, inside a "Kinoklubb" badge
+// when one of them is half price for members.
+const SALE_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></svg>`;
 function saleMarkHtml(row) {
   if (state.region !== "oslo" || row.ghost) return "";
-  const day = dayMode() ? pickedDay(localNow().slice(0, 10)) : "";
-  const shows = (row.shows || []).filter((s) => !isBaby(s) && (!day || s.t.startsWith(day)));
+  const now = localNow(), day = dayMode() ? pickedDay(now.slice(0, 10)) : "";
+  const shows = (row.shows || row.f.shows || []).filter((s) => !isBaby(s) && s.t >= now && (!day || s.t.startsWith(day)));
+  if (shows.some((s) => s.kk)) return ` <span class="club">${SALE_SVG}Kinoklubb</span>`;
   if (!shows.some(isCheap)) return "";
-  return ` <span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></svg></span>`;
+  return ` <span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings">${SALE_SVG}</span>`;
 }
 
 function cardHtml(row) {
@@ -602,10 +605,9 @@ function cardHtml(row) {
     + ratingHtml(f)
     + (row.ghost ? "" : `<button type="button" class="hide" data-hide="${esc(f.id)}" aria-label="${row.hidden ? "Show" : "Hide"} this film" title="${row.hidden ? "Show this film again" : "Hide this film"}">${row.hidden ? eyeOn : eyeOff}</button>`);
   const on = isWatched(f);
-  const club = state.region === "oslo" && f.shows?.some((s) => s.kk && !isBaby(s) && s.t >= localNow()) ? `<span class="club">Kinoklubb</span>` : "";
   return `<li class="card${row.onSale ? "" : " nosale"}${row.hidden ? " hid" : ""}" data-id="${esc(f.id)}">
     <a href="#film/${esc(f.id)}">${posterHtml(f).replace('<div class="poster">', `<div class="poster">${flag}${friendsStack(f)}`)}
-      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}${saleMarkHtml(row)}${club}</div></a>
+      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}${saleMarkHtml(row)}</div></a>
     <button class="star${on ? " on" : ""}" data-star="${esc(f.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from" : "Add to"} watchlist" title="${on ? "On your watchlist" : "Add to watchlist"}">${heart(on)}</button>
   </li>`;
 }

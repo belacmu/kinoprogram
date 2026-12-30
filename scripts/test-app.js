@@ -421,7 +421,7 @@ async function site() {
       for (const f of state.data.films) for (const s of f.shows) { delete s.price; delete s.kk; delete s.offer; }
       a.shows.forEach((s) => { s.price = 100; s.kk = true; });
       b.shows.forEach((s) => { s.price = 200; });
-      const marked = (f) => !!document.querySelector(`#grid .card[data-id="${CSS.escape(f.id)}"] .m .sale`);
+      const marked = (f) => !!document.querySelector(`#grid .card[data-id="${CSS.escape(f.id)}"] .m .sale, #grid .card[data-id="${CSS.escape(f.id)}"] .m .club svg`);
       state.cheap = false; render();
       const sale = [marked(a), marked(b)];  // cheap everywhere, and dear everywhere
       b.shows.filter((s) => s.t >= now)[0].price = 100; render();
