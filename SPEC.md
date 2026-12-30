@@ -81,7 +81,7 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
   solid chip is a price anyone pays.
 - On the site: a chip on the showing's ticket and page ("Free", "½ price", or the price when it is cheap, needs a code, or
   is over 250 kr), an outlined percent mark after the details under a poster
-  when any showing it lists is cheap (inside a "Kinoklubb" badge when one is half price for members; the poster itself says
+  when any showing it lists is cheap (a "Kinoklubb %" badge in its place when one is half price for members; the poster itself says
   nothing about price), a **Cheap** toggle on a film's page when some of its showings are cheap and some
   aren't, and a **Price: Cheap** filter (kept on the device; the email ignores it).
 
