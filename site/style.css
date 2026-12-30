@@ -797,6 +797,10 @@ dialog { overscroll-behavior: contain; }
 /* Long lists: cards off screen skip layout and paint until they scroll near (450 films made switching tabs stutter). The size is
    a guess until a card has been shown once; the browser then remembers its real height. */
 .sec > .grid > .card { content-visibility: auto; contain-intrinsic-size: auto 270px; }
+/* Skipping paint also cuts off what reaches past a card's edge (the price mark is nudged 1px out to the left): 1px of room on each
+   side, the card's contents staying where they were. */
+.sec > .grid > .card { padding-inline: 1px; margin-inline: -1px; }
+.sec > .grid > .card > .star { right: 7px; }
 @media (min-width: 561px) { .sec > .grid > .card { contain-intrinsic-size: auto 330px; } }
 /* the feed and the main navigation: a capsule in the iOS "liquid glass" manner. The tabs share the width equally and a
    raised lens slides under the current one (pure CSS: it follows aria-current). Desktop: an inset track in the header;
