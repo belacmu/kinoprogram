@@ -63,6 +63,25 @@ far more than a cinema ticket, so the tag keeps it from passing as a normal show
 film page like IMAX. Films that only play as a meal package are never "new" or "newly announced" (they're always on
 offer), so they don't reach the email or What's new. Prices aren't published in a scrapable way, so none are shown.
 
+## Cheaper tickets (Oslo)
+
+The point is to make cheaper alternatives easy to spot, not to compare every price (scraper/prices.py).
+
+- **Cheap**: free, 160 kr or less for an ordinary adult ticket, or half price with Kinoklubb. Babykino never counts (it is for
+  parents with babies); seniorkino does.
+- **Prices** are read from the ticket page at Cinemateket, Vega and Kunstnernes Hus (read again after 14 days; up to 250 pages
+  a run, soonest showings first). Deichman is free, Nordisk's seniorkino 120 kr. Other Nordisk and ODEON showings have no price:
+  Nordisk's seat page reserves seats just by being opened, and ODEON's booking page refuses automated visits.
+- **ODEON deal**: each run searches LetsDeal. While a deal runs, ODEON showings get its price and a link: the premium ticket for
+  IMAX, iSense, ScreenX, LUXE and VIP, the weekday ticket Monday to Thursday.
+- **Campaigns**: `scraper/campaigns.json`, kept by hand, a list of `{"from", "to", "price" or "half": true, "cinemas", "label",
+  "url", "need"}` (`need`: what it takes, if not everyone gets it; dates YYYY-MM-DD, `cinemas` empty for all). Den store kinodagen (first Saturday of November, Nordisk and ODEON) is built in.
+- **Kinoklubb** comes from Filmweb's flag on each showing.
+- A price not everyone gets says so: the chip is hollow and the ticket reads "with Kinoklubb" or "with LetsDeal code"; a
+  solid chip is a price anyone pays.
+- On the site: a chip on the showing's ticket and page ("Free", "½ price", or the price when it is cheap, needs a code, or
+  is over 250 kr), a "Kinoklubb" band on the poster (which says nothing about price), and a **Price: Cheap** filter (kept on the device; the email ignores it).
+
 ## Definitions
 
 - **On sale**: a film with at least one future showing that has a ticket link.

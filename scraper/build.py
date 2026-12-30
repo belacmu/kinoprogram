@@ -37,6 +37,7 @@ import sommerro  # noqa: E402
 import sources  # noqa: E402
 import details  # noqa: E402
 import letterboxd  # noqa: E402
+import prices  # noqa: E402
 import westman  # noqa: E402
 import winnipeg  # noqa: E402
 
@@ -499,6 +500,13 @@ def main(regions=None):
     for b in built:
         details.apply(reg, b[3])
         letterboxd.apply(reg, b[3])
+
+    for r, cfg, now, films in built:
+        if r == "oslo":
+            try:
+                prices.apply(films, now)
+            except Exception as e:  # prices are a nice-to-have; never fail the run over them
+                print(f"  ! prices failed: {e}", file=sys.stderr)
 
     for b in list(built):
         r, cfg, now, films = b

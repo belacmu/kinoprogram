@@ -506,6 +506,19 @@ dialog { overscroll-behavior: contain; }
   display: flex; align-items: center; justify-content: center; background: rgba(10, 12, 16, .55); color: #fff; }
 .poster .hide svg { width: 11px; height: 11px; }
 .poster .kind { left: 32px; }
+/* A showing's price: a solid chip opposite the time, and on the showing's own page. */
+.stub .trow { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.stub .trow + .c { color: var(--ink); font-weight: 600; }
+.pr { padding: 4px 6px; border-radius: 5px; font: 700 11px/1 var(--body); background: var(--soon); color: var(--bg); white-space: nowrap; }
+.pr.dear { background: var(--chip-on); color: var(--chip-on-ink); }
+.pr.cond { background: transparent; color: var(--soon); box-shadow: inset 0 0 0 1.5px var(--soon); }
+.stub .need { margin-top: 2px; font-size: 11px; color: var(--soon); }
+/* The chip has the top right corner, so who is going moves to its own line. */
+.stub:has(.pr) .sgoers { position: static; margin-top: 4px; align-self: flex-start; }
+.stub.going:has(.pr) { padding-right: 11px; }
+.price { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; font-size: 12px; }
+.price .how { color: var(--muted); }
+.price .how a { color: inherit; }
 /* the type label (Shorts, Live & stage, ...) sits beside the hide button */
 .card.hid .poster img, .card.hid .poster .ph, .card.hid .m, .card.hid h3 { opacity: .45; }
 #toast .linkbtn { flex: none; color: inherit; font-weight: 700; text-decoration: none; padding: 6px 12px; border-radius: 8px; background: color-mix(in srgb, currentColor 16%, transparent); }
@@ -1307,3 +1320,9 @@ div.jointile.prow2 { flex-direction: row; }
 .cu .cstat .cfeed { display: inline-flex; }
 .cu .cstat .cfeed svg { width: 14px; height: 14px; }
 .cu .cstat.you.private .cfeed { color: var(--ink); }
+
+/* Kinoklubb: a band along the poster's foot; what sits in the bottom corners moves up above it. */
+.poster .kkband { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; background: rgba(10, 12, 16, .82); color: #fff;
+  font: 700 10px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; text-align: center; padding: 5px 2px; }
+.poster:has(.kkband) :is(.hide, .pillr, .kind, .fstack) { bottom: 26px; }
+.poster:has(.kkband):has(.pillr) .fstack { bottom: 50px; }

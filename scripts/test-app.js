@@ -411,6 +411,34 @@ async function site() {
     check(after.pinned === "" && after.y === listAt, `closed: the page is free again, where it was (${JSON.stringify(after)}, was ${listAt}; ${JSON.stringify({ opened, detail })})`);
     await shot("6-phone.png");
 
+    // Cheaper tickets: the mark on a ticket, the tag on a poster, and the Cheap filter.
+    await page.setViewportSize({ width: 1100, height: 900 });
+    await page.goto(base);
+    await page.waitForSelector("#grid .card");
+    const cheap = await page.evaluate(() => {
+      const now = localNow(), films = state.data.films.filter((f) => f.shows.filter((s) => s.t >= now).length > 1);
+      const [a, b] = films;
+      for (const f of state.data.films) for (const s of f.shows) { delete s.price; delete s.kk; delete s.offer; }
+      a.shows.forEach((s) => { s.price = 100; s.kk = true; });
+      b.shows.forEach((s) => { s.price = 200; });
+      state.cheap = true; render();
+      const listed = [...document.querySelectorAll("#grid .card")].map((c) => c.dataset.id);
+      const tag = !!document.querySelector(`#grid .card[data-id="${CSS.escape(a.id)}"] .poster .kkband`);
+      location.hash = "#film/" + encodeURIComponent(a.id);
+      return { a: a.id, listed, tag };
+    });
+    check(cheap.listed.length === 1 && cheap.listed[0] === cheap.a, `the Cheap filter lists only films with a cheap showing (${cheap.listed.length})`);
+    check(cheap.tag, "a Kinoklubb film says so on its poster");
+    await page.waitForSelector("#film[open] .stub");
+    const priced = await page.$eval("#film .stub", (el) => [...el.querySelectorAll(".pr")].map((e) => e.textContent));
+    check(JSON.stringify(priced) === JSON.stringify(["½ price"]), `the ticket says its price (${JSON.stringify(priced)})`);
+    const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
+    check(need[0] === "with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
+    await shot("7-cheap.png");
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(200);
+    await page.evaluate(() => { state.cheap = false; render(); });
+
     // A picked date lists that day only, in a section that can't be collapsed, and ends with a way to drop the date.
     await page.evaluate(() => { state.q = ""; state.onlyWatch = false; state.onlyFriends = false; setPage("films"); });
     const picked = await page.evaluate(() => {

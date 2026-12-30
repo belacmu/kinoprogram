@@ -80,7 +80,7 @@ def filmweb_film(m, shows):
 def fetch_filmweb(location):
     q = """query ($locations: [String]) { movieQuery {
       current: getCurrentMovies(locations: $locations, removePastShows: true) { %s
-        shows { showStart theaterName screenName ticketSaleUrl showType showInfo versionTags { tag } } }
+        shows { showStart theaterName screenName ticketSaleUrl showType showInfo isKinoklubb versionTags { tag } } }
       upcoming: getUpcomingMovies(locations: $locations, includeIndependent: true) { %s }
     } }""" % (MOVIE_FIELDS, MOVIE_FIELDS)
     data = filmweb_query(q, {"locations": [location]})["movieQuery"]
@@ -104,6 +104,7 @@ def fetch_filmweb(location):
                 "ticket": s.get("ticketSaleUrl") or "",
                 "dub": "Norsk tale" in tags and not norwegian,
                 "en": "Engelsk tekst" in tags,
+                **({"kk": True} if s.get("isKinoklubb") or "Kinoklubben" in tags else {}),
             })
         films.append(filmweb_film(m, shows))
     # Filmweb's upcoming list is national (the city is ignored), so for films premiering around now,
