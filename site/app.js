@@ -1820,7 +1820,7 @@ function sheetPicks(all, shown, withTags, today, canCheap) {
       const on = state.sheetTags.has(e.k), alone = !on && !withTags([...state.sheetTags, e.k]).length;
       return item(`data-sheettag="${esc(e.k)}"`, on, e.label, e.n, alone ? ` class="alone" title="None of these is also ${esc(fmt.map((x) => x.label).join(" + "))}; picks ${esc(e.label)} alone"` : "");
     }).join(""));
-  if (canCheap) menus += `<button type="button" class="pill sm${state.sheetCheap ? " on" : ""}" data-sheetcheap="1" aria-pressed="${state.sheetCheap}">Cheap</button>`;
+  if (canCheap) menus += `<button type="button" class="pill sm${state.sheetCheap ? " on" : ""}" data-sheetcheap="1" aria-pressed="${state.sheetCheap}">Cheap<svg viewBox="6 6 12 12" aria-hidden="true">${PERCENT}</svg></button>`;
   // Days with showings under what's picked; a picked day stays even if nothing is left on it, so it can be unpicked.
   const days = [...new Set(shown.map((s) => s.t.slice(0, 10)).concat(state.sheetDay || []))].sort();
   const dayBtn = (day, top, bottom) => `<button data-sheetday="${day || "all"}" aria-pressed="${state.sheetDay === day}"><span>${top}</span><b>${bottom}</b></button>`;
