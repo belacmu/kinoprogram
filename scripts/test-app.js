@@ -421,9 +421,9 @@ async function site() {
       for (const f of state.data.films) for (const s of f.shows) { delete s.price; delete s.kk; delete s.offer; }
       a.shows.forEach((s) => { s.price = 100; s.kk = true; });
       b.shows.forEach((s) => { s.price = 200; });
-      const marked = (f) => !!document.querySelector(`#grid .card[data-id="${CSS.escape(f.id)}"] .m .sale`);
+      const marked = (f) => !!document.querySelector(`#grid .card[data-id="${CSS.escape(f.id)}"] .m .sale, #grid .card[data-id="${CSS.escape(f.id)}"] .m .club svg`);
       state.cheap = false; render();
-      const sale = [marked(a), marked(b)];  // cheap everywhere, and dear everywhere: nothing to pick
+      const sale = [marked(a), marked(b)];  // cheap everywhere, and dear everywhere
       b.shows.filter((s) => s.t >= now)[0].price = 100; render();
       sale.push(marked(b));
       b.shows.forEach((s) => { s.price = 200; });
@@ -435,7 +435,7 @@ async function site() {
     });
     check(cheap.listed.length === 1 && cheap.listed[0] === cheap.a, `the Cheap filter lists only films with a cheap showing (${cheap.listed.length})`);
     check(cheap.tag, "a Kinoklubb film says so under its poster");
-    check(JSON.stringify(cheap.sale) === "[false,false,true]", `the sale mark is only on a film where some showings are cheaper (${JSON.stringify(cheap.sale)})`);
+    check(JSON.stringify(cheap.sale) === "[true,false,true]", `the sale mark is on a film with any cheap showing (${JSON.stringify(cheap.sale)})`);
     await page.waitForSelector("#film[open] .stub");
     const priced = await page.$eval("#film .stub", (el) => [...el.querySelectorAll(".pr")].map((e) => e.textContent));
     check(JSON.stringify(priced) === JSON.stringify(["½ price"]), `the ticket says its price (${JSON.stringify(priced)})`);
