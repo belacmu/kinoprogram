@@ -398,16 +398,6 @@
 ]
 }
 },
-"cl-bts-world-tour-arirang-in-jakarta": {
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-28",
-"tmdb": 1820088,
-"lang": "ko",
-"imdb": "tt50488328",
-"en": null
-},
 "cl-charlie-superperro": {
 "imdb": "tt29612071",
 "imdbAll": [
@@ -436,6 +426,12 @@
 "v": 4,
 "checked": "2026-12-28",
 "tmdbChecked": "2026-12-29",
+"tv": 4
+},
+"cl-corsaire-26-27": {
+"v": 4,
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
 "tv": 4
 },
 "cl-dune-parte-tres": {
@@ -650,6 +646,24 @@
 "checked": "2026-12-28",
 "tmdbChecked": "2026-12-29",
 "tv": 4
+},
+"cl-testigo-cargo": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 37257,
+"lang": "en",
+"imdb": "tt0051201",
+"en": "Witness for the Prosecution",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 37257,
+"year": "1957",
+"directors": [
+"Billy Wilder"
+]
+}
 },
 "cl-vaya-tropa": {
 "v": 4,
@@ -5764,6 +5778,17 @@
 "v": 4,
 "checked": "2026-12-29"
 },
+"fw-EDI20261982": {
+"v": 4,
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
+"tv": 4,
+"tmdb": 1684408,
+"lang": "en",
+"imdb": "tt42204071",
+"en": "We, the Hated",
+"enFrom": "tmdb"
+},
 "fw-FID20210220": {
 "imdb": "tt13322726",
 "imdbAll": [
@@ -6605,16 +6630,6 @@
 ]
 }
 },
-"mk-bts-world-tour-arirang-in-jakarta": {
-"tmdbChecked": "2026-12-03",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-28",
-"tmdb": 1820088,
-"lang": "ko",
-"imdb": "tt50488328",
-"en": null
-},
 "mk-call-me-by-your-name": {
 "v": 4,
 "checked": "2026-12-23",
@@ -6846,7 +6861,14 @@
 "lang": "en",
 "imdb": "tt0051201",
 "en": "Witness for the Prosecution",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 37257,
+"year": "1957",
+"directors": [
+"Billy Wilder"
+]
+}
 },
 "mk-vengadores-doomsday4": {
 "tmdbChecked": "2026-11-17",
