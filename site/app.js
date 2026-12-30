@@ -120,14 +120,14 @@ function showMatches(s, now) {
 const CHEAP_MAX = 160, DEAR_OVER = 250;
 const cheapOnly = () => state.region === "oslo" && state.cheap;
 const isBaby = (s) => s.tags.some((t) => /babykino/i.test(t));
-const isCheap = (s) => !isBaby(s) && !!(s.kk || s.offer?.half || (s.price != null && s.price <= CHEAP_MAX));
+const isCheap = (s) => !isBaby(s) && !!(s.kk || s.offer?.half || (s.price != null && s.price < CHEAP_MAX));
 // What a showing's ticket says: a price only when it's cheap, takes a step to get, or is well above normal.
 function priceMark(s) {
   if (isBaby(s)) return "";
   const p = s.price;
   if (p === 0) return "Free";
   if (s.kk || (p == null && s.offer?.half)) return "½ price";
-  return p != null && (p <= CHEAP_MAX || p > DEAR_OVER || s.offer) ? `${p} kr` : "";
+  return p != null && (p < CHEAP_MAX || p > DEAR_OVER || s.offer) ? `${p} kr` : "";
 }
 // What it takes to get the price shown, when not everyone does: a membership, or a code to buy first. The chip is then
 // hollow, and the ticket says what it takes; a solid chip is a price anyone pays.
@@ -471,7 +471,7 @@ function renderFilters() {
     </fieldset>
     <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Price</legend>
       ${radioD('name="price" data-f="price" value="any"', !state.cheap, "Any", "")}
-      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Free, up to ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
+      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Under ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
     </fieldset>
     <fieldset class="fg"${DUBBING_REGIONS.includes(state.region) ? "" : " hidden"}><legend>Spoken language</legend>
       ${spokenOptions.map(([v, l, d]) => radioD(`name="spoken" data-f="spoken" value="${v}"`, spokenNow === v, l, d)).join("")}
