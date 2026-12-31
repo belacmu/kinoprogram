@@ -318,18 +318,6 @@
 ],
 "source": "moviescout"
 },
-"cc-zero-a-d-the-birth-of-christ-2026": {
-"imdb": "tt34491649",
-"tmdb": 1408207,
-"imdbAll": [
-"tt34491649"
-],
-"v": 4,
-"checked": "2026-12-31",
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"source": "moviescout"
-},
 "cl-angry-birds-3-pelicula": {
 "imdb": "tt32557122",
 "imdbAll": [
@@ -4641,12 +4629,6 @@
 "v": 4,
 "checked": "2026-12-24"
 },
-"fw-EDI20260840": {
-"tmdbChecked": "2026-12-29",
-"tv": 4,
-"v": 4,
-"checked": "2026-12-30"
-},
 "fw-EDI20260846": {
 "imdb": "tt2056785",
 "imdbAll": [
@@ -6249,23 +6231,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-UIP20241718": {
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"tmdb": 1078446,
-"imdb": "tt32432428",
-"en": "Violent Night 2",
-"imdbAll": [
-"tt32432428"
-],
-"lb": "violent-night-2",
-"rt": "m/violent_night_2",
-"mc": null,
-"v": 4,
-"checked": "2026-10-04",
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-UIP20241768": {
 "tmdbChecked": "2026-12-31",
 "tv": 4,
@@ -6608,18 +6573,6 @@
 "tmdb": 1538497,
 "imdbAll": [
 "tt38077943"
-],
-"v": 4,
-"checked": "2026-12-31",
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003552": {
-"imdb": "tt34491649",
-"tmdb": 1408207,
-"imdbAll": [
-"tt34491649"
 ],
 "v": 4,
 "checked": "2026-12-31",
