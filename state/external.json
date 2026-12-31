@@ -3447,6 +3447,23 @@
 "v": 4,
 "checked": "2026-12-27"
 },
+"fk-marilyn-monroe-i-bus-stop-1956-13-januar": {
+"imdb": "tt0049038",
+"imdbAll": [
+"tt0049038"
+],
+"lb": "bus-stop",
+"rt": "m/1003296-bus_stop",
+"mc": null,
+"en": "Bus Stop",
+"v": 4,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 24010,
+"lang": "en",
+"enFrom": "tmdb"
+},
 "fw-ART20170024": {
 "imdb": "tt0119698",
 "imdbAll": [
