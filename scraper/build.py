@@ -72,6 +72,7 @@ ID_PATTERNS = [
     # Every film in a Sommerro series shares the series page, so each film's link carries its own #anchor.
     ("sr-", r"sommerrohouse\.com/events/([^/?#]+)/?#(.+)"),
     ("rv-", r"eventbrite\.[a-z.]+/e/(.+?)(?:-\d+t)?(?:-\d+m)?-tickets-\d+"),
+    ("rv-", r"filmklubb\.revier\.no/#([^/?#]+)"),
 ]
 
 
@@ -146,13 +147,16 @@ def film_kind(f):
 
 def finalise(films, now):
     now_s = now.strftime(FMT)
-    out = []
+    out, named = [], {}
     for f in films:
         shows = {(s["t"], s["cinema"]): s for s in f["shows"] if s["t"] >= now_s}  # same showing from two sources
         f["shows"] = sorted(shows.values(), key=lambda s: s["t"])
         f["links"] = list({l["url"]: l for l in f["links"]}.values())
         f["ids"] = [film_id(l["url"]) for l in f["links"]]
         f["id"] = f["ids"][0]
+        other = named.setdefault(f["id"], f["title"])
+        if other != f["title"]:  # one id for two films: they would be shown as one. A source is giving them the same link.
+            print(f"::warning::{f['title']!r} and {other!r} have the same film id {f['id']}: their link doesn't tell them apart")
         f["series"] = list(dict.fromkeys(f["series"]))
         f["kind"] = film_kind(f)
         f.pop("kindHint", None)
