@@ -265,7 +265,7 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
   Searching always finds every type.
 - **Filters** panel: Sort films by (one choice), Tickets (one choice), Spoken language (one choice, where the region has
   dubbing: any / original language only, plus English or Norwegian audio in Costa del Sol) and Subtitles (Oslo:
-  any / English subtitles), Genre (several, a film with any of them; TMDB's genres only, so they're the same everywhere and a film not matched on TMDB has none), Decade (several: 2020s back to 1970s and Before 1970; only decades with something on are offered, and a film of unknown year is hidden while one is picked; a listing without a year takes TMDB's). The two language choices are separate and can be combined and Cinemas (several; busiest first, with "Show more" once there are many; picked ones always show).
+  any / English subtitles), Genre (several, a film with any of them; TMDB's genres only, so they're the same everywhere and a film not matched on TMDB has none), Decade (several: 2020s back to 1970s and Before 1970; only decades with something on are offered, and a film of unknown year is hidden while one is picked; a listing without a year takes TMDB's). The two language choices are separate and can be combined and Cinemas (several; busiest first). Every pick-any-number filter with more than eight options lists the first six, and any picked, until "Show more".
   The filters in force show as removable chips under the toolbar, with "Clear all". While any are on,
   the Filters button moves from the search bar to the start of that line (its chips after it, wrapping onto more lines); with none it is
   back in the bar. Several cinemas make one chip ("5 cinemas"). Picking a cinema also sets

@@ -45,7 +45,7 @@ async function site() {
   const here = oslo.films.find((f) => f.shows.length);                                  // a film Oslo lists
   const there = wpg.films.find((f) => f.shows.length && !f.ids.some((i) => osloIds.has(i)));  // one only Winnipeg lists
   if (!here || !there) throw new Error("The test data has no Oslo film, or no Winnipeg-only film");
-  const Y = new Date().getUTCFullYear();  // dates in this year show without the year
+  const Y = +new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Oslo", year: "numeric" }).format(new Date());  // dates in this year (Oslo's, as the app counts) show without the year
   const FILMS = {
     "cm-gone": { id: "cm-gone", title: "The Last Picture Show", year: "1971", tmdb: 25188, imdb: "tt0067328",
       meta: { en: "The Last Picture Show", director: "Peter Bogdanovich", runtime: 118, lb: "the-last-picture-show", lbRating: 3.94,
@@ -444,6 +444,16 @@ async function site() {
     const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
     check(need[0] === "* with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
     await shot("7-cheap.png");
+    const longList = await page.evaluate(() => {
+      state.cheap = false; const films = buildRows().map((r) => r.f);
+      for (const f of state.data.films) f.genres = [];
+      films[0].genres = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]; renderFilters();
+      const shown = () => document.querySelectorAll('input[data-f="genre"]').length, more = () => document.querySelector('button[data-f="more"][value="genres"]');
+      const out = [shown(), more()?.textContent];
+      more().click(); out.push(shown(), more()?.textContent); more().click(); setGenres(["J"]); renderFilters(); out.push(shown()); setGenres([]); state.cheap = true; render();
+      return out;
+    });
+    check(JSON.stringify(longList) === JSON.stringify([6, "Show 4 more", 10, "Show fewer", 7]), `a long filter list shows the first few and any picked until "Show more" (${JSON.stringify(longList)})`);
     const gen = await page.evaluate(() => {
       state.cheap = false; for (const f of state.data.films) f.genres = [];
       const two = buildRows().slice(0, 2).map((r) => r.f); two[0].genres = ["Drama"]; two[1].genres = ["Comedy", "Horror"];

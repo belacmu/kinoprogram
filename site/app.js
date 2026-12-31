@@ -92,7 +92,7 @@ const state = {
   pendingEmail: (() => { try { return sessionStorage.getItem("kino:pendingEmail") || ""; } catch { return ""; } })(),
   profile: null,        // { subscribed, ... }
   blurbOpen: "",        // film sheet: the film whose description is expanded
-  cinemasOpen: false,   // filter panel: all cinemas listed, not just the busiest
+  openGroups: new Set(), // filter panel: the long lists of options shown in full ("Show more")
   friends: [],          // [{ id, name, list: Set of film ids }]: people who added each other by code
   friendsAt: 0,          // when the friends were last loaded
   guest: null,          // an anonymous account made by joining someone's showing: {id}. Counts for plans, not as being signed in
@@ -447,7 +447,7 @@ function renderControls() {
   renderFilters();
 }
 
-const CINEMAS_COLLAPSE_AT = 8, CINEMAS_SHOWN = 6;  // more cinemas than this: only the busiest few are listed until "Show more"
+const OPTIONS_COLLAPSE_AT = 8, OPTIONS_SHOWN = 6;  // a filter with more options than this lists only the first few until "Show more"
 function renderFilters() {
   const now = localNow(), cinemaCounts = {};
   for (const f of state.data?.films || []) for (const s of f.shows) if (s.ticket && s.t >= now) cinemaCounts[s.cinema] = (cinemaCounts[s.cinema] || 0) + 1;
@@ -456,10 +456,17 @@ function renderFilters() {
   const radio = (attrs, checked, label) => `<label class="radio"><input type="radio" ${attrs}${checked ? " checked" : ""}><span>${label}</span></label>`;
   const ck = (attrs, checked, label, n) =>
     `<label class="opt-chip"><input type="checkbox" ${attrs}${checked ? " checked" : ""}><span>${label}</span>${n != null ? `<span class="n">${n}</span>` : ""}</label>`;
-  // Cinemas, busiest first. With many, only the busiest few (and any that are picked) show until "Show more".
+  // A pick-any-number filter's options ([value, label, count], most relevant first) with its "Show more" and "Clear
+  // selection". One rule for every such filter: a long list shows its first few, and any that are picked, until opened.
+  const group = (key, attr, options, picked) => {
+    const long = options.length > OPTIONS_COLLAPSE_AT, open = state.openGroups.has(key);
+    const listed = long && !open ? options.filter(([v], i) => i < OPTIONS_SHOWN || picked.includes(v)) : options, more = options.length - listed.length;
+    return `<div class="chips">${listed.map(([v, l, n]) => ck(`data-f="${attr}" value="${esc(v)}"`, picked.includes(v), esc(l), n)).join("")}</div>
+      <div class="fgrow">${long && (more || open) ? `<button class="linkbtn" data-f="more" value="${key}">${more ? `Show ${more} more` : "Show fewer"}</button>` : ""}
+      ${picked.length ? `<button class="linkbtn" data-f="${key}-clear">Clear selection</button>` : ""}</div>`;
+  };
+  // Cinemas, busiest first.
   const order = [...(state.data?.cinemas || [])].sort((a, b) => (cinemaCounts[b] || 0) - (cinemaCounts[a] || 0) || a.localeCompare(b));
-  const collapsed = order.length > CINEMAS_COLLAPSE_AT && !state.cinemasOpen;
-  const listed = collapsed ? order.filter((c, i) => i < CINEMAS_SHOWN || mine.includes(c)) : order, more = order.length - listed.length;
   // Spoken language and subtitles are separate choices (they can be combined). Spoken: any, original language only (not dubbed)
   // and, in Costa del Sol, English or Norwegian audio. Subtitles (Oslo): any, or only showings with English subtitles.
   const spokenNow = state.region === "costadelsol" && state.prefs.audioEnNo ? "audio" : state.prefs.hideDubbed ? "original" : "any";
@@ -480,8 +487,7 @@ function renderFilters() {
   $("filtersBody").innerHTML = `
     <fieldset class="fg"${state.onlyFriends && state.friends.length ? "" : " hidden"}><legend>Friends <span class="hint">${state.friendSel.length ? `${state.friendSel.length} chosen` : "All"}</span></legend>
       <div class="fghint">Pick one or more. The numbers are films here on their watchlist.</div>
-      <div class="chips">${state.friends.map((fr) => ck(`data-f="friend" value="${esc(fr.id)}"`, state.friendSel.includes(fr.id), esc(shortName(fr.name)), (state.data?.films || []).filter((f) => f.ids.some((i) => fr.list.has(i))).length)).join("")}</div>
-      ${state.friendSel.length ? `<div class="fgrow"><button class="linkbtn" data-f="friends-clear">Clear selection</button></div>` : ""}
+      ${group("friends", "friend", state.friends.map((fr) => [fr.id, shortName(fr.name), (state.data?.films || []).filter((f) => f.ids.some((i) => fr.list.has(i))).length]), state.friendSel)}
     </fieldset>
     <fieldset class="fg"><legend>Sort films by</legend>
       <div class="fghint">Within each group of films.</div>
@@ -501,18 +507,14 @@ function renderFilters() {
       ${subsOptions.map(([v, l, d]) => radioD(`name="subs" data-f="subs" value="${v}"`, (state.prefs.englishSubs ? "subs" : "any") === v, l, d)).join("")}
     </fieldset>
     <fieldset class="fg"${genres.length ? "" : " hidden"}><legend>Genre <span class="hint">${state.genres.length ? `${state.genres.length} chosen` : "All"}</span></legend>
-      <div class="chips">${genres.map((g) => ck(`data-f="genre" value="${esc(g)}"`, state.genres.includes(g), esc(g), genreCounts[g] || 0)).join("")}</div>
-      ${state.genres.length ? `<div class="fgrow"><button class="linkbtn" data-f="genres-clear">Clear selection</button></div>` : ""}
+      ${group("genres", "genre", genres.map((g) => [g, g, genreCounts[g] || 0]), state.genres)}
     </fieldset>
     <fieldset class="fg"${decades.length ? "" : " hidden"}><legend>Decade <span class="hint">${state.decades.length ? `${state.decades.length} chosen` : "All"}</span></legend>
-      <div class="chips">${decades.map(([v, l]) => ck(`data-f="decade" value="${v}"`, state.decades.includes(v), l, decadeCounts[v] || 0)).join("")}</div>
-      ${state.decades.length ? `<div class="fgrow"><button class="linkbtn" data-f="decades-clear">Clear selection</button></div>` : ""}
+      ${group("decades", "decade", decades.map(([v, l]) => [v, l, decadeCounts[v] || 0]), state.decades)}
     </fieldset>
     <fieldset class="fg"><legend>Cinemas <span class="hint">${mine.length ? `${mine.length} chosen` : "All"}</span></legend>
       <div class="fghint">${state.data ? "Pick one or more. The numbers are showings on sale." : "Loading the cinemas…"}</div>
-      <div class="chips">${listed.map((c) => ck(`data-f="cinema" value="${esc(c)}"`, mine.includes(c), esc(c), cinemaCounts[c] || 0)).join("")}</div>
-      <div class="fgrow">${more ? `<button class="linkbtn" data-f="cinemas-more">Show ${more} more</button>` : state.cinemasOpen && order.length > CINEMAS_COLLAPSE_AT ? `<button class="linkbtn" data-f="cinemas-more">Show fewer</button>` : ""}
-      ${mine.length ? `<button class="linkbtn" data-f="cinemas-clear">Clear selection</button>` : ""}</div>
+      ${group("cinemas", "cinema", order.map((c) => [c, c, cinemaCounts[c] || 0]), mine)}
     </fieldset>
 `;
   $("filtersReset").hidden = !activeFilters();
@@ -1981,7 +1983,7 @@ document.addEventListener("click", (e) => {
   if (t.hasAttribute("data-dayclear")) { setDay(""); return; }
   if (t.dataset.clearall === "q") { clearSearch(); if (!activeFilters()) return; }
   if (t.dataset.f === "reset" || t.dataset.clearall) { resetFilters(); return; }
-  if (t.dataset.f === "cinemas-more") { state.cinemasOpen = !state.cinemasOpen; renderFilters(); return; }
+  if (t.dataset.f === "more") { if (!state.openGroups.delete(t.value)) state.openGroups.add(t.value); renderFilters(); return; }
   if (t.dataset.chip) { removeChip(t.dataset.chip); return; }
   if (t.hasAttribute("data-open-prefs")) { openPrefs(); return; }
   if (t.dataset.f === "friends-clear") { state.friendSel = []; render(); return; }
