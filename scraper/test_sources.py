@@ -4,7 +4,9 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
 import deichman  # noqa: E402
+import revier  # noqa: E402
 import sommerro  # noqa: E402
 import sources  # noqa: E402
 
@@ -47,6 +49,19 @@ def test_sommerro_says_nothing_is_on():
             raise AssertionError("no error")
     finally:
         sommerro.get = real
+
+
+def test_revier_films_are_told_apart():
+    real = revier.fetch_program
+    try:
+        revier.fetch_program = lambda cookie: [
+            {"tittel": "About Time", "aar": 2013, "tidspunkt": "2027-01-01T18:00:00"},
+            {"tittel": "Die Hard", "aar": 1988, "tidspunkt": "2027-01-02T18:00:00"}]
+        films = revier.fetch_members(datetime(2026, 12, 31), "c")
+    finally:
+        revier.fetch_program = real
+    ids = [build.film_id(f["links"][0]["url"]) for f in films]
+    assert ids == ["rv-about-time-2013", "rv-die-hard-1988"], ids
 
 
 def test_cinemateket_series_once():

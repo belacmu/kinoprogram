@@ -204,7 +204,9 @@ def fetch_members(now, cookie):
         if not f:
             f = films[(title.lower(), year)] = film(
                 title=title, year=year, runtime=int(e.get("lengde") or 0), director=e.get("regi") or "",
-                blurb=e.get("tekst") or "", links=[{"label": "Revier", "url": SITE}],
+                blurb=e.get("tekst") or "",
+                # The program is one page, and a film is identified by its link: each gets its own anchor.
+                links=[{"label": "Revier", "url": SITE + "#" + re.sub(r"[^\w]+", "-", f"{title} {year}".lower()).strip("-")}],
             )
         tickets = e.get("billetter") or {}
         free = tickets.get("ledige")
