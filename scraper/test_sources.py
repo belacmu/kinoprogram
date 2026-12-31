@@ -1,9 +1,11 @@
 """Tests for scraper/sources.py (cinema listings). Run: python3 scraper/test_sources.py (no network)."""
 import sys
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import deichman  # noqa: E402
+import sommerro  # noqa: E402
 import sources  # noqa: E402
 
 # A Cinemateket film page, shortened. Like the real one, it links each series twice (here Die Hard's).
@@ -29,6 +31,22 @@ def test_deichman_day_and_time_left_off():
     for name in ("Barnas kino: Sauen Shaun. Lør kl. 14:00", "Barnas kino: Sauen Shaun lør kl. 14", "Barnas kino: Sauen Shaun,  søn. kl. 12"):
         assert deichman.parse_name(name) == ("Sauen Shaun", True), deichman.parse_name(name)
     assert deichman.parse_name("Mannen som klarte alt") == ("Mannen som klarte alt", False)
+
+
+def test_sommerro_says_nothing_is_on():
+    real = sommerro.get
+    try:
+        sommerro.get = lambda url: "<p>Vi har for øyeblikket ingen filmvisninger på Sommerro</p>"
+        assert sommerro.fetch_all(datetime(2026, 12, 31)) == []
+        sommerro.get = lambda url: "<p>something else</p>"  # a changed layout is still an error
+        try:
+            sommerro.fetch_all(datetime(2026, 12, 31))
+        except RuntimeError:
+            pass
+        else:
+            raise AssertionError("no error")
+    finally:
+        sommerro.get = real
 
 
 def test_cinemateket_series_once():

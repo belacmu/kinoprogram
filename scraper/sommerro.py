@@ -15,6 +15,7 @@ from sources import MEAL_TAG, film, get, text  # noqa: E402
 
 PAGE = "https://www.sommerrohouse.com/kultur/filmopplevelser/"
 CINEMA = "Sommerro"
+NONE_ON = "ingen filmvisninger"  # "Vi har for øyeblikket ingen filmvisninger på Sommerro"
 MONTHS = {m: i + 1 for i, names in enumerate(
     ["jan january januar", "feb february februar", "mar march mars", "apr april", "may mai", "jun june juni", "jul july juli",
      "aug august", "sep sept september", "oct october oktober", "nov november", "dec december desember"]) for m in names.split()}
@@ -61,8 +62,11 @@ def parse(h, now):
 
 
 def fetch_all(now):
-    entries = parse(get(PAGE), now)
+    page = get(PAGE)
+    entries = parse(page, now)
     if not entries:
+        if NONE_ON in page:  # a season's break, said on the page: nothing on, and nothing wrong
+            return []
         raise RuntimeError("no screenings found on the Sommerro page; has its layout changed?")
     packages, films = {}, {}
     for e in entries:
