@@ -390,36 +390,6 @@
 ]
 }
 },
-"cl-charlie-superperro": {
-"imdb": "tt29612071",
-"imdbAll": [
-"tt29612071"
-],
-"lb": "charlie-the-wonderdog",
-"rt": "m/charlie_the_wonderdog",
-"mc": "movie/charlie-the-wonderdog",
-"en": "Charlie the Wonderdog",
-"v": 4,
-"checked": "2026-12-28",
-"tmdbChecked": "2026-12-28",
-"tv": 3,
-"tmdb": 1276521,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 1276521,
-"year": "2025",
-"directors": [
-"Shea Wageman"
-]
-}
-},
-"cl-concierto-fin-ano-26-27": {
-"v": 4,
-"checked": "2026-12-28",
-"tmdbChecked": "2026-12-29",
-"tv": 4
-},
 "cl-corsaire-26-27": {
 "v": 4,
 "checked": "2026-12-30",
@@ -2076,30 +2046,6 @@
 "year": "2022",
 "directors": [
 "Christian Lo"
-]
-}
-},
-"cm-mio-min-mio": {
-"imdb": "tt0093543",
-"imdbAll": [
-"tt0093543"
-],
-"lb": "mio-in-the-land-of-faraway",
-"rt": "m/mio_in_the_land_of_faraway",
-"mc": null,
-"en": "Mio in the Land of Faraway",
-"v": 4,
-"checked": "2026-12-29",
-"tmdbChecked": "2026-12-29",
-"tv": 4,
-"tmdb": 14499,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 14499,
-"year": "1987",
-"directors": [
-"Vladimir Grammatikov"
 ]
 }
 },
