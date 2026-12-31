@@ -66,6 +66,7 @@ jobs:
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
           EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
+          REVIER_COOKIE: ${{ secrets.REVIER_COOKIE }}
           # Films and showings are written to Supabase (scraper/filmids.py); if that fails the run carries on.
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
