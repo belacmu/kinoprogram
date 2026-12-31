@@ -39,7 +39,7 @@ def test_from_tmdb_and_store():
     f = {"meta": {"en": "Klara", "blurb": "old", "director": "From the listing", "poster": "https://cinema/x.jpg"}}
     details.store(f, got, TODAY)
     assert f["meta"] == {"en": "Klara", "blurb": "A robot.", "director": "From the listing", "poster": "https://cinema/x.jpg",
-                         "tmdbPoster": P + "/k.jpg", "lang": "en", "runtime": 101, "released": "", "tmdbAt": TODAY}, f["meta"]
+                         "tmdbPoster": P + "/k.jpg", "lang": "en", "runtime": 101, "released": "", "tmdbGenres": [], "genres": [], "tmdbAt": TODAY}, f["meta"]
     g = {"meta": {}}
     details.store(g, got, TODAY)
     assert g["meta"]["poster"] == P + "/k.jpg"   # no poster at all: TMDB's
