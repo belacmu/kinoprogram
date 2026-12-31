@@ -208,6 +208,8 @@ def apply(reg, films):
         if not ext or not (ext.get("tmdb") or film.get("tmdb")):
             f["blurb"] = ""
             continue
+        if not f.get("year"):  # a listing without one (the Decade filter needs it)
+            f["year"] = (card.get("released") or "")[:4]
         f["blurb"] = card.get("blurb") or ""
         if card.get("lang") and not ext.get("lang") and src.startswith(LANG_PREFIXES):
             ext["lang"] = card["lang"]

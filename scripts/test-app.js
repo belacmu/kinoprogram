@@ -444,6 +444,14 @@ async function site() {
     const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
     check(need[0] === "* with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
     await shot("7-cheap.png");
+    const dec = await page.evaluate(() => {
+      const years = () => buildRows().map((r) => decadeOf(r.f));
+      state.cheap = false; const before = years().length; setDecades(["older"]); render();
+      const old = years(), chip = document.querySelector('.achip[data-chip="decades"]')?.textContent.trim();
+      removeChip("decades"); const after = years().length; state.cheap = true; render();
+      return [before, old.length, old.every((d) => d === "older"), chip, after];
+    });
+    check(dec[1] < dec[0] && dec[2] && dec[3]?.startsWith("Before 1970") && dec[4] === dec[0], `the Decade filter lists only that decade's films and its chip removes it (${JSON.stringify(dec)})`);
     const club = await page.evaluate(() => { const s = { tags: [], price: 0, club: true }; return [priceNeeds(s), priceHowHtml({ ...s, price: 60 }).includes("Film club members only"), isCheap({ ...s, price: 140 })]; });
     check(club[0] === "film club membership" && club[1] && club[2], `a film club showing says it takes a membership, free or not (${JSON.stringify(club)})`);
     await page.keyboard.press("Escape");
