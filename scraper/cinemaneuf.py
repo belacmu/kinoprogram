@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from sources import film, get  # noqa: E402
 
 SITE = "https://cinemaneuf.apps.neuf.no"
-TICKETS = "https://cinemaneuf.ticketco.events/no/en"
+TICKETS = "https://billetto.no/users/det-norske-studentersamfund--acc690cc-2384-487f-8a5a-6d703bbca946"  # who runs Cinema Neuf
 CINEMA = "Cinema Neuf"
 PRICE = 60  # the ticket for non-students (cinemaneuf.apps.neuf.no/html/info/info.html), membership on top
 STATUS_COLUMN = "Status  / kommentar"
