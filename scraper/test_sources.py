@@ -85,6 +85,8 @@ def test_film_clubs():
         cinemaneuf.get, filmrullklubb.get = real
     assert [(f["title"], f["shows"][0]["tags"], f["shows"][0]["entry"]) for f in neuf] == [("Mahler", ["35mm"], 60)], neuf
     assert build.film_id(neuf[0]["links"][0]["url"]) == "nf-mahler-1974"
+    assert cinemaneuf.name("Cat City (Macskafogó)", "1986") == ("Cat City", "1986", "Macskafogó")
+    assert cinemaneuf.name("Suspiria (1977)", "") == ("Suspiria", "1977", "")
     assert [(f["title"], f["year"], f["shows"][0]["t"]) for f in club] == [("Bus Stop", "1956", "2027-01-13T19:00")], club
     shows = neuf[0]["shows"] + club[0]["shows"]
     prices.mark(shows, {}, None, [])
