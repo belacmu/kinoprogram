@@ -3009,13 +3009,19 @@ async function loadRegion(key) {
   try { const u = await fetch("updates.json", { cache: "no-cache" }); state.updates = u.ok ? await u.json() : []; } catch { state.updates = []; }  // optional: a missing file is no updates
   const g = state.data.generated;
   $("sub").textContent = `${state.data.location} · ${state.data.sources || "Filmweb + Cinemateket"} · updated ${dayLabel(g, { short: true })} ${hhmm(g)}`;
-  $("foot").innerHTML = reg.key === "costadelsol"
-    ? `Showtimes from <a href="https://www.carteleracines.es" target="_blank" rel="noopener">CarteleraCines.es</a>, which collects them from the cinemas' ticketing systems, and for mk2 Miramar straight from <a href="https://www.mk2cines.es/miramar-fuengirola/es/miramar-fuengirola/vose" target="_blank" rel="noopener">mk2's own website</a>, refreshed twice a day and covering about two weeks ahead. Some ticket links may pay CarteleraCines a commission; the price doesn't change. Times are Spanish time. Showings in the original language are marked "Original language" (with Spanish subtitles). Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : reg.key === "winnipeg"
-    ? `Data from <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a>, <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a> and the <a href="https://davebarbercinematheque.com" target="_blank" rel="noopener">Dave Barber Cinematheque</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : reg.key === "oslo"
-    ? `Data from <a href="https://www.filmweb.no" target="_blank" rel="noopener">Filmweb</a>, <a href="https://www.cinemateket.no" target="_blank" rel="noopener">Cinemateket</a>, <a href="https://filmklubb.revier.no" target="_blank" rel="noopener">Revier Film Club</a>, <a href="https://deichman.hoopla.no" target="_blank" rel="noopener">Deichman Bjørvika</a> (Hoopla), <a href="https://www.sommerrohouse.com/kultur/filmopplevelser/" target="_blank" rel="noopener">Sommerro</a>, <a href="https://cinemaneuf.apps.neuf.no" target="_blank" rel="noopener">Cinema Neuf</a> and <a href="https://www.oslofilmrullklubb.no" target="_blank" rel="noopener">Oslo Filmrullklubb</a>, refreshed several times a day. Tickets are bought on the cinemas' own sites; Revier's and Deichman's screenings are free but need a reserved seat, and Sommerro's are prepaid dinner + film packages. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : `Data from <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a>, <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a> and the <a href="https://evanstheatre.ca" target="_blank" rel="noopener">Evans Theatre</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Small theatres sell tickets at the door. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`;
+  // Where the listings come from, and the notice TMDB requires; anything about tickets belongs with the showings.
+  const src = (url, name) => `<a href="${url}" target="_blank" rel="noopener">${name}</a>`;
+  const SOURCES = {
+    oslo: [src("https://www.filmweb.no", "Filmweb"), src("https://www.cinemateket.no", "Cinemateket"), src("https://filmklubb.revier.no", "Revier Film Club"),
+      src("https://deichman.hoopla.no", "Deichman Bjørvika"), src("https://www.sommerrohouse.com/kultur/filmopplevelser/", "Sommerro"),
+      src("https://cinemaneuf.apps.neuf.no", "Cinema Neuf"), src("https://www.oslofilmrullklubb.no", "Oslo Filmrullklubb")],
+    winnipeg: [src("https://moviescout.ca", "MovieScout"), src("https://www.cinemaclock.com", "CinemaClock"), src("https://davebarbercinematheque.com", "Dave Barber Cinematheque")],
+    costadelsol: [src("https://www.carteleracines.es", "CarteleraCines.es"), src("https://www.mk2cines.es/miramar-fuengirola/es/miramar-fuengirola/vose", "mk2")],
+    westman: [src("https://www.cinemaclock.com", "CinemaClock"), src("https://moviescout.ca", "MovieScout"), src("https://evanstheatre.ca", "Evans Theatre")],
+  };
+  $("foot").innerHTML = `Listings from ${nameList(SOURCES[reg.key] || SOURCES.westman)}.`
+    + (reg.key === "costadelsol" ? " Some ticket links may pay CarteleraCines a commission." : "")
+    + " This product uses the TMDB API but is not endorsed or certified by TMDB.";
   document.title = `Cinecrab · ${reg.name}`;
   if (!state.routed) state.page = /^#(feed|new)$/.test(location.hash) ? "feed" : "films";  // which page we open on (Films unless asked for the feed), before anything is drawn
   render();
