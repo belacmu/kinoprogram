@@ -20,20 +20,19 @@ jobs:
               req = urllib.request.Request(url, headers={"Api-Keypair": key, "User-Agent": "cinecrab", "Accept": "application/json"})
               with urllib.request.urlopen(req, timeout=30) as r:
                   return json.load(r)
-          for host in ("billetto.no", "billetto.dk"):
-              for q in ("organizer_id=6415599&limit=100", "limit=5"):
-                  try:
-                      d = get(f"https://{host}/api/v3/public/events?{q}")
-                  except urllib.error.HTTPError as e:
-                      say(f"{host} {q}: HTTP {e.code}"); continue
-                  except Exception as e:
-                      say(f"{host} {q}: {type(e).__name__}"); continue
-                  ev = d.get("data", [])
-                  say(f"{host} {q}: {len(ev)} events, has_more {d.get('has_more')}, fields {sorted(d)}")
-                  for x in ev[:40]:
-                      say(json.dumps([x.get("startdate"), x.get("title"), (x.get("organizer") or {}), x.get("state"), x.get("availability"), x.get("minimum_price"), (x.get("url") or "").split("?")[0]], ensure_ascii=False))
-                  if ev and q.startswith("organizer"):
-                      return_ = True
-                      say("sample: " + json.dumps({k: v for k, v in ev[0].items() if k not in ("description", "headliners")}, ensure_ascii=False))
-                      raise SystemExit(0)
+          base = "https://billetto.no/api/v3/public/events?"
+          for q in ("postal_code=0369", "subregion=Oslo&type=screening", "type=screening", "subregion=Oslo&category=film_media"):
+              found, url, pages = [], base + q + "&limit=100", 0
+              try:
+                  while url and pages < 15:
+                      d = get(url); pages += 1
+                      found += d.get("data", [])
+                      url = d.get("url") if d.get("has_more") else None
+                      if url and not url.startswith("http"): url = "https://billetto.no" + url
+              except urllib.error.HTTPError as e:
+                  say(f"{q}: HTTP {e.code} after {pages} pages")
+              except Exception as e:
+                  say(f"{q}: {type(e).__name__} {e} after {pages} pages")
+              neuf = {x["id"]: x for x in found if "neuf" in x.get("title", "").lower() or (x.get("organiser") or {}).get("id") == 6415599}
+              say(f"{q}: {len(found)} events ({len({x['id'] for x in found})} distinct), {pages} pages, total {d.get('total')}, next {str(d.get('url'))[:160] if d.get('has_more') else None}; neuf: " + json.dumps([[x["startdate"][:10], x["title"]] for x in neuf.values()], ensure_ascii=False))
           PY
