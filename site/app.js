@@ -2047,7 +2047,7 @@ function activeChips() {
 function renderActiveChips() {
   const chips = activeChips(), el = $("activeChips"), btn = $("filtersBtn");
   el.hidden = !chips.length;
-  // The chips sit on their own row, to the right of the Filters button, which never moves. "Clear all" stays at the end of the line.
+  // The chips follow the Filters button, which never moves, and wrap onto further lines; "Clear all" comes after the last one.
   const list = $("chipList");
   list.querySelectorAll(".achip").forEach((n) => n.remove());
   list.insertAdjacentHTML("beforeend", chips.map(([k, l]) => `<button type="button" class="achip" data-chip="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join(""));
@@ -2063,7 +2063,8 @@ function layoutControls() {
   const c = $("controls"), width = c.clientWidth, chips = !$("activeChips").hidden;
   if (!width) return;
   const btn = $("filtersBtn").offsetWidth, SWITCH = 370, BAR = 200, GAP = 8;
-  const filters = btn + (chips ? GAP + $("chipList").scrollWidth + ($("chipsClear").hidden ? 0 : GAP + $("chipsClear").offsetWidth) : 0);
+  // how wide the button and chips would be on one line (they wrap when given less)
+  const filters = btn + (chips ? [...$("chipList").children, $("chipsClear")].reduce((w, el) => w + (el.offsetWidth ? GAP + el.offsetWidth : 0), 0) : 0);
   let mode = "";
   if (wideControls.matches && width >= SWITCH + GAP + BAR) mode = chips ? "tools-top" : btn + GAP + SWITCH + GAP + BAR <= width ? "all-top" : "";
   else if (chips && filters + GAP + BAR > width) mode = "tools-top";
@@ -2133,6 +2134,37 @@ $("filtersBtn").addEventListener("click", () => {
 });
 $("filtersDone").addEventListener("click", () => { setFiltersOpen(false); $("filtersBtn").focus(); });
 $("scrim").addEventListener("click", () => setFiltersOpen(false));
+// The bottom sheet can also be dragged down to close: by its handle or heading, or by its contents once they are at the top.
+(() => {
+  const sheet = $("filters"), body = $("filtersBody");
+  let start = null;  // {x, y, t, dragging} from touchstart
+  const end = (e) => {
+    if (!start) return;
+    const { y, t, dragging } = start, dy = e.changedTouches[0].clientY - y;
+    start = null;
+    if (!dragging) return;
+    sheet.style.transition = ""; sheet.style.transform = "";  // the stylesheet takes it from where the finger left it
+    if (e.type === "touchend" && (dy > 100 || (dy > 30 && dy / (e.timeStamp - t) > 0.5))) setFiltersOpen(false);  // far, or a flick
+  };
+  sheet.addEventListener("touchstart", (e) => {
+    const p = e.touches[0];
+    start = !wideScreen.matches && e.touches.length === 1 && (!body.contains(e.target) || body.scrollTop <= 0)
+      && !e.target.closest("button") ? { x: p.clientX, y: p.clientY, t: e.timeStamp, dragging: false } : null;
+  }, { passive: true });
+  sheet.addEventListener("touchmove", (e) => {
+    if (!start) return;
+    const p = e.touches[0], dy = p.clientY - start.y;
+    if (!start.dragging) {
+      if (Math.abs(dy) < 6 && Math.abs(p.clientX - start.x) < 6) return;
+      if (dy <= Math.abs(p.clientX - start.x)) { start = null; return; }  // upwards or sideways: an ordinary scroll
+      start.dragging = true; sheet.style.transition = "none";
+    }
+    e.preventDefault();
+    sheet.style.transform = `translateY(${Math.max(0, dy)}px)`;
+  }, { passive: false });
+  sheet.addEventListener("touchend", end);
+  sheet.addEventListener("touchcancel", end);
+})();
 $("filtersShow").addEventListener("click", () => { setFiltersOpen(false); window.scrollTo({ top: 0 }); });
 
 // Search: always a field in the bar. Escape or the × button clears it.

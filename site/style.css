@@ -713,19 +713,16 @@ dialog { overscroll-behavior: contain; }
 .hiddenkinds .linkbtn { padding: 0; font-size: inherit; }
 .foot-links { margin-top: 8px; }
 .foot-links .linkbtn { padding: 4px 0; text-decoration: none; }
-/* The filters in force: one line under the toolbar, to the right of the Filters button. The chips scroll sideways (fading at the
-   edge; they wrap on desktop); "Clear all" stays pinned at the end of the line. */
-.controls .activechips { display: flex; flex-wrap: nowrap; min-width: 0; align-items: center; gap: 8px; padding: 0; }
-.activechips[hidden] { display: none; }
-.chiplist { flex: 0 1 auto; min-width: 0; display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none;
-  mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); padding-right: 14px; margin-right: -6px; }
-.chiplist::-webkit-scrollbar { display: none; }
-.chiplist > * { flex: none; white-space: nowrap; }
+/* The filters in force: after the Filters button, wrapping onto as many lines as they need, "Clear all" after the last. The
+   button, the chips and "Clear all" are laid out as one row of items, so the chips also use the room under the button. */
+.controls .activechips { display: contents; }
+.controls .activechips[hidden] { display: none; }
+.chiplist { display: contents; }
+.achip { white-space: nowrap; max-width: 100%; }
 #chipsClear { flex: none; padding: 4px 2px; white-space: nowrap; }
 #chipsClear[hidden] { display: none; }
 .achip { background: transparent; border-color: var(--line); }
 .achip:hover { border-color: var(--ink); }
-@media (min-width: 1000px) { .controls .activechips { flex-wrap: wrap; } .chiplist { flex-wrap: wrap; overflow: visible; mask-image: none; padding-right: 0; margin-right: 0; } }
 .radio small { display: block; color: var(--muted); font-size: 12px; line-height: 1.3; }
 .radio { align-items: flex-start; }
 .radio input { margin-top: 1px; }
@@ -887,10 +884,9 @@ body.page-feed .layout { grid-template-columns: minmax(0, 1fr); }
    first on the left and never alone on a line unless chips are with it. */
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 8px; }
 .controls > .switchrow { flex: 1 1 100%; min-width: 0; }
-.controls > .filterrow { flex: 0 1 auto; display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+.controls > .filterrow { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; min-width: 0; max-width: 100%; }
 .controls > .bar { flex: 1 1 200px; min-width: 0; flex-wrap: nowrap; }
 .filterrow > #filtersBtn { flex: none; }
-.filterrow > .activechips { flex: 1 1 auto; min-width: 0; }
 .controls.tools-top > .bar { order: 1; }
 .controls.tools-top > .filterrow { order: 2; flex: 1 1 100%; }
 .controls.all-top > .filterrow { order: 0; }

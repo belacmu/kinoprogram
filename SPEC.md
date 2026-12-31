@@ -196,7 +196,7 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
 - **Controls layout (one set of rules, every width)**: the All films / Watchlist / Friends switch has the first line.
   Search (placeholder "Search") and **Date** (always showing its name, to the right of search; the search field is
   what gives way) want the next line, with the **Filters** button (always first, on the left) and the filters in force
-  (chips, "Clear all" at the end; they scroll sideways when many): [Filters] [chips] [search] [Date]. When the chips
+  (chips, "Clear all" after the last; when they don't fit on one line they wrap onto more): [Filters] [chips] [search] [Date]. When the chips
   leave under 200px for search and Date there, those two move up beside the switch (on phones, onto a line of their
   own under it), and Filters and the chips stay together on the last line, directly above the films. The Filters
   button is never alone on a line unless chips are with it. Typing in search on a phone gives it the whole row.
@@ -228,7 +228,7 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
   Talks & events are opt-in; searching still finds every type); picking a specific cinema switches
   Tickets to "On sale", and going back to all cinemas switches it back to "All". Tickets
   (All / On sale / Not on sale yet) narrows the grid.
-- Filters live in a sidebar (a slide-in panel on narrow screens, with Reset and "Show N films" pinned
+- Filters live in a sidebar (a bottom sheet on narrow screens, closed by its backdrop, its button or by dragging it down, with Reset and "Show N films" pinned
   at the bottom): Order within sections (by date / best rated first / fewest showings first), Tickets,
   Types, Cinemas (two columns), and Oslo's language options.
 - Films without tickets on sale have dimmed posters and a "Not on sale yet" tag.
@@ -266,11 +266,9 @@ The point is to make cheaper alternatives easy to spot, not to compare every pri
 - **Filters** panel: Sort films by (one choice), Tickets (one choice), Spoken language (one choice, where the region has
   dubbing: any / original language only, plus English or Norwegian audio in Costa del Sol) and Subtitles (Oslo:
   any / English subtitles). The two are separate and can be combined and Cinemas (several; busiest first, with "Show more" once there are many; picked ones always show).
-  The filters in force show as one line of removable chips under the toolbar, with "Clear all". While any are on,
-  the Filters button moves from the search bar to the start of that line (one row with its chips); with none it is
-  back in the bar. Several cinemas make one chip ("5 cinemas"). The Filters button scrolls with the chips (sideways on phones and tablets; they wrap on
-  desktop), while "Clear all" stays pinned at the end of the line, where the panel is always
-  open and there is no button. Picking a cinema also sets
+  The filters in force show as removable chips under the toolbar, with "Clear all". While any are on,
+  the Filters button moves from the search bar to the start of that line (its chips after it, wrapping onto more lines); with none it is
+  back in the bar. Several cinemas make one chip ("5 cinemas"). Picking a cinema also sets
   Tickets to "On sale" (the cinema counts are showings on sale), and clearing the cinemas resets it.
 - Norwegian-dub and English-subtitle filters are Oslo-only (hidden in Westman, ignored in its email).
 - Oslo Coming soon drops films that premiere within 14 days but only have showings elsewhere in
