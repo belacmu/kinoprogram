@@ -315,18 +315,6 @@
 "price": 180,
 "at": "2026-12-30"
 },
-"https://checkout.ebillett.no/287/events/63390/purchase?kanal=dxf": {
-"price": 175,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63401/purchase?kanal=dxf": {
-"price": 175,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63405/purchase?kanal=dxf": {
-"price": 175,
-"at": "2026-12-30"
-},
 "https://checkout.ebillett.no/287/events/63406/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
@@ -1213,10 +1201,6 @@
 },
 "https://www.cinemateket.no/billetter?show=322778": {
 "price": 100,
-"at": "2026-12-30"
-},
-"https://www.cinemateket.no/billetter?show=322858": {
-"price": 110,
 "at": "2026-12-30"
 },
 "https://www.cinemateket.no/billetter?show=322863": {
