@@ -44,6 +44,8 @@ const hhmm = (t) => t.slice(11, 16);
 // One grid of films grouped by when they play; what went on sale or was announced lately is in "What's new".
 const TIX = [["all", "All"], ["on", "On sale"], ["off", "Not on sale yet"]];
 const DECADES = [["2020", "2020s"], ["2010", "2010s"], ["2000", "2000s"], ["1990", "1990s"], ["1980", "1980s"], ["1970", "1970s"], ["older", "Before 1970"]];
+// Genres are TMDB's (scraper/details.py), so they read the same everywhere.
+const hasGenre = (f, picked) => (f.genres || []).some((g) => picked.includes(g));
 const decadeOf = (f) => (!f.year ? "" : +f.year < 1970 ? "older" : String(f.year - (f.year % 10)));  // "" when the year isn't known
 // Order of films inside each section.
 const WITHIN = [["rating", "Best rated first"], ["date", "By date"], ["fewest", "Fewest showings first"]];
@@ -64,6 +66,7 @@ const state = {
   data: null,
   region: REGIONS.some((r) => r.key === urlRegion) ? urlRegion : local.get("region", "oslo"),
   tix: local.get("tix", "all"),
+  genres: local.get("genres", []),    // genres picked (kept on this device): a film with any of them; none = all
   decades: local.get("decades", []),  // release decades picked (kept on this device); none = all
   within: local.get("within2", "rating"),
   onlyWatch: false,
@@ -310,6 +313,7 @@ function buildRows() {
   for (const f of state.data.films) {
     // A picked day hides everything before it: only showings from that day on count.
     if (state.decades.length && !state.decades.includes(decadeOf(f))) continue;  // a film of unknown year is in none
+    if (state.genres.length && !hasGenre(f, state.genres)) continue;
     const m = filmShows(f, now, later ? chosen + "T00:00" : now, q);
     if (!m) continue;
     const row = { f, shows: m.shows, onSale: m.onSale, hidden: isHidden(f), watched: isWatched(f), start: startDay(f, m.all) };
@@ -349,6 +353,7 @@ function activeFilters() {
     + (state.region === "oslo" && state.prefs.englishSubs ? 1 : 0)
     + (cheapOnly() ? 1 : 0)
     + (state.decades.length ? 1 : 0)
+    + (state.genres.length ? 1 : 0)
     + (state.region === "costadelsol" && state.prefs.audioEnNo ? 1 : 0)
     + (state.onlyFriends && state.friendSel.length ? 1 : 0);
 }
@@ -463,8 +468,13 @@ function renderFilters() {
   const subsOptions = [["any", "Any", ""], ["subs", "English subtitles", "Only showings with English subtitles"]];
   const radioD = (attrs, checked, label, desc) => `<label class="radio"><input type="radio" ${attrs}${checked ? " checked" : ""}><span>${label}${desc ? `<small>${desc}</small>` : ""}</span></label>`;
   // Decades with something on (and any picked), counted over the kinds of film that are listed.
-  const decadeCounts = {};
-  for (const f of state.data?.films || []) if (!(state.prefs.hideKinds || []).includes(f.kind || "film") && f.shows.some((s) => s.t >= now)) decadeCounts[decadeOf(f)] = (decadeCounts[decadeOf(f)] || 0) + 1;
+  const decadeCounts = {}, genreCounts = {};
+  for (const f of state.data?.films || []) {
+    if ((state.prefs.hideKinds || []).includes(f.kind || "film") || !f.shows.some((s) => s.t >= now)) continue;
+    decadeCounts[decadeOf(f)] = (decadeCounts[decadeOf(f)] || 0) + 1;
+    for (const g of f.genres || []) genreCounts[g] = (genreCounts[g] || 0) + 1;
+  }
+  const genres = [...new Set([...Object.keys(genreCounts), ...state.genres])].sort((a, b) => (genreCounts[b] || 0) - (genreCounts[a] || 0) || a.localeCompare(b));
   const decades = DECADES.filter(([v]) => decadeCounts[v] || state.decades.includes(v));
   const focused = document.activeElement?.closest?.("#filtersBody") ? document.activeElement.dataset.f + "|" + (document.activeElement.value || "") : "";
   $("filtersBody").innerHTML = `
@@ -489,6 +499,10 @@ function renderFilters() {
     </fieldset>
     <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Subtitles</legend>
       ${subsOptions.map(([v, l, d]) => radioD(`name="subs" data-f="subs" value="${v}"`, (state.prefs.englishSubs ? "subs" : "any") === v, l, d)).join("")}
+    </fieldset>
+    <fieldset class="fg"${genres.length ? "" : " hidden"}><legend>Genre <span class="hint">${state.genres.length ? `${state.genres.length} chosen` : "All"}</span></legend>
+      <div class="chips">${genres.map((g) => ck(`data-f="genre" value="${esc(g)}"`, state.genres.includes(g), esc(g), genreCounts[g] || 0)).join("")}</div>
+      ${state.genres.length ? `<div class="fgrow"><button class="linkbtn" data-f="genres-clear">Clear selection</button></div>` : ""}
     </fieldset>
     <fieldset class="fg"${decades.length ? "" : " hidden"}><legend>Decade <span class="hint">${state.decades.length ? `${state.decades.length} chosen` : "All"}</span></legend>
       <div class="chips">${decades.map(([v, l]) => ck(`data-f="decade" value="${v}"`, state.decades.includes(v), l, decadeCounts[v] || 0)).join("")}</div>
@@ -1971,6 +1985,7 @@ document.addEventListener("click", (e) => {
   if (t.dataset.chip) { removeChip(t.dataset.chip); return; }
   if (t.hasAttribute("data-open-prefs")) { openPrefs(); return; }
   if (t.dataset.f === "friends-clear") { state.friendSel = []; render(); return; }
+  if (t.dataset.f === "genres-clear") { setGenres([]); render(); return; }
   if (t.dataset.f === "decades-clear") { setDecades([]); render(); return; }
   if (t.dataset.f === "cinemas-clear") {
     setCinemas(state.prefs.cinemas.filter((c) => !state.data.cinemas.includes(c)));
@@ -2039,10 +2054,11 @@ function setCinemas(next) {
 }
 
 function setDecades(list) { state.decades = list; local.set("decades", list); }
+function setGenres(list) { state.genres = list; local.set("genres", list); }
 function resetFilters() {
   state.tix = "all"; state.friendSel = [];
   state.cheap = false; local.set("cheap", false);
-  setDecades([]);
+  setDecades([]); setGenres([]);
   state.prefs.hideDubbed = false; state.prefs.englishSubs = false; state.prefs.audioEnNo = false;
   state.prefs.cinemas = state.prefs.cinemas.filter((c) => !state.data.cinemas.includes(c));
   local.set("tix", "all"); savePrefs(); render();
@@ -2055,6 +2071,7 @@ function activeChips() {
   if (state.region === "oslo" && state.prefs.englishSubs) chips.push(["en", "English subtitles"]);
   if (cheapOnly()) chips.push(["cheap", "Cheap"]);
   if (state.region === "costadelsol" && state.prefs.audioEnNo) chips.push(["audio", "English or Norwegian audio"]);
+  if (state.genres.length) chips.push(["genres", state.genres.length === 1 ? state.genres[0] : `${state.genres.length} genres`]);
   if (state.decades.length === 1) chips.push(["decades", DECADES.find(([v]) => v === state.decades[0])?.[1] || state.decades[0]]);
   else if (state.decades.length > 1) chips.push(["decades", `${state.decades.length} decades`]);
   const mine = myCinemas();  // several cinemas are one chip, to keep the line short (the panel lists them)
@@ -2097,6 +2114,7 @@ function removeChip(k) {
   else if (k === "dub") state.prefs.hideDubbed = false;
   else if (k === "en") state.prefs.englishSubs = false;
   else if (k === "decades") setDecades([]);
+  else if (k === "genres") setGenres([]);
   else if (k === "cheap") { state.cheap = false; local.set("cheap", false); }
   else if (k === "audio") state.prefs.audioEnNo = false;
   else if (k === "cinemas") setCinemas(state.prefs.cinemas.filter((x) => !state.data.cinemas.includes(x)));  // this region's cinemas
@@ -2123,6 +2141,7 @@ $("filtersBody").addEventListener("change", (e) => {
   if (f === "within") { state.within = el.value; local.set("within2", state.within); render(); return; }
   if (f === "tix") { state.tix = el.value; local.set("tix", state.tix); }
   else if (f === "price") { state.cheap = el.value === "cheap"; local.set("cheap", state.cheap); }
+  else if (f === "genre") setGenres(el.checked ? [...new Set([...state.genres, el.value])] : state.genres.filter((x) => x !== el.value));
   else if (f === "decade") setDecades(el.checked ? [...new Set([...state.decades, el.value])] : state.decades.filter((x) => x !== el.value));
   else if (f === "friend") state.friendSel = el.checked ? [...new Set([...state.friendSel, el.value])] : state.friendSel.filter((x) => x !== el.value);
   else if (f === "cinema") {
@@ -2131,7 +2150,7 @@ $("filtersBody").addEventListener("change", (e) => {
   } else if (f === "spoken") {
     state.prefs.hideDubbed = el.value === "original"; state.prefs.audioEnNo = el.value === "audio";
   } else if (f === "subs") state.prefs.englishSubs = el.value === "subs";
-  if (f !== "tix" && f !== "friend" && f !== "price" && f !== "decade") savePrefs();
+  if (f !== "tix" && f !== "friend" && f !== "price" && f !== "decade" && f !== "genre") savePrefs();
   render();
 });
 const setFiltersOpen = (open) => {

@@ -48,7 +48,8 @@ def from_tmdb(d, titles):
             "tmdbPoster": POSTER + d["poster_path"] if d.get("poster_path") else "",
             "blurb": (d.get("overview") or "").strip()[:BLURB_MAX], "runtime": d.get("runtime") or 0,
             "director": ", ".join(directors[:2]), "lang": d.get("original_language") or "",
-            "released": d.get("release_date") or ""}  # first release anywhere
+            "released": d.get("release_date") or "",  # first release anywhere
+            "genres": [g["name"] for g in d.get("genres") or [] if g.get("name")]}
 
 
 def store(film, got, today):
@@ -64,6 +65,9 @@ def store(film, got, today):
     if not m.get("poster") and got.get("tmdbPoster"):
         m["poster"] = got["tmdbPoster"]
     m["released"] = got.get("released") or ""
+    # Genres are TMDB's alone (cinemas each use their own words, in their own language); "genres" is what a card shows.
+    m["tmdbGenres"] = got.get("genres") or []
+    m["genres"] = m["tmdbGenres"][:3]
     m["tmdbAt"] = today
     film["meta"] = m
 
@@ -157,9 +161,9 @@ def update(reg, listed, legacy, countries, now=None, first=()):
                 if e.code not in (400, 404):
                     raise
         todo = due(reg, listed, watch_states, now, first=set(first))
-        # Once: listed films whose cards were filled before the first release date was kept (scripts/write-ratings-wanted.py).
+        # Once: listed films whose cards were filled before the first release date and TMDB's genres were kept.
         todo += [i for i in sorted(listed) if i not in todo and (reg.films.get(i) or {}).get("tmdb")
-                 and "released" not in (reg.films[i].get("meta") or {"released": ""}) and not reg.films[i].get("merged")][:BUDGET - len(todo)]
+                 and not {"released", "tmdbGenres"} <= set(reg.films[i].get("meta") or {}) and not reg.films[i].get("merged")][:BUDGET - len(todo)]
         fetched = found = 0
         for fid in todo:
             f = reg.films[fid]
@@ -205,7 +209,9 @@ def apply(reg, films):
         ext = f.get("ext") or {}
         film = reg.films.get(reg.canon(f.get("id") or "")) or {}
         card = film.get("meta") or {}
-        if not ext or not (ext.get("tmdb") or film.get("tmdb")):
+        matched = bool(ext) and bool(ext.get("tmdb") or film.get("tmdb"))
+        f["genres"] = list(card.get("tmdbGenres") or []) if matched else []  # TMDB's only, never the listing's
+        if not matched:
             f["blurb"] = ""
             continue
         if not f.get("year"):  # a listing without one (the Decade filter needs it)

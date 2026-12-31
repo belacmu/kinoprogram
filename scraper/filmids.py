@@ -92,7 +92,7 @@ class Registry:
         self.new_aliases[alias] = (fid, self.kinds[alias])
 
     # What a listing put on a card: dropped when it turns out to have been another film's, to be filled in again.
-    FROM_LISTING = ("director", "runtime", "poster", "countries", "genres", "blurb", "last", "tmdbAt")
+    FROM_LISTING = ("director", "runtime", "poster", "countries", "genres", "tmdbGenres", "blurb", "last", "tmdbAt")
 
     def forget(self, fid):
         meta = self.films[fid].get("meta") or {}

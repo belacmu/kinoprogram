@@ -33,7 +33,8 @@ def registry(films):
 def test_from_tmdb_and_store():
     got = details.from_tmdb(TMDB, ["Klara og solen"])
     assert got == {"en": "Klara and the Sun", "tmdbPoster": P + "/k.jpg", "blurb": "A robot.", "runtime": 101, "director": "Kogonada",
-                   "lang": "en", "released": ""}, got
+                   "lang": "en", "released": "", "genres": []}, got
+    assert details.from_tmdb({**TMDB, "genres": [{"id": 878, "name": "Science Fiction"}]}, [])["genres"] == ["Science Fiction"]
     # TMDB's description, poster and language replace; the English title, running time and director only fill gaps.
     f = {"meta": {"en": "Klara", "blurb": "old", "director": "From the listing", "poster": "https://cinema/x.jpg"}}
     details.store(f, got, TODAY)
@@ -121,6 +122,14 @@ def test_update_without_tmdb_still_migrates():
 
 def film(listing, fid, poster="", tmdb=1):
     return {"id": fid, "listing": listing, "poster": poster, "ext": {"tmdb": tmdb} if tmdb else {}, "blurb": "?"}
+
+
+def test_genres_are_tmdbs():
+    reg = registry({"f": {"tmdb": 1, "meta": {"tmdbGenres": ["Drama"]}}, "g": {"meta": {}}})
+    films = [{"id": "f", "ext": {"tmdb": 1}, "genres": ["Barnefilm"], "year": "", "poster": "", "blurb": ""},
+             {"id": "g", "genres": ["Drama", "Norsk"], "year": "", "poster": "", "blurb": ""}]
+    details.apply(reg, films)
+    assert [f["genres"] for f in films] == [["Drama"], []], films
 
 
 def test_apply_like_before():

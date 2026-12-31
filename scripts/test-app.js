@@ -444,6 +444,15 @@ async function site() {
     const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
     check(need[0] === "* with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
     await shot("7-cheap.png");
+    const gen = await page.evaluate(() => {
+      state.cheap = false; for (const f of state.data.films) f.genres = [];
+      const two = buildRows().slice(0, 2).map((r) => r.f); two[0].genres = ["Drama"]; two[1].genres = ["Comedy", "Horror"];
+      setGenres(["Drama", "Horror"]); render();
+      const got = buildRows().length, chip = document.querySelector('.achip[data-chip="genres"]')?.textContent.trim();
+      removeChip("genres"); const all = buildRows().length; state.cheap = true; render();
+      return [got, chip, all > 2];
+    });
+    check(gen[0] === 2 && gen[1]?.startsWith("2 genres") && gen[2], `the Genre filter lists films with any picked genre (${JSON.stringify(gen)})`);
     const dec = await page.evaluate(() => {
       const years = () => buildRows().map((r) => decadeOf(r.f));
       state.cheap = false; const before = years().length; setDecades(["older"]); render();
