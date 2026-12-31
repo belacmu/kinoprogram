@@ -1,0 +1,39 @@
+name: Billetto probe (temporary)
+on:
+  push:
+    branches: [claude/gracious-babbage-acqonk]
+    paths: [.github/workflows/billetto-probe.yml]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          BILLETTO_KEY: ${{ secrets.BILLETTO_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          key = os.environ.get("BILLETTO_KEY", "").strip()
+          def say(m): print("::notice::" + m.replace("\n", " ")[:3000])
+          say(f"key set: {bool(key)}; has colon: {':' in key}")
+          def get(url):
+              req = urllib.request.Request(url, headers={"Api-Keypair": key, "User-Agent": "cinecrab", "Accept": "application/json"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+          for host in ("billetto.no", "billetto.dk"):
+              for q in ("organizer_id=6415599&limit=100", "limit=5"):
+                  try:
+                      d = get(f"https://{host}/api/v3/public/events?{q}")
+                  except urllib.error.HTTPError as e:
+                      say(f"{host} {q}: HTTP {e.code}"); continue
+                  except Exception as e:
+                      say(f"{host} {q}: {type(e).__name__}"); continue
+                  ev = d.get("data", [])
+                  say(f"{host} {q}: {len(ev)} events, has_more {d.get('has_more')}, fields {sorted(d)}")
+                  for x in ev[:40]:
+                      say(json.dumps([x.get("startdate"), x.get("title"), (x.get("organizer") or {}), x.get("state"), x.get("availability"), x.get("minimum_price"), (x.get("url") or "").split("?")[0]], ensure_ascii=False))
+                  if ev and q.startswith("organizer"):
+                      return_ = True
+                      say("sample: " + json.dumps({k: v for k, v in ev[0].items() if k not in ("description", "headliners")}, ensure_ascii=False))
+                      raise SystemExit(0)
+          PY
