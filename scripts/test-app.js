@@ -416,7 +416,9 @@ async function site() {
     await page.goto(base);
     await page.waitForSelector("#grid .card");
     const cheap = await page.evaluate(() => {
-      const now = localNow(), films = state.data.films.filter((f) => f.shows.filter((s) => s.t >= now).length > 1);
+      // (films whose cards are on the grid, as some sections start folded, and whose showings can all be booked)
+      const onGrid = new Set([...document.querySelectorAll("#grid .card")].map((c) => c.dataset.id));
+      const now = localNow(), films = state.data.films.filter((f) => onGrid.has(f.id) && f.shows.filter((s) => s.t >= now).length > 1 && f.shows.every((s) => s.ticket));
       const [a, b] = films;
       for (const f of state.data.films) for (const s of f.shows) { delete s.price; delete s.kk; delete s.offer; }
       a.shows.forEach((s) => { s.price = 100; s.kk = true; });
@@ -442,6 +444,8 @@ async function site() {
     const need = await page.$eval("#film .stub", (el) => [el.querySelector(".need")?.textContent, el.querySelector(".pr").classList.contains("cond")]);
     check(need[0] === "* with Kinoklubb" && need[1], `a members' price says what it takes (${JSON.stringify(need)})`);
     await shot("7-cheap.png");
+    const club = await page.evaluate(() => { const s = { tags: [], price: 0, club: true }; return [priceNeeds(s), priceHowHtml({ ...s, price: 60 }).includes("Film club members only"), isCheap({ ...s, price: 140 })]; });
+    check(club[0] === "film club membership" && club[1] && club[2], `a film club showing says it takes a membership, free or not (${JSON.stringify(club)})`);
     await page.keyboard.press("Escape");
     await page.waitForTimeout(200);
     // The film page's own Cheap toggle: only where some showings are cheap and some aren't.

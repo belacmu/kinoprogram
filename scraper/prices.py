@@ -3,6 +3,7 @@
 apply() sets, on showings it knows something about:
   price  an ordinary adult ticket in NOK (0: free)
   kk     the film is a Kinoklubb film here (half price for members): set by sources.py, left as it is
+  club   the showing takes a film club membership (set by the club's own source, or here for Vega Filmklubb)
   offer  {"label", "url"}: a price that takes an extra step (an ODEON code from LetsDeal, a campaign)
 
 Prices are read from the ticket page where that page shows one and opening it holds no seats: Cinemateket and eBillett (Vega,
@@ -13,6 +14,7 @@ import html
 import json
 import re
 import sys
+import urllib.error
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -83,6 +85,41 @@ def read_prices(shows, cache, today):
             read += 1
     if due:
         print(f"  prices: {read} read, {failed} failed, {len(due) - min(len(due), PER_RUN)} left for later")
+
+
+# ---------------------------------------------------------------- Vega Filmklubb
+# Vega's own film page says so ("Denne visningen krever filmklubbmedlemskap"); neither Filmweb nor the ticket says it.
+VEGA_PAGE = "https://www.vegascene.no/film/"
+VEGA_CLUB = re.compile(r"krever\s+(et\s+)?filmklubbmedlemskap", re.I)
+VEGA_RECHECK_DAYS = 3
+
+
+def mark_vega_club(films, cache, today):
+    """Set club on Vega's showings of films whose page says they take a membership. The pages read are kept in the cache."""
+    stale = (today - timedelta(days=VEGA_RECHECK_DAYS)).isoformat()
+    failed = 0
+    for f in films:
+        shows = [s for s in f["shows"] if s["cinema"] == "Vega Kino"]
+        code = next((u.rstrip("/").rsplit("/", 1)[-1] for u in (l["url"] for l in f.get("links") or [])
+                     if "filmweb.no/film/" in u), "")
+        if not shows or not code:
+            continue
+        url = VEGA_PAGE + code
+        if cache.get(url, {}).get("at", "") < stale and failed < 5:
+            try:
+                cache[url] = {"club": bool(VEGA_CLUB.search(text(sources.get(url)))), "at": today.isoformat()}
+            except urllib.error.HTTPError as e:
+                if e.code == 404:  # a film without a page of its own
+                    cache[url] = {"club": False, "at": today.isoformat()}
+                else:
+                    failed += 1
+            except Exception as e:  # the site down
+                failed += 1
+                print(f"  ! prices: {url}: {e}", file=sys.stderr)
+        if cache.get(url, {}).get("club"):
+            for s in shows:
+                s["club"] = True
+    return {u for u in cache if u.startswith(VEGA_PAGE)}
 
 
 # ---------------------------------------------------------------- the ODEON deal on LetsDeal
@@ -161,7 +198,9 @@ def mark(shows, cache, deal, found):
         tags = " ".join(s.get("tags", [])).lower()
         if "babykino" in tags:  # for parents with babies: not a cheaper way in for anyone else
             continue
-        if s["cinema"] == FREE_CINEMA:
+        if "entry" in s:  # the source knows the ticket price (the film clubs)
+            s["price"] = s["entry"]
+        elif s["cinema"] == FREE_CINEMA:
             s["price"] = 0
         elif s["cinema"] in NORDISK and "seniorkino" in tags:
             s["price"] = SENIOR_PRICE
@@ -193,8 +232,9 @@ def apply(films, now):
     except Exception as e:
         print(f"  ! prices: LetsDeal: {e}", file=sys.stderr)
         deal = None
+    pages = mark_vega_club(films, cache, today)
     mark(shows, cache, deal, campaigns(today))
-    keep = {s.get("ticket") for s in shows}
+    keep = {s.get("ticket") for s in shows} | pages
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     CACHE.write_text(json.dumps({u: v for u, v in sorted(cache.items()) if u in keep}, indent=0))
     priced = sum("price" in s for s in shows)

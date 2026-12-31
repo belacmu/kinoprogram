@@ -1,10 +1,14 @@
 """Tests for scraper/sources.py (cinema listings). Run: python3 scraper/test_sources.py (no network)."""
+import json
 import sys
 from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import build  # noqa: E402
+import cinemaneuf  # noqa: E402
+import filmrullklubb  # noqa: E402
+import prices  # noqa: E402
 import deichman  # noqa: E402
 import revier  # noqa: E402
 import sommerro  # noqa: E402
@@ -62,6 +66,40 @@ def test_revier_films_are_told_apart():
         revier.fetch_program = real
     ids = [build.film_id(f["links"][0]["url"]) for f in films]
     assert ids == ["rv-about-time-2013", "rv-die-hard-1988"], ids
+
+
+def test_film_clubs():
+    tsv = ("date\tscreeningStartTime\ttitle\treleaseYear\tdirector\tduration\tformat\tsubtitles\tStatus  / kommentar\n"
+           "2027-01-18\t19:00\tMahler\t1974\tKen Russell\t115 min.\t35mm\tEnglish\tBooket\n"
+           "2027-01-21\t19:00\tSpawn\t1997\t\t96 min.\tDCP\tEnglish\tutgår\n")
+    real = cinemaneuf.get, filmrullklubb.get
+    try:
+        cinemaneuf.get = lambda url: tsv if "Spring_2027" in url else "date\tscreeningStartTime\ttitle\treleaseYear\n"
+        neuf = cinemaneuf.fetch_all(datetime(2027, 1, 2))
+        post = lambda title, body, at="2026-12-13T10:00:00": {"date": at, "title": {"rendered": title}, "content": {"rendered": body}, "link": "https://www.oslofilmrullklubb.no/2026/12/13/x/"}
+        filmrullklubb.get = lambda url: json.dumps([
+            post("Marilyn Monroe i &laquo;Bus Stop (1956)&raquo; 13. januar", "Laben på Kulturhuset. Filmstart litt etter 19"),
+            post("Takk for følget i år", "Kulturhuset"), post("It's a Wonderful Life (1946) 16. desember", "Tønsberg Filmhus")])
+        club = filmrullklubb.fetch_all(datetime(2027, 1, 2))
+    finally:
+        cinemaneuf.get, filmrullklubb.get = real
+    assert [(f["title"], f["shows"][0]["tags"], f["shows"][0]["entry"]) for f in neuf] == [("Mahler", ["35mm"], 60)], neuf
+    assert build.film_id(neuf[0]["links"][0]["url"]) == "nf-mahler-1974"
+    assert [(f["title"], f["year"], f["shows"][0]["t"]) for f in club] == [("Bus Stop", "1956", "2027-01-13T19:00")], club
+    shows = neuf[0]["shows"] + club[0]["shows"]
+    prices.mark(shows, {}, None, [])
+    assert [(s["price"], s["club"]) for s in shows] == [(60, True), (140, True)], shows
+
+
+def test_vega_club_films():
+    real = prices.sources.get
+    try:
+        prices.sources.get = lambda url: "<p>OBS! Denne visningen krever filmklubbmedlemskap.</p>" if url.endswith("A1") else "<p>Vanlig</p>"
+        films = [{"links": [{"url": f"https://www.filmweb.no/film/{c}"}], "shows": [{"cinema": "Vega Kino"}, {"cinema": "Saga"}]} for c in ("A1", "B2")]
+        prices.mark_vega_club(films, {}, datetime(2027, 1, 2).date())
+    finally:
+        prices.sources.get = real
+    assert [[s.get("club", False) for s in f["shows"]] for f in films] == [[True, False], [False, False]], films
 
 
 def test_cinemateket_series_once():

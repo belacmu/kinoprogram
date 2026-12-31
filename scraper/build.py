@@ -32,6 +32,8 @@ import mk2  # noqa: E402
 import deichman  # noqa: E402
 import external  # noqa: E402
 import filmids  # noqa: E402
+import cinemaneuf  # noqa: E402
+import filmrullklubb  # noqa: E402
 import revier  # noqa: E402
 import sommerro  # noqa: E402
 import sources  # noqa: E402
@@ -73,6 +75,8 @@ ID_PATTERNS = [
     ("sr-", r"sommerrohouse\.com/events/([^/?#]+)/?#(.+)"),
     ("rv-", r"eventbrite\.[a-z.]+/e/(.+?)(?:-\d+t)?(?:-\d+m)?-tickets-\d+"),
     ("rv-", r"filmklubb\.revier\.no/#([^/?#]+)"),
+    ("nf-", r"cinemaneuf\.apps\.neuf\.no/html/program\.html#([^/?#]+)"),
+    ("fk-", r"oslofilmrullklubb\.no/\d{4}/\d\d/\d\d/([^/?#]+)"),
 ]
 
 
@@ -353,7 +357,8 @@ def fetch_oslo(now):
         print(f"  ! Revier failed: {e}", file=sys.stderr)
         rv = []
     films = merge(merge(fw, cm), rv)
-    for name, mod in (("Deichman Bjørvika", deichman), ("Sommerro", sommerro)):
+    for name, mod in (("Deichman Bjørvika", deichman), ("Sommerro", sommerro),
+                      ("Cinema Neuf", cinemaneuf), ("Oslo Filmrullklubb", filmrullklubb)):
         print(f"Fetching {name} …")
         try:
             got = mod.fetch_all(now)
@@ -397,7 +402,7 @@ def fetch_costadelsol(now):
 REGIONS = {
     "oslo": {"name": "Oslo", "tz": "Europe/Oslo", "country": "NO", "fetch": fetch_oslo, "first": "Cinemateket",
              "idprefixes": ("fw-", "cm-", "rv-", "dm-", "sr-"), "data": "films.json", "state": "seen.json",
-             "sources": "Filmweb + Cinemateket + Revier + Deichman + Sommerro"},
+             "sources": "Filmweb + Cinemateket + Revier + Deichman + Sommerro + Cinema Neuf + Filmrullklubb"},
     "westman": {"name": "Westman", "tz": "America/Winnipeg", "country": "CA", "fetch": fetch_westman, "first": "Landmark Brandon",
                 "idprefixes": ("lm-", "cc-", "ev-", "https-moviescout"), "data": "westman.json", "state": "seen-westman.json",
                 "sources": "CinemaClock + MovieScout + Evans Theatre"},

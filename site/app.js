@@ -131,14 +131,16 @@ function priceMark(s) {
 }
 // What it takes to get the price shown, when not everyone does: a membership, or a code to buy first. The chip is then
 // hollow, and the ticket says what it takes; a solid chip is a price anyone pays.
-const priceNeeds = (s) => !priceMark(s) || s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
+const priceNeeds = (s) => !priceMark(s) ? "" : s.club ? "film club membership" : s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
 const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}${priceNeeds(s) ? " cond" : ""}">${esc(priceMark(s))}</span>` : "";
 // On the showing's own page the chip sits by the date; under the showing's details, what it takes and where to get it.
 const KINOKLUBB_URL = "https://www.kinoklubb.no/";
+const FILMCLUB_URL = "https://www.filmklubbmedlem.no/registrer";  // Norsk filmklubbforbund: one membership works at every club
 function priceHowHtml(s) {
   if (!priceMark(s)) return "";
   const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
-  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, link("Kinoklubb members only", KINOKLUBB_URL)] : null]
+  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, link("Kinoklubb members only", KINOKLUBB_URL)] : null,
+    s.club ? [true, link("Film club members only. One membership covers all clubs", FILMCLUB_URL)] : null]
     .filter(Boolean).map(([condition, html]) => `<div>${condition ? "* " : ""}${html}</div>`);
   return how.length ? `<div class="how">${how.join("")}</div>` : "";
 }
@@ -2939,7 +2941,7 @@ async function loadRegion(key) {
     : reg.key === "winnipeg"
     ? `Data from <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a>, <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a> and the <a href="https://davebarbercinematheque.com" target="_blank" rel="noopener">Dave Barber Cinematheque</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
     : reg.key === "oslo"
-    ? `Data from <a href="https://www.filmweb.no" target="_blank" rel="noopener">Filmweb</a>, <a href="https://www.cinemateket.no" target="_blank" rel="noopener">Cinemateket</a>, <a href="https://www.eventbrite.com/o/revier-117564493841" target="_blank" rel="noopener">Revier Film Club</a> (Eventbrite), <a href="https://deichman.hoopla.no" target="_blank" rel="noopener">Deichman Bjørvika</a> (Hoopla) and <a href="https://www.sommerrohouse.com/kultur/filmopplevelser/" target="_blank" rel="noopener">Sommerro</a>, refreshed several times a day. Tickets are bought on the cinemas' own sites; Revier's and Deichman's screenings are free but need a reserved seat, and Sommerro's are prepaid dinner + film packages. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
+    ? `Data from <a href="https://www.filmweb.no" target="_blank" rel="noopener">Filmweb</a>, <a href="https://www.cinemateket.no" target="_blank" rel="noopener">Cinemateket</a>, <a href="https://www.eventbrite.com/o/revier-117564493841" target="_blank" rel="noopener">Revier Film Club</a> (Eventbrite), <a href="https://deichman.hoopla.no" target="_blank" rel="noopener">Deichman Bjørvika</a> (Hoopla), <a href="https://www.sommerrohouse.com/kultur/filmopplevelser/" target="_blank" rel="noopener">Sommerro</a>, <a href="https://cinemaneuf.apps.neuf.no" target="_blank" rel="noopener">Cinema Neuf</a> and <a href="https://www.oslofilmrullklubb.no" target="_blank" rel="noopener">Oslo Filmrullklubb</a>, refreshed several times a day. Tickets are bought on the cinemas' own sites; Revier's and Deichman's screenings are free but need a reserved seat, and Sommerro's are prepaid dinner + film packages. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
     : `Data from <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a>, <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a> and the <a href="https://evanstheatre.ca" target="_blank" rel="noopener">Evans Theatre</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Small theatres sell tickets at the door. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`;
   document.title = `Cinecrab · ${reg.name}`;
   if (!state.routed) state.page = /^#(feed|new)$/.test(location.hash) ? "feed" : "films";  // which page we open on (Films unless asked for the feed), before anything is drawn
