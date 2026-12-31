@@ -6341,30 +6341,6 @@
 "v": 4,
 "checked": "2026-12-24"
 },
-"https-filmklubb-revier-no-": {
-"imdb": "tt2194499",
-"imdbAll": [
-"tt2194499"
-],
-"lb": "about-time",
-"rt": "m/about_time",
-"mc": "movie/about-time",
-"en": "About Time",
-"v": 4,
-"checked": "2026-12-21",
-"tmdbChecked": "2026-12-21",
-"tv": 3,
-"tmdb": 122906,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 122906,
-"year": "2013",
-"directors": [
-"Richard Curtis"
-]
-}
-},
 "https-moviescout-ca-movies-10002913": {
 "tmdbChecked": "2026-12-31",
 "tv": 4,
@@ -6985,5 +6961,53 @@
 "imdb": "tt0055614",
 "en": "West Side Story",
 "enFrom": "tmdb"
+},
+"rv-about-time-2013": {
+"imdb": "tt2194499",
+"imdbAll": [
+"tt2194499"
+],
+"lb": "about-time",
+"rt": "m/about_time",
+"mc": "movie/about-time",
+"en": "About Time",
+"v": 4,
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 122906,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 122906,
+"year": "2013",
+"directors": [
+"Richard Curtis"
+]
+}
+},
+"rv-die-hard-1988": {
+"imdb": "tt0095016",
+"imdbAll": [
+"tt0095016"
+],
+"lb": "die-hard",
+"rt": "m/die_hard",
+"mc": "movie/die-hard",
+"en": "Die Hard",
+"v": 4,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 562,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 562,
+"year": "1988",
+"directors": [
+"John McTiernan"
+]
+}
 }
 }
