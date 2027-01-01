@@ -4083,22 +4083,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20251689": {
-"imdb": "tt1527793",
-"imdbAll": [
-"tt1527793"
-],
-"lb": "no-other-choice-2025",
-"rt": "m/no_other_choice",
-"mc": "movie/no-other-choice",
-"en": "No Other Choice",
-"v": 4,
-"checked": "2026-12-16",
-"tmdbChecked": "2026-12-16",
-"tv": 3,
-"tmdb": 639988,
-"lang": "ko"
-},
 "fw-EDI20251703": {
 "v": 4,
 "checked": "2026-12-25",
@@ -5851,22 +5835,6 @@
 "tv": 4,
 "v": 4,
 "checked": "2027-01-01"
-},
-"fw-MER20240096": {
-"imdb": "tt37496603",
-"imdbAll": [
-"tt37496603"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Butterfly",
-"v": 4,
-"checked": "2026-12-31",
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"tmdb": 1261032,
-"lang": "no"
 },
 "fw-MMF20210051": {
 "tmdbChecked": "2026-12-29",
