@@ -1,10 +1,10 @@
 {
  "baseline": "2026-10-02T11:10",
- "lastDigest": "2026-12-30T11:44",
+ "lastDigest": "2027-01-01T12:03",
  "films": {
   "cc-rocky-1976": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-ahora-suegros-son-ellos": {
    "since": "2026-11-14T10:36",
@@ -12,7 +12,7 @@
   },
   "cl-bola-negra": {
    "since": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-charlie-superperro": {
    "since": "2026-12-09T17:39",
@@ -28,27 +28,27 @@
   },
   "cl-corsaire-26-27": {
    "since": "2026-12-30T11:42",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-gato-sombrero": {
    "since": "2026-10-23T23:44",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-hechizo-bienvenidos-hexe": {
    "since": "2026-11-14T10:36",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "since": "2026-10-28T23:54",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-perfectos-conocidos": {
    "since": "2026-12-29T09:23",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-ratones-ataque-operacion-navidad": {
    "since": "2026-11-11T10:57",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-scrooge-fantasmas-navidad": {
    "since": "2026-10-31T10:02",
@@ -56,43 +56,43 @@
   },
   "cl-vaya-tropa": {
    "since": "2026-12-29T09:23",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cm-12-edsvorne-menn": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cm-taxi-driver": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-ART20020802": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-BVI20200545": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20240689": {
    "since": "2026-12-17T23:48",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20250146": {
    "since": "2026-12-26T10:55",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20250282": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20251026": {
    "since": "2026-10-14T09:36",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20261191": {
    "since": "2026-12-29T09:23",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20261752": {
    "since": "2026-12-14T20:10",
@@ -104,73 +104,73 @@
   },
   "https-moviescout-ca-movies-10003552": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "https-moviescout-ca-movies-5748": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-call-me-by-your-name": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-cleo-de-5-a-7": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-el-senor-de-los-anillos-la-comunidad-del-anillo107": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-gilda": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-harakiri": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-la-aventura": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-luces-de-la-ciudad": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-misterioso-asesinato-en-manhattan": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-ninotchka": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-persona": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-por-un-punado-de-dolares": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-retrato-de-una-mujer-en-llamas": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-testigo-de-cargo": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-west-side-story1": {
    "since": "2026-12-23T10:56",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   }
  },
  "dated": {
   "cc-rocky-1976": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-ahora-suegros-son-ellos": {
    "first": "2026-10-02T11:10",
@@ -190,7 +190,7 @@
   },
   "cl-bola-negra": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-bts-world-tour-arirang-in-kaohsiung-live-viewing": {
    "first": "2026-10-02T11:10",
@@ -278,7 +278,7 @@
   },
   "cl-corsaire-26-27": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-coyote-vs-acme": {
    "first": "2026-10-02T11:10",
@@ -318,7 +318,7 @@
   },
   "cl-gato-sombrero": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-gato-sombrero-1": {
    "first": "2026-10-02T11:10",
@@ -346,7 +346,7 @@
   },
   "cl-hechizo-bienvenidos-hexe": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-hope": {
    "first": "2026-10-02T11:10",
@@ -374,7 +374,7 @@
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-karateka": {
    "first": "2026-10-02T11:10",
@@ -436,10 +436,6 @@
    "first": "2026-10-02T11:10",
    "last": "2026-10-22T10:04"
   },
-  "cl-odisea": {
-   "first": "2026-10-02T11:10",
-   "last": "2026-10-03T10:40"
-  },
   "cl-origen": {
    "first": "2026-10-02T11:10",
    "last": "2026-11-19T12:37"
@@ -466,7 +462,7 @@
   },
   "cl-perfectos-conocidos": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-pesadilla-antes-navidad": {
    "first": "2026-10-02T11:10",
@@ -498,7 +494,7 @@
   },
   "cl-ratones-ataque-operacion-navidad": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-resident-evil": {
    "first": "2026-10-02T11:10",
@@ -554,7 +550,7 @@
   },
   "cl-vaya-tropa": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cl-vengadores-endgame": {
    "first": "2026-10-02T11:10",
@@ -598,39 +594,39 @@
   },
   "cm-12-edsvorne-menn": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "cm-taxi-driver": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-ART20020802": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-BVI20200545": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20240689": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20250146": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20250282": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20251026": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20261191": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "fw-EDI20261752": {
    "first": "2026-10-02T11:10",
@@ -658,11 +654,11 @@
   },
   "https-moviescout-ca-movies-10003552": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "https-moviescout-ca-movies-5748": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-akira": {
    "first": "2026-10-02T11:10",
@@ -682,7 +678,7 @@
   },
   "mk-call-me-by-your-name": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-campamento-miasma": {
    "first": "2026-10-02T11:10",
@@ -694,7 +690,7 @@
   },
   "mk-cleo-de-5-a-7": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-con-la-muerte-en-los-talones": {
    "first": "2026-10-02T11:10",
@@ -722,7 +718,7 @@
   },
   "mk-el-senor-de-los-anillos-la-comunidad-del-anillo107": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-el-viento-se-levanta-5dd26fc82887c": {
    "first": "2026-10-02T11:10",
@@ -738,7 +734,7 @@
   },
   "mk-gilda": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-gremlins": {
    "first": "2026-10-02T11:10",
@@ -746,11 +742,11 @@
   },
   "mk-harakiri": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-la-aventura": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-la-invitacion": {
    "first": "2026-10-02T11:10",
@@ -762,11 +758,11 @@
   },
   "mk-luces-de-la-ciudad": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-misterioso-asesinato-en-manhattan": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-naza": {
    "first": "2026-10-02T11:10",
@@ -774,11 +770,11 @@
   },
   "mk-ninotchka": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-persona": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-pesadilla-en-elm-street": {
    "first": "2026-10-02T11:10",
@@ -786,7 +782,7 @@
   },
   "mk-por-un-punado-de-dolares": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-resident-evil": {
    "first": "2026-10-02T11:10",
@@ -794,7 +790,7 @@
   },
   "mk-retrato-de-una-mujer-en-llamas": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-sentido-y-sensibilidad": {
    "first": "2026-10-02T11:10",
@@ -802,7 +798,7 @@
   },
   "mk-testigo-de-cargo": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-vacaciones-the-holiday": {
    "first": "2026-10-02T11:10",
@@ -814,7 +810,7 @@
   },
   "mk-west-side-story1": {
    "first": "2026-10-02T11:10",
-   "last": "2026-12-31T23:49"
+   "last": "2027-01-01T12:01"
   },
   "mk-whalefall": {
    "first": "2026-10-02T11:10",
@@ -825,13 +821,14 @@
    "last": "2026-11-05T11:00"
   }
  },
- "lastRun": "2026-12-31T23:49",
- "lastWeekly": "2026-12-25T11:29",
+ "lastRun": "2027-01-01T12:01",
+ "lastWeekly": "2027-01-01T12:03",
  "shows": {
   "cc-rocky-1976": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
-    "2027-01-28T20:00|mk2 Miramar (Fuengirola)": ""
+    "2027-01-28T20:00|mk2 Miramar (Fuengirola)": "",
+    "2027-01-14T19:00|Kinépolis La Cañada (Marbella)": "2027-01-01T12:01"
    }
   },
   "cl-ahora-suegros-son-ellos": {
@@ -843,7 +840,7 @@
    }
   },
   "cl-bola-negra": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-01T22:05|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
     "2027-01-02T21:05|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
@@ -880,13 +877,13 @@
    }
   },
   "cl-corsaire-26-27": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-12T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "cl-gato-sombrero": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-02T12:20|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
     "2027-01-03T12:20|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
@@ -895,7 +892,7 @@
    }
   },
   "cl-hechizo-bienvenidos-hexe": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-01T16:50|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
     "2027-01-02T12:20|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
@@ -916,7 +913,7 @@
    }
   },
   "cl-juegos-hambre-amanecer-cosecha": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-03T21:45|Kinépolis La Cañada (Marbella)": "2026-12-29T09:23",
     "2027-01-04T21:45|Kinépolis La Cañada (Marbella)": "2026-12-29T09:23",
@@ -927,7 +924,7 @@
    }
   },
   "cl-ratones-ataque-operacion-navidad": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-02T12:00|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
     "2027-01-03T12:00|mk2 Miramar (Fuengirola)": "2026-12-29T09:23",
@@ -942,25 +939,25 @@
    }
   },
   "cm-12-edsvorne-menn": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-02T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "cm-taxi-driver": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-14T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "fw-ART20020802": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-04T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "fw-EDI20250146": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-08T15:45|Kinépolis La Cañada (Marbella)": "",
     "2027-01-08T18:00|Kinépolis La Cañada (Marbella)": "",
@@ -983,7 +980,7 @@
    }
   },
   "fw-EDI20261191": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-01T17:30|mk2 Miramar (Fuengirola)": "",
     "2027-01-01T20:00|mk2 Miramar (Fuengirola)": "",
@@ -1016,7 +1013,7 @@
    }
   },
   "https-moviescout-ca-movies-10003552": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-01T17:15|mk2 Miramar (Fuengirola)": "",
     "2027-01-01T19:40|mk2 Miramar (Fuengirola)": "",
@@ -1045,97 +1042,111 @@
    }
   },
   "https-moviescout-ca-movies-5748": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-11T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-call-me-by-your-name": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-11T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-cleo-de-5-a-7": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-09T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-el-senor-de-los-anillos-la-comunidad-del-anillo107": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-25T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-gilda": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-23T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-harakiri": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-16T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-la-aventura": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-16T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-luces-de-la-ciudad": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-26T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-misterioso-asesinato-en-manhattan": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-21T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-ninotchka": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-09T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-persona": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-02-18T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-por-un-punado-de-dolares": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-19T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-retrato-de-una-mujer-en-llamas": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-18T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-testigo-de-cargo": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-01-12T20:00|mk2 Miramar (Fuengirola)": ""
    }
   },
   "mk-west-side-story1": {
-   "last": "2026-12-31T23:49",
+   "last": "2027-01-01T12:01",
    "shows": {
     "2027-03-02T20:00|mk2 Miramar (Fuengirola)": ""
    }
   }
  },
  "events": [
+  {
+   "id": "showings|cc-rocky-1976|2027-01-01T12:01",
+   "type": "showings",
+   "film": "cc-rocky-1976",
+   "at": "2027-01-01T12:01",
+   "before": 1,
+   "n": 1,
+   "cinemas": [
+    "Kinépolis La Cañada (Marbella)"
+   ],
+   "keys": [
+    "2027-01-14T19:00|Kinépolis La Cañada (Marbella)"
+   ]
+  },
   {
    "id": "sale|cl-corsaire-26-27|2026-12-30T11:42",
    "type": "sale",
@@ -3578,18 +3589,6 @@
    "type": "leaving",
    "film": "cl-tadeo-jones-lampara-maravillosa",
    "at": "2026-11-03T00:00"
-  },
-  {
-   "id": "leaving|cl-stray-kids-world-tour-run-it-live-viewing|2026-11-02T00:00",
-   "type": "leaving",
-   "film": "cl-stray-kids-world-tour-run-it-live-viewing",
-   "at": "2026-11-02T00:00"
-  },
-  {
-   "id": "leaving|cl-concert-rammstein-live-in-mexico-city|2026-11-02T00:00",
-   "type": "leaving",
-   "film": "cl-concert-rammstein-live-in-mexico-city",
-   "at": "2026-11-02T00:00"
   }
  ]
 }

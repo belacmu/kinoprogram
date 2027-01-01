@@ -560,31 +560,6 @@
 ]
 }
 },
-"cl-puedes-verlo-todo": {
-"imdb": "tt45368240",
-"imdbAll": [
-"tt45368240"
-],
-"lb": "you-can-see-everything",
-"rt": "m/you_can_see_everything",
-"mc": "movie/you-can-see-everything",
-"en": "You Can See Everything",
-"v": 4,
-"checked": "2026-12-28",
-"tmdbChecked": "2026-12-28",
-"tv": 3,
-"tmdb": 1765072,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 1765072,
-"year": "2026",
-"directors": [
-"Nathan Fielder",
-"Lance Oppenheim"
-]
-}
-},
 "cl-ratones-ataque-operacion-navidad": {
 "v": 4,
 "checked": "2026-12-28",
@@ -600,6 +575,42 @@
 "year": "2025",
 "directors": [
 "Henrik Martin Dahlsbakken"
+]
+}
+},
+"cl-rocky": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1366,
+"lang": "en",
+"imdb": "tt0075148",
+"en": "Rocky",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
+},
+"cl-taxi-driver": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 103,
+"lang": "en",
+"imdb": "tt0075314",
+"en": "Taxi Driver",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
 ]
 }
 },
@@ -1029,7 +1040,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "cm-cctv-social": {
 "tmdbChecked": "2026-12-29",
@@ -1143,28 +1154,16 @@
 }
 },
 "cm-crazy": {
-"imdb": "tt0240433",
-"imdbAll": [
-"tt0240433"
-],
-"lb": "crazy-1999",
-"rt": "m/10001031-crazy",
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-12-31",
-"tmdbChecked": "2026-12-31",
+"tmdbChecked": "2027-01-01",
 "tv": 4,
-"conflict": [
-"tt0240433",
-"tt0215681"
-]
+"v": 4,
+"checked": "2027-01-01"
 },
 "cm-creature-from-the-black-lagoon-3d": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "cm-da-mumbo-jumbo-ble-kjempestor": {
 "imdb": "tt28942997",
@@ -2049,6 +2048,30 @@
 ]
 }
 },
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 14499,
+"year": "1987",
+"directors": [
+"Vladimir Grammatikov"
+]
+}
+},
 "cm-monty-pythons-the-meaning-of-life": {
 "imdb": "tt0085959",
 "imdbAll": [
@@ -2795,7 +2818,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "cm-the-wiz": {
 "imdb": "tt0078504",
@@ -2825,7 +2848,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "cm-to-the-victory": {
 "imdb": "tt37661902",
@@ -3537,13 +3560,13 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20240550": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20240689": {
 "tmdbChecked": "2026-10-25",
@@ -3764,7 +3787,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20250728": {
 "tmdbChecked": "2026-12-31",
@@ -3790,14 +3813,14 @@
 "en": "Det nye museet",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "lang": "en"
 },
 "fw-EDI20250783": {
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "tmdb": 1842310,
 "lang": "nb",
 "imdb": null,
@@ -4009,7 +4032,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20251445": {
 "imdb": "tt33071426",
@@ -4032,7 +4055,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20251646": {
 "tmdbChecked": "2026-12-31",
@@ -4098,7 +4121,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20251759": {
 "tmdbChecked": "2026-12-31",
@@ -4137,7 +4160,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20260129": {
 "tmdbChecked": "2026-12-31",
@@ -4171,7 +4194,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20260236": {
 "tmdbChecked": "2026-12-31",
@@ -4283,7 +4306,7 @@
 "tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "tmdb": 1829496,
 "lang": "nb",
 "imdb": null,
@@ -4293,7 +4316,7 @@
 "tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "tmdb": 1687877,
 "lang": "no",
 "imdb": null,
@@ -4366,7 +4389,7 @@
 "imdb": null,
 "en": null,
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "lang": "no"
 },
 "fw-EDI20260574": {
@@ -4463,23 +4486,6 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20260645": {
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"tmdb": 1440769,
-"imdb": "tt35935357",
-"en": "The Beekeeper 2",
-"imdbAll": [
-"tt35935357"
-],
-"lb": "the-beekeeper-2",
-"rt": "m/the_beekeeper_2",
-"mc": null,
-"v": 4,
-"checked": "2026-10-05",
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-EDI20260655": {
 "tmdbChecked": "2026-12-31",
 "tv": 4,
@@ -4511,7 +4517,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20260755": {
 "tmdbChecked": "2026-12-29",
@@ -4573,7 +4579,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20260846": {
 "imdb": "tt2056785",
@@ -4735,7 +4741,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20260961": {
 "tmdbChecked": "2026-12-31",
@@ -5158,7 +5164,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20261525": {
 "v": 4,
@@ -5235,11 +5241,11 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-EDI20261615": {
-"tmdbChecked": "2026-10-02",
-"tv": 2,
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "tmdb": 1540936,
 "imdb": "tt38120758",
 "en": "Anything but Ghosts",
@@ -5250,7 +5256,8 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20261657": {
 "imdb": "tt38066489",
@@ -5329,22 +5336,6 @@
 "tv": 3,
 "tmdb": 1061798,
 "lang": "fr"
-},
-"fw-EDI20261800": {
-"imdb": "tt0464106",
-"imdbAll": [
-"tt0464106"
-],
-"lb": "manmadhan",
-"rt": "m/manmadhan",
-"mc": null,
-"en": "Manmadhan",
-"v": 4,
-"checked": "2026-11-05",
-"tmdbChecked": "2026-11-05",
-"tv": 2,
-"tmdb": 69627,
-"lang": "ta"
 },
 "fw-EDI20261810": {
 "imdb": "tt39328391",
@@ -5749,7 +5740,7 @@
 },
 "fw-EDI20261948": {
 "v": 4,
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "tmdbChecked": "2026-12-16",
 "tv": 3,
 "tmdb": 1638257,
@@ -5831,43 +5822,43 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-KUL20260944": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-KUL20260945": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-KUL20260946": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-KUL20260947": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-KUL20260948": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-LIV20200059": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-MER20240096": {
 "imdb": "tt37496603",
@@ -5889,13 +5880,13 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-MMF20210053": {
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-NFD20240410": {
 "tmdbChecked": "2026-10-25",
@@ -5922,7 +5913,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "fw-NOR20240691": {
 "checked": "2026-10-03",
@@ -6005,24 +5996,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
-},
-"fw-SBX20040038": {
-"tmdbChecked": "2026-12-31",
-"tv": 4,
-"tmdb": 615,
-"imdb": "tt0335345",
-"en": "The Passion of the Christ",
-"imdbAll": [
-"tt0335345"
-],
-"lb": "the-passion-of-the-christ",
-"rt": "m/passion_of_the_christ",
-"mc": "movie/the-passion-of-the-christ",
-"v": 4,
-"checked": "2026-10-05",
-"lang": "en",
-"enFrom": "tmdb"
+"checked": "2027-01-01"
 },
 "fw-SFN20201260": {
 "imdb": "tt4540534",
@@ -6267,7 +6241,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-24"
+"checked": "2027-01-01"
 },
 "https-moviescout-ca-movies-10002913": {
 "tmdbChecked": "2026-12-31",
@@ -6817,7 +6791,14 @@
 "lang": "en",
 "imdb": "tt0075148",
 "en": "Rocky",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
 },
 "mk-taxi-driver": {
 "v": 4,
@@ -6828,7 +6809,14 @@
 "lang": "en",
 "imdb": "tt0075314",
 "en": "Taxi Driver",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
+]
+}
 },
 "mk-testigo-de-cargo": {
 "v": 4,
