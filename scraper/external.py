@@ -560,7 +560,8 @@ def enrich(films, now, keep_prefixes=()):
             matched += 1
             f["ext"] = {k: rec.get(k) for k in ("imdb", "tmdb", "rt", "mc", "lang") if rec.get(k)}
             en = rec.get("en") or ""
-            if en and len(en) < 120 and not EDITION.search(f["title"]) and _norm(en) not in (_norm(f["title"]), _norm(f["alt"])):
+            # Kept even when the listing gives it as the original title ("alt"): the app shows ext.en, else the listing's title.
+            if en and len(en) < 120 and not EDITION.search(f["title"]) and _norm(en) != _norm(f["title"]):
                 f["ext"]["en"] = en
     # Details (poster, description, …) and Letterboxd are steps 2 and 3 now (details.py, letterboxd.py), kept on each film's card.
     # What this cache held of them goes to their migrate() once, through `legacy`, and is dropped here.

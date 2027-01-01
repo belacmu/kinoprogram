@@ -107,6 +107,21 @@ def test_a_contradicted_match_is_thrown_out_and_made_again():
             external.tmdb_get, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE = saved
 
 
+def test_english_title_kept_when_the_listing_gives_it_as_original():
+    saved = external.tmdb, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE
+    with tempfile.TemporaryDirectory() as tmp:
+        external.tmdb = lambda f, now=None: {"tmdb": 389, "imdb": "tt0050083", "en": "12 Angry Men", "lang": "en"}
+        external.tmdb_enabled, external.wikidata = lambda: True, lambda *a, **k: None
+        external.CACHE, external.LOOKUP_PAUSE = Path(tmp) / "external.json", 0
+        f = {"id": "cm-12", "ids": ["cm-12"], "title": "12 edsvorne menn", "alt": "12 Angry Men", "year": "1957", "director": "",
+             "runtime": 0, "premiere": "", "status": "on_sale", "shows": []}
+        try:
+            external.enrich([f], datetime(2026, 12, 29))
+        finally:
+            external.tmdb, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE = saved
+    assert f["ext"]["en"] == "12 Angry Men", f["ext"]
+
+
 def test_new_matching_rules_retry_the_misses_at_once():
     saved = external.tmdb, external.tmdb_enabled, external.wikidata, external.CACHE, external.LOOKUP_PAUSE
     asked = []
