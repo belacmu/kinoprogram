@@ -560,31 +560,6 @@
 ]
 }
 },
-"cl-puedes-verlo-todo": {
-"imdb": "tt45368240",
-"imdbAll": [
-"tt45368240"
-],
-"lb": "you-can-see-everything",
-"rt": "m/you_can_see_everything",
-"mc": "movie/you-can-see-everything",
-"en": "You Can See Everything",
-"v": 4,
-"checked": "2026-12-28",
-"tmdbChecked": "2026-12-28",
-"tv": 3,
-"tmdb": 1765072,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 1765072,
-"year": "2026",
-"directors": [
-"Nathan Fielder",
-"Lance Oppenheim"
-]
-}
-},
 "cl-ratones-ataque-operacion-navidad": {
 "v": 4,
 "checked": "2026-12-28",
@@ -600,6 +575,42 @@
 "year": "2025",
 "directors": [
 "Henrik Martin Dahlsbakken"
+]
+}
+},
+"cl-rocky": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1366,
+"lang": "en",
+"imdb": "tt0075148",
+"en": "Rocky",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
+},
+"cl-taxi-driver": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 103,
+"lang": "en",
+"imdb": "tt0075314",
+"en": "Taxi Driver",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
 ]
 }
 },
@@ -1143,22 +1154,10 @@
 }
 },
 "cm-crazy": {
-"imdb": "tt0240433",
-"imdbAll": [
-"tt0240433"
-],
-"lb": "crazy-1999",
-"rt": "m/10001031-crazy",
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2027-01-01",
 "tmdbChecked": "2027-01-01",
 "tv": 4,
-"conflict": [
-"tt0240433",
-"tt0215681"
-]
+"v": 4,
+"checked": "2027-01-01"
 },
 "cm-creature-from-the-black-lagoon-3d": {
 "tmdbChecked": "2026-12-29",
@@ -6792,7 +6791,14 @@
 "lang": "en",
 "imdb": "tt0075148",
 "en": "Rocky",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
 },
 "mk-taxi-driver": {
 "v": 4,
@@ -6803,7 +6809,14 @@
 "lang": "en",
 "imdb": "tt0075314",
 "en": "Taxi Driver",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
+]
+}
 },
 "mk-testigo-de-cargo": {
 "v": 4,
