@@ -32,11 +32,14 @@ import mk2  # noqa: E402
 import deichman  # noqa: E402
 import external  # noqa: E402
 import filmids  # noqa: E402
+import cinemaneuf  # noqa: E402
+import filmrullklubb  # noqa: E402
 import revier  # noqa: E402
 import sommerro  # noqa: E402
 import sources  # noqa: E402
 import details  # noqa: E402
 import letterboxd  # noqa: E402
+import prices  # noqa: E402
 import westman  # noqa: E402
 import winnipeg  # noqa: E402
 
@@ -71,6 +74,9 @@ ID_PATTERNS = [
     # Every film in a Sommerro series shares the series page, so each film's link carries its own #anchor.
     ("sr-", r"sommerrohouse\.com/events/([^/?#]+)/?#(.+)"),
     ("rv-", r"eventbrite\.[a-z.]+/e/(.+?)(?:-\d+t)?(?:-\d+m)?-tickets-\d+"),
+    ("rv-", r"filmklubb\.revier\.no/#([^/?#]+)"),
+    ("nf-", r"cinemaneuf\.apps\.neuf\.no/html/program\.html#([^/?#]+)"),
+    ("fk-", r"oslofilmrullklubb\.no/\d{4}/\d\d/\d\d/([^/?#]+)"),
 ]
 
 
@@ -145,13 +151,16 @@ def film_kind(f):
 
 def finalise(films, now):
     now_s = now.strftime(FMT)
-    out = []
+    out, named = [], {}
     for f in films:
         shows = {(s["t"], s["cinema"]): s for s in f["shows"] if s["t"] >= now_s}  # same showing from two sources
         f["shows"] = sorted(shows.values(), key=lambda s: s["t"])
         f["links"] = list({l["url"]: l for l in f["links"]}.values())
         f["ids"] = [film_id(l["url"]) for l in f["links"]]
         f["id"] = f["ids"][0]
+        other = named.setdefault(f["id"], f["title"])
+        if other != f["title"]:  # one id for two films: they would be shown as one. A source is giving them the same link.
+            print(f"::warning::{f['title']!r} and {other!r} have the same film id {f['id']}: their link doesn't tell them apart")
         f["series"] = list(dict.fromkeys(f["series"]))
         f["kind"] = film_kind(f)
         f.pop("kindHint", None)
@@ -348,7 +357,8 @@ def fetch_oslo(now):
         print(f"  ! Revier failed: {e}", file=sys.stderr)
         rv = []
     films = merge(merge(fw, cm), rv)
-    for name, mod in (("Deichman Bjørvika", deichman), ("Sommerro", sommerro)):
+    for name, mod in (("Deichman Bjørvika", deichman), ("Sommerro", sommerro),
+                      ("Cinema Neuf", cinemaneuf), ("Oslo Filmrullklubb", filmrullklubb)):
         print(f"Fetching {name} …")
         try:
             got = mod.fetch_all(now)
@@ -392,7 +402,7 @@ def fetch_costadelsol(now):
 REGIONS = {
     "oslo": {"name": "Oslo", "tz": "Europe/Oslo", "country": "NO", "fetch": fetch_oslo, "first": "Cinemateket",
              "idprefixes": ("fw-", "cm-", "rv-", "dm-", "sr-"), "data": "films.json", "state": "seen.json",
-             "sources": "Filmweb + Cinemateket + Revier + Deichman + Sommerro"},
+             "sources": "Filmweb + Cinemateket + Revier + Deichman + Sommerro + Cinema Neuf + Filmrullklubb"},
     "westman": {"name": "Westman", "tz": "America/Winnipeg", "country": "CA", "fetch": fetch_westman, "first": "Landmark Brandon",
                 "idprefixes": ("lm-", "cc-", "ev-", "https-moviescout"), "data": "westman.json", "state": "seen-westman.json",
                 "sources": "CinemaClock + MovieScout + Evans Theatre"},
@@ -494,10 +504,18 @@ def main(regions=None):
     pending = details.update(reg, listed, legacy, sorted({cfg["country"] for cfg in REGIONS.values()}), first=recovered)
     # 3. Letterboxd: the film's page and rating, per film by exact id.
     print("Letterboxd …")
+    letterboxd.manual(reg)
     letterboxd.update(reg, listed, legacy)
     for b in built:
         details.apply(reg, b[3])
         letterboxd.apply(reg, b[3])
+
+    for r, cfg, now, films in built:
+        if r == "oslo":
+            try:
+                prices.apply(films, now)
+            except Exception as e:  # prices are a nice-to-have; never fail the run over them
+                print(f"  ! prices failed: {e}", file=sys.stderr)
 
     for b in list(built):
         r, cfg, now, films = b

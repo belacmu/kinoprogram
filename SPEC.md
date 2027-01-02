@@ -11,7 +11,9 @@ For one person and a few friends; must cost nothing to run.
 | --- | --- | --- |
 | Filmweb | Every Oslo cinema on Filmweb (ODEON, Saga, Ringen, Vega, Klingenberg, Colosseum, Vika, Symra, Gimle, Kunstnernes Hus) | Public GraphQL API `movieinfoqs.filmweb.no/graphql`: `getCurrentMovies` (on sale) and `getUpcomingMovies` (announced) |
 | Cinemateket | Cinemateket i Oslo (Tancred, Lillebil) | HTML: `/forestillinger/side-N` for the film list, each film page for its showings, ticket links and facts |
-| Revier Film Club | Free screenings at the Revier hotel (Kongens gate 5), Wednesdays and Fridays 18:00 | Eventbrite only, one event per screening named "Title (year, 1t 40m)", director as the summary ("Regi: …"). Read through Eventbrite's API (`organizers/117564493841/events`, expanded with ticket availability; one request, private token in `EVENTBRITE_TOKEN`); without a token, the organizer page's embedded JSON and each event page instead. Free, but a seat must be reserved, so a showing counts as on sale while Eventbrite has places; "Fully booked" when it doesn't. |
+| Revier Film Club | Free screenings at the Revier hotel (Kongens gate 5), Wednesdays and Fridays 18:00 | The program is members-only (Eventbrite now lists no events): `filmklubb.revier.no/api/filmklubb-program`, read with the maintainer's own session cookie (`REVIER_COOKIE` secret, the whole `Cookie` header value; it expires, and then Revier is reported as failed). Free, members only, "Fully booked" when no places are left; posters come from TMDB since Revier's links expire. Without the cookie it falls back to Eventbrite: one event per screening named "Title (year, 1t 40m)", director as the summary ("Regi: …"). Read through Eventbrite's API (`organizers/117564493841/events`, expanded with ticket availability; one request, private token in `EVENTBRITE_TOKEN`); without a token, the organizer page's embedded JSON and each event page instead. Free, but a seat must be reserved, so a showing counts as on sale while Eventbrite has places; "Fully booked" when it doesn't. |
+| Cinema Neuf | The film club at Chateau Neuf: Mondays, Thursdays and Fridays in term, 18+ | The tab-separated programme file its site reads, `semesters/<year>/<Spring\|Fall>/Program_….tsv` (this semester and the next). The file holds the club's working notes; only the status is read (cancelled rows left out, free ones marked). 60 kr plus a film club membership |
+| Oslo Filmrullklubb | Film prints in Laben at Kulturhuset, some Wednesdays and Fridays | The site's WordPress API: a post whose title has a film's year and a date is a screening (19:00). Screenings elsewhere and double bills are left out. 140 kr plus a film club membership, at the door |
 | Deichman Bjørvika | The main library's film screenings (Kinoen, Kinosalen), free | Its Hoopla ticket shop's public JSON API (`/api/public/v3.0/organizations/915950447`; behind a queue-it redirect that only needs cookies kept). The event list holds everything the library does; the film showings are those labelled "Filmvisning" / "Film og samtale" (the "Barnas kino:", "Film fra Sør:" and "Filmvisning:" prefixes and a trailing ". Lør kl. 14" are stripped from the title; year, running time and English subtitles come from the facts line in the description). A film-and-talk night or a double bill keeps its event name and is type Talks & events. Bookable when the event has ticket types (`available_ticket_types`), otherwise "Free tickets from <date>" (tickets open a week ahead, children's screenings the same morning). School and kindergarten "Utekino" screenings are for booked groups and left out. |
 | Sommerro | Hotel Sommerro's film evenings: a dinner, brunch or tea **package** and a film, prepaid | HTML: `/kultur/filmopplevelser/` has one block per screening (film, year, date, "(Utsolgt)" / "(Få plasser igjen)"); each series page gives what the package includes, which goes in each showing's note (not the film: it depends on the series). Sold out shows as "Sold out", a few left in the note. Booking is a widget on the site, so a showing links to its series page. |
 
@@ -52,6 +54,8 @@ are theirs, so the scrapers don't collect them, and a film not matched on TMDB h
 A film shown at more than one source is merged into one entry (normalised title, production year within ±1, so
 two different films with the same title stay separate). Version suffixes such as "– 70mm" and a
 trailing "(1946)" in the title are ignored when matching; the latter is used as the year.
+Another version ("Donnie Darko - Director's Cut", "... Extended Edition") is looked up by its full title first; if nothing matches, as the film itself, without comparing running times. It keeps its listing title.
+Matching doesn't settle anything for good. A year taken from the premiere only matches a film's own title. A match is thrown out as soon as the listing's production year and director both contradict it; the listing is matched again, never to that film, and taken off the film record it had joined (its showings, and plans for them, go with it).
 
 ## Meal packages
 
@@ -60,6 +64,32 @@ info) carries the tag **Meal + film** (🍽 on its showing), and Sommerro's note
 far more than a cinema ticket, so the tag keeps it from passing as a normal showing; it is also a format filter on the
 film page like IMAX. Films that only play as a meal package are never "new" or "newly announced" (they're always on
 offer), so they don't reach the email or What's new. Prices aren't published in a scrapable way, so none are shown.
+
+## Cheaper tickets (Oslo)
+
+The point is to make cheaper alternatives easy to spot, not to compare every price (scraper/prices.py).
+
+- **Cheap**: free, under 160 kr for an ordinary adult ticket, or half price with Kinoklubb. Babykino never counts (it is for
+  parents with babies); seniorkino does.
+- **Prices** are read from the ticket page at Cinemateket, Vega and Kunstnernes Hus (read again after 14 days; up to 250 pages
+  a run, soonest showings first). Deichman is free, Nordisk's seniorkino 120 kr. Other Nordisk and ODEON showings have no price:
+  Nordisk's seat page reserves seats just by being opened, and ODEON's booking page refuses automated visits.
+- **ODEON deal**: each run searches LetsDeal. While a deal runs, ODEON showings get its price and a link: the premium ticket for
+  IMAX, iSense, ScreenX, LUXE and VIP, the weekday ticket Monday to Thursday.
+- **Campaigns**: `scraper/campaigns.json`, kept by hand, a list of `{"from", "to", "price" or "half": true, "cinemas", "label",
+  "url", "need"}` (`need`: what it takes, if not everyone gets it; dates YYYY-MM-DD, `cinemas` empty for all). Den store kinodagen (first Saturday of November, Nordisk and ODEON) is built in.
+- **Kinoklubb** comes from Filmweb's flag on each showing.
+- **Film clubs** (Cinema Neuf, Oslo Filmrullklubb, and Vega Filmklubb, found by what Vega's film page says): the ticket
+  reads "* with film club membership", free or not, and the showing's page links to Norsk filmklubbforbund's sign-up (one
+  membership works at every club). The price shown is the ticket alone. Student-only clubs are not listed; Revier's
+  membership is free and is only mentioned in its note.
+- A price not everyone gets says so: the chip is hollow and the ticket reads "* with Kinoklubb" or "* with LetsDeal code"; a
+  solid chip is a price anyone pays.
+- On the site: a chip on the showing's ticket and page ("Free", "½ price", or the price when it is cheap, needs a code, or
+  is over 250 kr), an outlined percent mark after the details under a poster
+  when any showing it lists is cheap (a "Kinoklubb %" badge in its place when one is half price for members; the poster itself says
+  nothing about price), a **Cheap** toggle on a film's page when some of its showings are cheap and some
+  aren't, and a **Price: Cheap** filter (kept on the device; the email ignores it).
 
 ## Definitions
 
@@ -77,9 +107,9 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
 ## Site (GitHub Pages)
 
 - Poster grid; clicking a poster opens the film with all its showings grouped by day, each with a
-  ticket link. Deep link: `#film/<id>`. A Share button (the system share sheet on touch devices, "Copy link" on a computer) gives `f/<region>/<id>/` instead: a small generated page (scripts/write-film-pages.py, run by both deploy workflows) with that film's title, text and poster for link previews, which then opens the film; chat apps never see the `#` part.
+  ticket link. Deep link: `#film/<id>`. Its "…" menu also has **Google search** (the title and year, in a new tab). A Share button (the system share sheet on touch devices, "Copy link" on a computer) gives `f/<region>/<id>/` instead: a small generated page (scripts/write-film-pages.py, run by both deploy workflows) with that film's title, text and poster for link previews, which then opens the film; chat apps never see the `#` part.
 - Region switcher (Oslo / Westman / Winnipeg / Costa del Sol), remembered per browser; `?r=westman` links to a region.
-- **One grid with section headers, by when films play**: Playing from today (or tomorrow, or the picked day) · From later this week · From next week ·
+- **One grid with section headers, by when films play**: Playing from today (or tomorrow; a picked day says Playing on it) · From later this week · From next week ·
   Later in <month> · <month>… A film "starts" at its first showing, or its confirmed premiere if
   earlier. Films without a date are left out (they appear only when you search for them).
   - The first section is a chosen day, Today by default (so nothing asks you to pick); once nothing
@@ -95,8 +125,8 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
     showings on one day, "Today · 3 shows"; a single showing, just its day and time ("Tomorrow 19:00").
     It covers the showings that pass your filters, from the shown day on.
   - Picking a day shows the page as it will be then: that day's films first, with that day's
-    cinemas on the cards, then everything after it in the usual sections; films only
-    playing before it drop out, and a film opened from there starts at (and highlights) that day.
+    cinemas on the cards, and nothing from later days: the list ends with **Show all dates**,
+    which drops the day. Its section can't be collapsed. A film opened from there starts at (and highlights) that day.
     The section stays even when empty, saying nothing's on. The day isn't remembered: reloading
     goes back to Today; switching region keeps it. Searching ignores it.
 - **Feed** (reached from the Feed tab, `#feed`; replaces "What's new"): what happened lately, as posts, newest first (no day
@@ -166,7 +196,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
 - **Controls layout (one set of rules, every width)**: the All films / Watchlist / Friends switch has the first line.
   Search (placeholder "Search") and **Date** (always showing its name, to the right of search; the search field is
   what gives way) want the next line, with the **Filters** button (always first, on the left) and the filters in force
-  (chips, "Clear all" at the end; they scroll sideways when many): [Filters] [chips] [search] [Date]. When the chips
+  (chips, "Clear all" after the last; when they don't fit on one line they wrap onto more): [Filters] [chips] [search] [Date]. When the chips
   leave under 200px for search and Date there, those two move up beside the switch (on phones, onto a line of their
   own under it), and Filters and the chips stay together on the last line, directly above the films. The Filters
   button is never alone on a line unless chips are with it. Typing in search on a phone gives it the whole row.
@@ -198,7 +228,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
   Talks & events are opt-in; searching still finds every type); picking a specific cinema switches
   Tickets to "On sale", and going back to all cinemas switches it back to "All". Tickets
   (All / On sale / Not on sale yet) narrows the grid.
-- Filters live in a sidebar (a slide-in panel on narrow screens, with Reset and "Show N films" pinned
+- Filters live in a sidebar (a bottom sheet on narrow screens, closed by its backdrop, its button or by dragging it down, with Reset and "Show N films" pinned
   at the bottom): Order within sections (by date / best rated first / fewest showings first), Tickets,
   Types, Cinemas (two columns), and Oslo's language options.
 - Films without tickets on sale have dimmed posters and a "Not on sale yet" tag.
@@ -235,12 +265,10 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
   Searching always finds every type.
 - **Filters** panel: Sort films by (one choice), Tickets (one choice), Spoken language (one choice, where the region has
   dubbing: any / original language only, plus English or Norwegian audio in Costa del Sol) and Subtitles (Oslo:
-  any / English subtitles). The two are separate and can be combined and Cinemas (several; busiest first, with "Show more" once there are many; picked ones always show).
-  The filters in force show as one line of removable chips under the toolbar, with "Clear all". While any are on,
-  the Filters button moves from the search bar to the start of that line (one row with its chips); with none it is
-  back in the bar. Several cinemas make one chip ("5 cinemas"). The Filters button scrolls with the chips (sideways on phones and tablets; they wrap on
-  desktop), while "Clear all" stays pinned at the end of the line, where the panel is always
-  open and there is no button. Picking a cinema also sets
+  any / English subtitles), Genre (several, a film with any of them; TMDB's genres only, so they're the same everywhere and a film not matched on TMDB has none), Decade (several: 2020s back to 1970s and Before 1970; only decades with something on are offered, and a film of unknown year is hidden while one is picked; a listing without a year takes TMDB's). The two language choices are separate and can be combined and Cinemas (several; busiest first). Every pick-any-number filter with more than eight options lists the first six, and any picked, until "Show more".
+  The filters in force show as removable chips under the toolbar, with "Clear all". While any are on,
+  the Filters button moves from the search bar to the start of that line (its chips after it, wrapping onto more lines); with none it is
+  back in the bar. Several cinemas make one chip ("5 cinemas"). Picking a cinema also sets
   Tickets to "On sale" (the cinema counts are showings on sale), and clearing the cinemas resets it.
 - Norwegian-dub and English-subtitle filters are Oslo-only (hidden in Westman, ignored in its email).
 - Oslo Coming soon drops films that premiere within 14 days but only have showings elsewhere in
@@ -255,7 +283,7 @@ offer), so they don't reach the email or What's new. Prices aren't published in 
   On first sign-in the device's list is added to the account (existing accounts get it merged in).
 - **Not showing in <location>**: at the top of the Watchlist tab, above the day, a section of the watchlist films this location
   doesn't list (any more, or yet), **shut by default** (its header shows the count and a few titles; not remembered across reloads,
-  like other sections). Not while searching. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
+  like other sections). Not while searching, or with a date picked. The most recently shown here first ("Last shown 2 Nov"), then the rest by title ("No
   showings here"). **Only this location counts: nothing says where else a film plays or played.** Hearts work as usual; there's no
   hide button. The films are looked up with `resolve_films` (one call for all the ids, once per visit), so an old id still finds its
   film; needs Supabase configured (else the section isn't there). Films with no TMDB match show their title card and year only.
@@ -325,7 +353,9 @@ Data (Supabase):
 Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
 - **A film's id** is the first listing id it was ever seen with (e.g. `fw-EDI20261336`), frozen, and the same in every region. Every
   listing id it has had since is an alias. A new listing joins a known film through a known listing id, else its TMDB id, else its
-  IMDb id; never by title. Two known films that turn out to be one are merged: the newer points at the older, nothing is deleted.
+  IMDb id. By title only in one case: a listing with no TMDB or IMDb id takes the known film with the same title (or English
+  title) and year, when the running times agree and there is only one such film (small venues often list a film by its
+  Norwegian title alone). Two known films that turn out to be one are merged: the newer points at the older, nothing is deleted.
 - **In the JSON**, `id` is the film's id and `ids` every id it is known by (its id first, then its listing ids, then older aliases),
   so anything saved under an old id (watchlists, hidden films, links) still finds the film. Entries of one region that are the same
   film (same TMDB id, e.g. a film and its IMAX re-release) are one entry. Each showing has an `id`: `"<film id>|<start>|<cinema>"`
@@ -360,6 +390,12 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
   watchlists' unknown ids: one whose listing had a TMDB/IMDb match (`state/listing-history.json`) becomes an alias of the film
   known under that match, or a new (gone) film under that id, from TMDB (title and year; its card is then filled like any other),
   and its details fetched first. Ids with no match stay unknown. A browser-only watchlist can't be seen, so isn't recovered.
+- **Ratings by hand** (`extension/`): Letterboxd refuses the update job, so a browser extension reads the rating from film pages the
+  repository's owner opens themself, every film page, wanted or not; it never opens or fetches one. It lists the films in `ratings-wanted.json` (on sale, or already out elsewhere such as a re-release, and never asked,
+  a rating over a month old, or for a film out more than three months, over a year old and showing again; or no rating: weekly, but not before the premiere), under the ids cinecrab has for a film opened from the list, and saves each straight to the database (`lb_ratings`, through
+  `save_lb_rating`, which needs the extension's key). Ratings are matched by TMDB / IMDb id, so one saved early applies when
+  the film turns up. The site asks for its unrated films' ratings on load (the table can't be listed); the next update copies them to
+  the films' cards, for the email.
 - **Film information: three steps, each with one job** (each update):
   1. **Matching** (`external.enrich`, per listing): which film a listing is: its TMDB and IMDb ids, Rotten Tomatoes / Metacritic
      links and English title, by the careful rules above. `state/external.json` keeps only these matches.
@@ -425,7 +461,7 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
   the repo. The regions are listed once, in `REGIONS` (`scraper/build.py`); the workflows read it through `scripts/regions.py`.
 - **When something fails**: a region whose sources crash, or whose fresh data has under half the films of its last data file, keeps
   its last data and state (set `KINO_ACCEPT_DROP=1` to publish a real drop); the other regions, the deploy, the email and the state
-  save go ahead, and the run is marked failed at the end so it shows. The email goes out even if the site deploy failed. An email
+  save go ahead, and the run is marked failed at the end so it shows. The deploy gets a second try 30 s after a failure; the email only goes out once the site is deployed, so it never announces showings the site doesn't show yet. If both tries fail, the email waits for the next run that deploys (the state is still saved, and the email covers everything since the last one sent). An email
   that can't be sent is skipped (and the run marked failed); the others go out, and nobody gets the same email twice.
 - **GitHub Pages** hosts `site/` plus the generated `data/films.json`.
 - **Supabase** (free) stores accounts (email one-time-code auth, plus optional "Continue with Google" via Supabase OAuth with PKCE, hidden in the Home Screen app) and a `profiles` row per user:
@@ -435,6 +471,9 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
 
 ## Showings and "I'm going"
 
+On phones the film sheet is a card: it slides up, and is closed by dragging it down (from its top, or from anywhere once scrolled to
+the top), by its backdrop or by its Close button; a handle stands in for the ×. Going to a showing and back slides sideways.
+
 Clicking a showing no longer jumps to the ticket site. It opens that showing's own page inside the film sheet.
 This is the agreed design, and it is built: the pages, the Going card (I'm going, Seats, Invite), plans saved to the
 account (`plans`, see `supabase/schema.sql`: run it once in Supabase), friends' plans on showing pages and in the Feed's Coming up,
@@ -442,21 +481,44 @@ invite links, and guests. Signed out with no accounts available, plans stay on t
 
 **The page.** The film's header is drawn by one shared function (poster, title, details, Letterboxd pill, Watchlist, "…" menu,
 blurb), so the film sheet and a showing's page are identical above the divider. Below it, the showings zone changes: a
-"‹ All showings" pill sits where the cinema and format menus were, then the showing as an enlarged stub (big date, time and
-cinema, **Tickets** button top right, who's going and the tags in one row), then the Going card. Sold out or not on sale: the
-Tickets button shows the status instead. Every showing has its own link: `#film/<film id>/<time>|<cinema>`.
+"‹ All showings" pill sits where the cinema and format menus were (only when the film has other showings), then the showing's
+card: big date, time · cinema on one line, then hall, tags (red) and the cinema's note in small type, **Tickets** button
+top right, and the Going list in the same card. Sold out or not on sale: the Tickets button shows the status instead. Every
+showing has its own link: `#film/<film id>/<time>|<cinema>`. A film with only one showing opens straight on that showing's page.
+
+**One look for both.** The film's list and the showing page share a ticket look: in the list, each day is headed by its name
+only (Today, Tomorrow, Thu 27 Nov; no numeric date), and each showing is a rounded card, lightly tinted grey (between the page grey and white), with a thin outline and a dotted red
+("perforated") left edge, big time, bold cinema, then hall, tags, note, status and friends going. The showing page's card has
+the same tint and dotted edge. When you're going, the edge (and the list card's outline) turns green.
 
 **Going.** Personal, per showing, retractable at any time. One tap on **I'm going**; guests (not signed in) give a name first.
-Seats are optional: a **Row** box and a **Seats** box, shown everywhere as "Row: 4 / Seat: 7" in two small lines (kept in the `seats` column as `4|7–9`; older free text shows as just the seats), entered only after going, shown with your name to whoever can see you're going, never
+Seats are optional: a **Row** box and a **Seats** box, shown as a quiet line under the person's name ("Row 4 · Seats 7–8"), yours and everyone else's (kept in the `seats` column as `4|7–9`; older free text shows as just the seats), entered in the plan box (below), shown with your name to whoever can see you're going, never
 on the card itself.
 
-**Who sees it** (for now, simply public): marking yourself as going makes it visible to everyone who can reach the showing: friends
-(in their Feed and on the showing page) and anyone in your party (invite links, and the people they invite in turn). The page says so ("Others will see that you're going" before, "Others can see that you're going" after). There is no
-privacy control in the interface yet; the `tell_friends` column stays (always true) so it can be brought back as a switch later, along
-with "only people I invite". **Invite** is an action: it copies your private link (`?inv=<token>`), and joining through it puts
+**Who sees it.** Anyone who opens the showing (through an invite link, or friends who go too, since they join your party) sees
+that you're going; the plan box says so in a quiet line under your name at its top ("Anyone who opens this showing can see you're going."). The
+one choice is **Show in friends' feeds** (`tell_friends`, signed in only): a Yes | No pair, Yes green with a people icon, No grey
+with a lock, with one line under it that changes with it ("Shows in their Feed." / "Hidden from their Feed.").
+Yes also covers the film's showings and the daily email.
+
+**Your place in the list** is always the first tile under the "Going · N" heading (with **Invite someone ↗** at the heading's
+right once you're going, so it stays in view). Before you've joined it is a dashed tile: "Want to join?" / "Nobody is going yet."
+and **I'm going** (guests also get a name box, which they fill first). Nothing else is said there.
+
+**The plan box.** Tapping I'm going (or, once going, your tile) opens one box in its place, inside the showing's card (no second
+dialog): your circle and name with the line on who can see it, a little space, then each setting as its label (with a quiet line under it) at the
+left and its control at the right (Show in friends' feeds; Seats, "Optional", with Row and Seat(s) boxes, each named in small caps above it and with an
+example as placeholder, "4" / "7-9"), then a footer under a
+hairline with **Cancel** / **Save**, and once going also a red text **Not going** at the left. Nothing saves until Save (a guest's anonymous account is made
+on their first Save); Enter in a seat box is Save. Show in friends' feeds starts where you left it last time (kept on the device).
+Once going, your row looks like everyone else's (no box of its own), marked by a ring round your circle and a "You" tag: your name, seats under it, an outlined **✎ Edit** pill at the right, and under that "Visible here
+and in friends' feeds" (people icon) or "Visible on this showing only" (lock); guests just "Visible on this showing"; tapping the row anywhere opens the box. `save_plan` takes `p_tell`
+(null leaves it as it is, so an older page changing seats never shows friends a plan that wasn't).
+
+**Invite** is an action: it copies your private link (`?inv=<token>`), and joining through it puts
 someone in your party. There is no site-wide "everyone" level; admin pinned showings are a separate feature.
 
-**Taking yourself off** ("✓ Going" tapped again) deletes your plan, and your invite link goes with it. So when that would cut you off
+**Taking yourself off** (**Not going** in the plan box) deletes your plan, and your invite link goes with it. So when that would cut you off
 from the people going with you, the page asks first ("Not going after all?", the browser's own confirm, as for removing a friend):
 - **Others in your group who aren't your friends, and you didn't join through anyone's link** (e.g. guests you invited): "Anna and Jon
   are going with you through your invite link. If you take yourself off, your link stops working: you won't be able to see them here
@@ -480,14 +542,14 @@ token, who it joined through and the party; the daily email reads friends' plans
 - **Your seats** on a showing's page are on one line ("Row 4, Seats 7–9" and a pencil), like everyone else's, when your line has room
   for that and your whole name; otherwise in the two-line tag.
 
-**Feed.** "Coming up" (your plans and your friends', soonest first) sits at the top of the Films tab, above the filters, with a status per row: "✓ You're going" or "Anna, Dan going". Friends going also appear in the Feed as posts ("Anna is going to …"), and the Feed badge counts them. The film sheet's showing buttons carry a green check (you) and friends' initials.
+**Feed.** "Coming up" (your plans and your friends', soonest first) sits at the top of the Films tab, above the filters, with a status per row: "✓ You're going" or "Anna, Dan going". Signed in, your own "You're going" says whether it's in your friends' feeds: green with a people icon if it is, still green but with the lock in the plain text colour (black, or white in dark mode) if not (guests get the green check). Friends going also appear in the Feed as posts ("Anna is going to …"), and the Feed badge counts them. The film sheet's showing buttons carry a green check (you) and friends' initials.
 
 **How the pieces work**
 - Each plan has a private `invite_token`. **Invite** copies the showing link with `?inv=<token>`. Opening it (no account needed) calls
   `plan_by_invite(token)`: the inviter's name and seats, then anyone who joined through it, and a "Anna is going. Join in?" banner.
 - A guest gives a name, then tapping **I'm going** signs them in anonymously (`signInAnonymously`) and saves a plan whose `joined_via`
   is that token. If the schedule no longer has the showing, the page is rebuilt from the copy the plan kept.
-- **What's new:** `site/updates.json` is a list of `{at, title, bullets}`; each entry is a Feed post ("What's new in Cinecrab", dated by `at` like any post, no version numbers, nothing to dismiss) for 30 days, but only for people whose first visit on that device was before `at` (`kino:firstSeen`; a device that already has a watchlist or has seen the feed counts as old). The daily email shows entries since its last send in a "What's new in Cinecrab" section, never triggering an email by itself. To announce something, add an entry to the file.
+- **What's new:** `site/updates.json` is a list of `{at, title, bullets, images?}` (`images`: screenshots, `{src, dark, w, h, alt}`, files under `site/updates/`; the email shows the text only); each entry is a Feed post ("What's new in Cinecrab", dated by `at` like any post, no version numbers, nothing to dismiss) for 30 days, but only for people whose first visit on that device was before `at` (`kino:firstSeen`; a device that already has a watchlist or has seen the feed counts as old). The daily email shows entries since its last send in a "What's new in Cinecrab" section, never triggering an email by itself. To announce something, add an entry to the file.
 - **Daily email:** a "Friends are going" section lists showings friends said they're going to since the last email (it never triggers an email by itself). It reads them with the secret key through `plans_going_since()`.
 - **Invite link and merging:** `plan_by_invite(token)` returns the whole merged party, so one link also reveals the names and seats of friends of the host and their guests. Friend codes make a friendship instantly with no attempt limit; rate-limiting `redeem_friend_code` is a known follow-up.
 - **Merging:** when you go to a showing, your party is merged with the parties of your friends who are going to it (and with the invite you joined through), so everyone connected sees everyone, and friends of friends can reach each other's guests. Done inside `save_plan`.

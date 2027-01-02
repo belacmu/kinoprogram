@@ -53,6 +53,25 @@ def test_tmdb_arriving_later_merges_into_older_film():
     assert reg.new_aliases["cc-new"] == ("cm-old", "merged") and reg.merges.count(("cc-new", "cm-old")) == 1
 
 
+def test_listing_without_ids_takes_the_known_film_of_the_same_title_and_year():
+    reg = filmids.Registry()
+    filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["fw-shaun"], tmdb=1477104)]}, NOW)
+    reg = roundtrip(reg)
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-1"], shows=[("2027-01-24T12:00", "Deichman Bjørvika")])]}, LATER)
+    assert out["oslo"][0]["id"] == "fw-shaun", out["oslo"][0]["id"]
+    assert out["oslo"][0]["ext"] == {"tmdb": 1477104}, out["oslo"][0]["ext"]  # so it gets the poster and rating
+    # One registered on its own earlier joins it too.
+    reg.mint("dm-2", NOW)
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-2"])]}, LATER)
+    assert out["oslo"][0]["id"] == "fw-shaun"
+    # Another year, or two films of that name and year: not guessed.
+    out = filmids.resolve(reg, {"oslo": [film("Sauen Shaun", ["dm-3"], year="2015")]}, LATER)
+    assert out["oslo"][0]["id"] == "dm-3"
+    filmids.resolve(reg, {"oslo": [film("Twin", ["a"], tmdb=1), film("Twin", ["b"], tmdb=2)]}, NOW)
+    out = filmids.resolve(reg, {"oslo": [film("Twin", ["dm-4"])]}, LATER)
+    assert out["oslo"][0]["id"] == "dm-4"
+
+
 def test_different_tmdb_never_merged():
     reg = filmids.Registry()
     filmids.resolve(reg, {"oslo": [film("A", ["fw-a"], tmdb=1), film("B", ["fw-b"], tmdb=2)]}, NOW)
@@ -190,6 +209,43 @@ def test_merged_film_keeps_both_cards():
     reg.films["fw-h1"]["meta"] = {"poster": "https://p"}
     reg.merge("fw-h2", "fw-h1")
     assert reg.films["fw-h1"]["meta"] == {"poster": "https://p", "blurb": "Cops.", "last": {"oslo": "2026-11-16"}}
+
+
+def test_a_refused_listing_is_taken_off_the_wrong_film():
+    reg = filmids.Registry()
+    wrong = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=1417668, shows=[("2027-02-17T18:00", "Cinemateket")])
+    filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668), wrong]}, NOW)
+    reg = roundtrip(reg)
+    reg.films["fw-new"]["meta"] = {"director": "George Lucas", "runtime": 121, "released": "2027-05-26", "lb": "star-wars-starfighter"}
+    sid = next(iter(reg.shows))
+    right = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=11, shows=[("2027-02-17T18:00", "Cinemateket")])
+    right["rejected"] = {1417668, "tt28069611"}
+    out = filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668), right]}, LATER)["oslo"]
+    sf, sw = out
+    assert sf["id"] == "fw-new" and sw["id"] == "fw-star" and not set(sf["ids"]) & set(sw["ids"]), (sf["ids"], sw["ids"])
+    assert reg.films["fw-new"]["tmdb"] == 1417668 and reg.films["fw-star"]["tmdb"] == 11
+    assert reg.films["fw-new"]["meta"] == {"released": "2027-05-26", "lb": "star-wars-starfighter"}
+    assert sw["shows"][0]["id"] == sid and reg.shows[sid][0] == "fw-star"  # the same showing, so plans follow
+    assert reg.new_aliases["cm-star-wars"] == ("fw-star", "listing")
+    json.dumps(out)  # the films go into the data files as they are
+
+    # The listing was moved but its region's showings weren't written: the next run still moves them.
+    reg.shows[sid] = ("fw-new", *reg.shows[sid][1:])
+    again = film("Star Wars", ["fw-star", "cm-star-wars"], tmdb=11, shows=[("2027-02-17T18:00", "Cinemateket")])
+    again["rejected"] = {1417668}
+    out = filmids.resolve(reg, {"oslo": [again]}, LATER)["oslo"]
+    assert out[0]["shows"][0]["id"] == sid and reg.shows[sid][0] == "fw-star" and "rejected" not in out[0]
+
+
+def test_a_film_named_after_the_wrong_listing_is_corrected():
+    reg = filmids.Registry()
+    filmids.resolve(reg, {"oslo": [film("Star Wars", ["cm-star-wars"], tmdb=1417668)]}, NOW)
+    filmids.resolve(reg, {"oslo": [film("Starfighter", ["fw-new"], tmdb=1417668)]}, LATER)
+    right = film("Star Wars", ["cm-star-wars"], tmdb=11)
+    right["rejected"] = {1417668}
+    out = filmids.resolve(reg, {"oslo": [right, film("Starfighter", ["fw-new"], tmdb=1417668)]}, LATER)["oslo"]
+    assert [f["id"] for f in out] == ["cm-star-wars", "fw-new"] and len(out) == 2, [f["ids"] for f in out]
+    assert reg.films["cm-star-wars"]["tmdb"] == 11 and reg.films["fw-new"]["tmdb"] == 1417668
 
 
 if __name__ == "__main__":

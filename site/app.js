@@ -43,6 +43,10 @@ const hhmm = (t) => t.slice(11, 16);
 // ---------------------------------------------------------------- state
 // One grid of films grouped by when they play; what went on sale or was announced lately is in "What's new".
 const TIX = [["all", "All"], ["on", "On sale"], ["off", "Not on sale yet"]];
+const DECADES = [["2020", "2020s"], ["2010", "2010s"], ["2000", "2000s"], ["1990", "1990s"], ["1980", "1980s"], ["1970", "1970s"], ["older", "Before 1970"]];
+// Genres are TMDB's (scraper/details.py), so they read the same everywhere.
+const hasGenre = (f, picked) => (f.genres || []).some((g) => picked.includes(g));
+const decadeOf = (f) => (!f.year ? "" : +f.year < 1970 ? "older" : String(f.year - (f.year % 10)));  // "" when the year isn't known
 // Order of films inside each section.
 const WITHIN = [["rating", "Best rated first"], ["date", "By date"], ["fewest", "Fewest showings first"]];
 const DEFAULT_HIDE = ["short", "stage", "talk"];  // by default only films are shown
@@ -62,8 +66,11 @@ const state = {
   data: null,
   region: REGIONS.some((r) => r.key === urlRegion) ? urlRegion : local.get("region", "oslo"),
   tix: local.get("tix", "all"),
+  genres: local.get("genres", []),    // genres picked (kept on this device): a film with any of them; none = all
+  decades: local.get("decades", []),  // release decades picked (kept on this device); none = all
   within: local.get("within2", "rating"),
   onlyWatch: false,
+  cheap: local.get("cheap", false),  // Oslo: only cheap showings (kept on this device, like the Tickets filter)
   friendSel: [],        // Friends tab, in the filters: ids of the friends picked (none = all friends)
   page: "films",        // the films list (default) or the feed
   friendEvents: [],     // what friends added to their watchlists: {id, name, film, at}
@@ -78,20 +85,22 @@ const state = {
   collapsed: new Set(), // "view:sectionKey" of collapsed sections; deliberately not remembered across reloads
   showAll: false,       // film sheet: show showings hidden by filters
   sheetCinemas: new Set(), // film sheet: cinema tags clicked to narrow its showings
+  sheetCheap: false,      // film sheet: only its cheap showings
   sheetTags: new Set(),    // film sheet: format tags (IMAX, Engelsk tekst, …) picked to narrow its showings, by tagKey
   sheetDay: "",            // film sheet: the one day whose showings are listed; "" = all days
   user: null,           // { id, email }
   pendingEmail: (() => { try { return sessionStorage.getItem("kino:pendingEmail") || ""; } catch { return ""; } })(),
   profile: null,        // { subscribed, ... }
   blurbOpen: "",        // film sheet: the film whose description is expanded
-  cinemasOpen: false,   // filter panel: all cinemas listed, not just the busiest
+  openGroups: new Set(), // filter panel: the long lists of options shown in full ("Show more")
   friends: [],          // [{ id, name, list: Set of film ids }]: people who added each other by code
   friendsAt: 0,          // when the friends were last loaded
   guest: null,          // an anonymous account made by joining someone's showing: {id}. Counts for plans, not as being signed in
   friendPlansAll: [], friendPlansAt: 0,  // friends' upcoming plans (friends_plans), every region
   invite: null,         // the invite link being looked at: {token, rows: who is going through it}
   updates: [],           // what's new in Cinecrab (site/updates.json)
-  seatsOpen: "",         // the plan whose seats are being edited
+  goDraft: null,         // the open plan box's unsaved choices: {id, tell, row, seats}
+  goOpen: "",            // the showing whose plan box is open: setting up "I'm going", or (once going) changing it
   inviteLoading: "",     // the invite token being fetched
   friendsError: false,  // the last load failed
   acctView: "",         // account dialog: "" = settings, "friends" = the friends screen
@@ -110,7 +119,36 @@ function showMatches(s, now) {
   if (state.region === "costadelsol" && p.audioEnNo && !UNDERSTOOD_AUDIO.includes(s.lang)) return false;  // English or Norwegian audio
   if (DUBBING_REGIONS.includes(state.region) && p.hideDubbed && s.dub) return false;  // "Original language only"
   if (state.region === "oslo" && p.englishSubs && !s.en) return false;
+  if (cheapOnly() && !isCheap(s)) return false;
   return true;
+}
+// Cheaper tickets, Oslo (scraper/prices.py; SPEC.md, "Cheaper tickets"). Babykino is for parents with babies, so it never counts.
+const CHEAP_MAX = 160, DEAR_OVER = 250;
+const cheapOnly = () => state.region === "oslo" && state.cheap;
+const isBaby = (s) => s.tags.some((t) => /babykino/i.test(t));
+const isCheap = (s) => !isBaby(s) && !!(s.kk || s.offer?.half || (s.price != null && s.price < CHEAP_MAX));
+// What a showing's ticket says: a price only when it's cheap, takes a step to get, or is well above normal.
+function priceMark(s) {
+  if (isBaby(s)) return "";
+  const p = s.price;
+  if (p === 0) return "Free";
+  if (s.kk || (p == null && s.offer?.half)) return "½ price";
+  return p != null && (p < CHEAP_MAX || p > DEAR_OVER || s.offer) ? `${p} kr` : "";
+}
+// What it takes to get the price shown, when not everyone does: a membership, or a code to buy first. The chip is then
+// hollow, and the ticket says what it takes; a solid chip is a price anyone pays.
+const priceNeeds = (s) => !priceMark(s) ? "" : s.club ? "film club membership" : s.price === 0 ? "" : s.kk ? "Kinoklubb" : s.offer?.need || "";
+const priceMarkHtml = (s) => priceMark(s) ? `<span class="pr${isCheap(s) ? "" : " dear"}${priceNeeds(s) ? " cond" : ""}">${esc(priceMark(s))}</span>` : "";
+// On the showing's own page the chip sits by the date; under the showing's details, what it takes and where to get it.
+const KINOKLUBB_URL = "https://www.kinoklubb.no/";
+const FILMCLUB_URL = "https://www.filmklubbmedlem.no/registrer";  // Norsk filmklubbforbund: one membership works at every club
+function priceHowHtml(s) {
+  if (!priceMark(s)) return "";
+  const link = (label, url) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
+  const how = [s.offer ? [s.offer.need, link(s.offer.label, s.offer.url)] : null, s.kk ? [true, link("Kinoklubb members only", KINOKLUBB_URL)] : null,
+    s.club ? [true, link("Film club members only. One membership covers all clubs", FILMCLUB_URL)] : null]
+    .filter(Boolean).map(([condition, html]) => `<div>${condition ? "* " : ""}${html}</div>`);
+  return how.length ? `<div class="how">${how.join("")}</div>` : "";
 }
 const isWatched = (f) => f.ids.some((id) => state.watchlist.has(id));
 // The watchlist is one list across regions (ids are per cinema listing); only the films in the region being viewed count.
@@ -215,8 +253,12 @@ function chosenDay(today) {
   return next ? next.slice(0, 10) : today;
 }
 const DAY_KEY = "0000";
-// "from", since the section is when these films start playing
-const dayTitle = (chosen, today) => `Playing from ${chosen === today || chosen === addDays(today, 1) ? dayLabel(chosen).toLowerCase() : dayLabel(chosen)}`;
+// "on" for a picked day, which lists that day only; "from" otherwise, with later dates following
+function dayTitle(chosen, today) {
+  const near = chosen === today || chosen === addDays(today, 1), day = near ? dayLabel(chosen).toLowerCase() : dayLabel(chosen);
+  if (chosen !== pickedDay(today)) return `Playing from ${day}`;
+  return near ? `Playing ${day}` : `Playing on ${day}`;
+}
 // Section labels for the "When it's playing" view. The first section is the chosen day (today unless another is
 // picked); the rest group films by their next showing after it, so picking a day shows the page as it will be then.
 function whenSection(row, today, chosen = today) {
@@ -253,6 +295,7 @@ function filmShows(f, now, from, q = "", all = false) {
   if (!all && state.onlyFriends && !friendsShown(f).length) return null;
   const shows = f.shows.filter((s) => s.t >= from && showMatches(s, now));
   if (f.shows.length && !shows.length) return null; // has showings, none match the filters
+  if (cheapOnly() && !shows.length && !q) return null;  // nothing on sale or announced yet: no cheap showing to list
   const bookable = shows.filter((s) => s.ticket);
   const onSale = f.status === "on_sale" && bookable.length > 0;
   if (!all && state.tix === "on" && !onSale) return null;
@@ -269,12 +312,14 @@ function buildRows() {
   const rows = [];
   for (const f of state.data.films) {
     // A picked day hides everything before it: only showings from that day on count.
+    if (state.decades.length && !state.decades.includes(decadeOf(f))) continue;  // a film of unknown year is in none
+    if (state.genres.length && !hasGenre(f, state.genres)) continue;
     const m = filmShows(f, now, later ? chosen + "T00:00" : now, q);
     if (!m) continue;
     const row = { f, shows: m.shows, onSale: m.onSale, hidden: isHidden(f), watched: isWatched(f), start: startDay(f, m.all) };
     if (!row.start && !q) continue; // undated films only turn up when you search for them
-    if (pickedDay(today) && !row.shows.length && row.start < chosen) continue;  // premiered before the picked day, nothing since
     row.sec = whenSection(row, today, chosen);
+    if (dayMode() && pickedDay(today) && row.sec.key !== DAY_KEY) continue;  // a picked day lists that day only
     if (later && row.sec.key === DAY_KEY) row.dayShows = row.shows.filter((s) => s.t.startsWith(chosen));
     rows.push(row);
   }
@@ -306,6 +351,9 @@ function activeFilters() {
     + (myCinemas().length ? 1 : 0)
     + (DUBBING_REGIONS.includes(state.region) && state.prefs.hideDubbed ? 1 : 0)
     + (state.region === "oslo" && state.prefs.englishSubs ? 1 : 0)
+    + (cheapOnly() ? 1 : 0)
+    + (state.decades.length ? 1 : 0)
+    + (state.genres.length ? 1 : 0)
     + (state.region === "costadelsol" && state.prefs.audioEnNo ? 1 : 0)
     + (state.onlyFriends && state.friendSel.length ? 1 : 0);
 }
@@ -399,7 +447,7 @@ function renderControls() {
   renderFilters();
 }
 
-const CINEMAS_COLLAPSE_AT = 8, CINEMAS_SHOWN = 6;  // more cinemas than this: only the busiest few are listed until "Show more"
+const OPTIONS_COLLAPSE_AT = 8, OPTIONS_SHOWN = 6;  // a filter with more options than this lists only the first few until "Show more"
 function renderFilters() {
   const now = localNow(), cinemaCounts = {};
   for (const f of state.data?.films || []) for (const s of f.shows) if (s.ticket && s.t >= now) cinemaCounts[s.cinema] = (cinemaCounts[s.cinema] || 0) + 1;
@@ -408,10 +456,17 @@ function renderFilters() {
   const radio = (attrs, checked, label) => `<label class="radio"><input type="radio" ${attrs}${checked ? " checked" : ""}><span>${label}</span></label>`;
   const ck = (attrs, checked, label, n) =>
     `<label class="opt-chip"><input type="checkbox" ${attrs}${checked ? " checked" : ""}><span>${label}</span>${n != null ? `<span class="n">${n}</span>` : ""}</label>`;
-  // Cinemas, busiest first. With many, only the busiest few (and any that are picked) show until "Show more".
+  // A pick-any-number filter's options ([value, label, count], most relevant first) with its "Show more" and "Clear
+  // selection". One rule for every such filter: a long list shows its first few, and any that are picked, until opened.
+  const group = (key, attr, options, picked) => {
+    const long = options.length > OPTIONS_COLLAPSE_AT, open = state.openGroups.has(key);
+    const listed = long && !open ? options.filter(([v], i) => i < OPTIONS_SHOWN || picked.includes(v)) : options, more = options.length - listed.length;
+    return `<div class="chips">${listed.map(([v, l, n]) => ck(`data-f="${attr}" value="${esc(v)}"`, picked.includes(v), esc(l), n)).join("")}</div>
+      <div class="fgrow">${long && (more || open) ? `<button class="linkbtn" data-f="more" value="${key}">${more ? `Show ${more} more` : "Show fewer"}</button>` : ""}
+      ${picked.length ? `<button class="linkbtn" data-f="${key}-clear">Clear selection</button>` : ""}</div>`;
+  };
+  // Cinemas, busiest first.
   const order = [...(state.data?.cinemas || [])].sort((a, b) => (cinemaCounts[b] || 0) - (cinemaCounts[a] || 0) || a.localeCompare(b));
-  const collapsed = order.length > CINEMAS_COLLAPSE_AT && !state.cinemasOpen;
-  const listed = collapsed ? order.filter((c, i) => i < CINEMAS_SHOWN || mine.includes(c)) : order, more = order.length - listed.length;
   // Spoken language and subtitles are separate choices (they can be combined). Spoken: any, original language only (not dubbed)
   // and, in Costa del Sol, English or Norwegian audio. Subtitles (Oslo): any, or only showings with English subtitles.
   const spokenNow = state.region === "costadelsol" && state.prefs.audioEnNo ? "audio" : state.prefs.hideDubbed ? "original" : "any";
@@ -419,12 +474,20 @@ function renderFilters() {
     ...(state.region === "costadelsol" ? [["audio", "English or Norwegian audio", "Spoken in English or Norwegian"]] : [])];
   const subsOptions = [["any", "Any", ""], ["subs", "English subtitles", "Only showings with English subtitles"]];
   const radioD = (attrs, checked, label, desc) => `<label class="radio"><input type="radio" ${attrs}${checked ? " checked" : ""}><span>${label}${desc ? `<small>${desc}</small>` : ""}</span></label>`;
+  // Decades with something on (and any picked), counted over the kinds of film that are listed.
+  const decadeCounts = {}, genreCounts = {};
+  for (const f of state.data?.films || []) {
+    if ((state.prefs.hideKinds || []).includes(f.kind || "film") || !f.shows.some((s) => s.t >= now)) continue;
+    decadeCounts[decadeOf(f)] = (decadeCounts[decadeOf(f)] || 0) + 1;
+    for (const g of f.genres || []) genreCounts[g] = (genreCounts[g] || 0) + 1;
+  }
+  const genres = [...new Set([...Object.keys(genreCounts), ...state.genres])].sort((a, b) => (genreCounts[b] || 0) - (genreCounts[a] || 0) || a.localeCompare(b));
+  const decades = DECADES.filter(([v]) => decadeCounts[v] || state.decades.includes(v));
   const focused = document.activeElement?.closest?.("#filtersBody") ? document.activeElement.dataset.f + "|" + (document.activeElement.value || "") : "";
   $("filtersBody").innerHTML = `
     <fieldset class="fg"${state.onlyFriends && state.friends.length ? "" : " hidden"}><legend>Friends <span class="hint">${state.friendSel.length ? `${state.friendSel.length} chosen` : "All"}</span></legend>
       <div class="fghint">Pick one or more. The numbers are films here on their watchlist.</div>
-      <div class="chips">${state.friends.map((fr) => ck(`data-f="friend" value="${esc(fr.id)}"`, state.friendSel.includes(fr.id), esc(shortName(fr.name)), (state.data?.films || []).filter((f) => f.ids.some((i) => fr.list.has(i))).length)).join("")}</div>
-      ${state.friendSel.length ? `<div class="fgrow"><button class="linkbtn" data-f="friends-clear">Clear selection</button></div>` : ""}
+      ${group("friends", "friend", state.friends.map((fr) => [fr.id, shortName(fr.name), (state.data?.films || []).filter((f) => f.ids.some((i) => fr.list.has(i))).length]), state.friendSel)}
     </fieldset>
     <fieldset class="fg"><legend>Sort films by</legend>
       <div class="fghint">Within each group of films.</div>
@@ -433,17 +496,25 @@ function renderFilters() {
     <fieldset class="fg"><legend>Tickets</legend>
       ${TIX.map(([v, l]) => radio(`name="tix" data-f="tix" value="${v}"`, state.tix === v, l)).join("")}
     </fieldset>
+    <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Price</legend>
+      ${radioD('name="price" data-f="price" value="any"', !state.cheap, "Any", "")}
+      ${radioD('name="price" data-f="price" value="cheap"', state.cheap, "Cheap", `Under ${CHEAP_MAX} kr, or half price with Kinoklubb`)}
+    </fieldset>
     <fieldset class="fg"${DUBBING_REGIONS.includes(state.region) ? "" : " hidden"}><legend>Spoken language</legend>
       ${spokenOptions.map(([v, l, d]) => radioD(`name="spoken" data-f="spoken" value="${v}"`, spokenNow === v, l, d)).join("")}
     </fieldset>
     <fieldset class="fg"${state.region === "oslo" ? "" : " hidden"}><legend>Subtitles</legend>
       ${subsOptions.map(([v, l, d]) => radioD(`name="subs" data-f="subs" value="${v}"`, (state.prefs.englishSubs ? "subs" : "any") === v, l, d)).join("")}
     </fieldset>
+    <fieldset class="fg"${genres.length ? "" : " hidden"}><legend>Genre <span class="hint">${state.genres.length ? `${state.genres.length} chosen` : "All"}</span></legend>
+      ${group("genres", "genre", genres.map((g) => [g, g, genreCounts[g] || 0]), state.genres)}
+    </fieldset>
+    <fieldset class="fg"${decades.length ? "" : " hidden"}><legend>Decade <span class="hint">${state.decades.length ? `${state.decades.length} chosen` : "All"}</span></legend>
+      ${group("decades", "decade", decades.map(([v, l]) => [v, l, decadeCounts[v] || 0]), state.decades)}
+    </fieldset>
     <fieldset class="fg"><legend>Cinemas <span class="hint">${mine.length ? `${mine.length} chosen` : "All"}</span></legend>
       <div class="fghint">${state.data ? "Pick one or more. The numbers are showings on sale." : "Loading the cinemas…"}</div>
-      <div class="chips">${listed.map((c) => ck(`data-f="cinema" value="${esc(c)}"`, mine.includes(c), esc(c), cinemaCounts[c] || 0)).join("")}</div>
-      <div class="fgrow">${more ? `<button class="linkbtn" data-f="cinemas-more">Show ${more} more</button>` : state.cinemasOpen && order.length > CINEMAS_COLLAPSE_AT ? `<button class="linkbtn" data-f="cinemas-more">Show fewer</button>` : ""}
-      ${mine.length ? `<button class="linkbtn" data-f="cinemas-clear">Clear selection</button>` : ""}</div>
+      ${group("cinemas", "cinema", order.map((c) => [c, c, cinemaCounts[c] || 0]), mine)}
     </fieldset>
 `;
   $("filtersReset").hidden = !activeFilters();
@@ -500,10 +571,12 @@ function cardMeta(row) {
 }
 
 let posterEager = 0;  // the first posters of a render load at once; the rest as they near the screen
+// The title on a poster with no image. --n, its longest word's length, shrinks the type until that word fits (.ph in style.css).
+const phText = (title) => `<span style="--n:${Math.max(1, ...title.split(/[\s-]+/).map((w) => w.length))}">${esc(title)}</span>`;
 function posterHtml(f) {
   return `<div class="poster">${f.poster
     ? `<img ${posterEager-- > 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} src="${esc(f.poster)}" alt="" onerror="${f.poster2 ? `this.onerror=function(){this.remove()};this.src='${esc(f.poster2)}'` : "this.remove()"}">`
-    : ""}<div class="ph"${f.poster ? ' aria-hidden="true" style="z-index:-1"' : ""}>${esc(titleOf(f))}</div></div>`;
+    : ""}<div class="ph"${f.poster ? ' aria-hidden="true" style="z-index:-1"' : ""}>${phText(titleOf(f))}</div></div>`;
 }
 
 // Letterboxd rating on the poster: the number, then a star (the star only ever means a rating).
@@ -517,6 +590,8 @@ function ratingHtml(f) {
 const moreIcon = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="19" cy="12" r="1.9" fill="currentColor"/></svg>`;
 const shareIcon = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const linkIcon = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const searchIcon = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+const googleUrl = (f) => `https://www.google.com/search?q=${encodeURIComponent([titleOf(f), f.year].filter(Boolean).join(" "))}`;
 // The system share sheet on phones and tablets (touch); on a computer a plain "Copy link", as most sites do.
 const canShare = !!navigator.share && matchMedia("(pointer: coarse)").matches;
 const heart = (filled) => `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2 0 3.6 1 5.3 3 1.7-2 3.3-3 5.3-3 3.7 0 5.8 3.8 4.3 7.2C19.5 16.3 12 21 12 21z" fill="${filled ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`;
@@ -543,6 +618,21 @@ function friendsStack(f) {
   return `<span class="fstack" role="img" aria-label="${esc(friendsLine(fs))}" title="${esc(friendsLine(fs))}">${dots}</span>`;
 }
 
+// A poster's price mark, after its details: a circled percent sign when a showing it lists is cheap; when one of them is half
+// price for members, a "Kinoklubb %" badge instead.
+const PERCENT = `<path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/>`;
+// The space before the mark is its own (wider) one: it vanishes when the mark starts a line, and the mark then sits a touch left
+// of the text, so that its rounded edge looks aligned with it.
+const MARK_GAP = `<span class="mgap"> </span>`;
+function saleMarkHtml(row) {
+  if (state.region !== "oslo" || row.ghost) return "";
+  const now = localNow(), day = dayMode() ? pickedDay(now.slice(0, 10)) : "";
+  const shows = (row.shows || row.f.shows || []).filter((s) => !isBaby(s) && s.t >= now && (!day || s.t.startsWith(day)));
+  if (shows.some((s) => s.kk)) return `${MARK_GAP}<span class="club">Kinoklubb<svg viewBox="6 6 12 12" aria-hidden="true">${PERCENT}</svg></span>`;
+  if (!shows.some(isCheap)) return "";
+  return `${MARK_GAP}<span class="sale" role="img" aria-label="Has cheap showings" title="Has cheap showings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/>${PERCENT}</svg></span>`;
+}
+
 function cardHtml(row) {
   const { f } = row;
   const flag = (isNew(f) ? `<span class="flag">New</span>` : "") + (KIND_BADGE[f.kind] ? `<span class="kind">${KIND_BADGE[f.kind]}</span>` : "")
@@ -551,7 +641,7 @@ function cardHtml(row) {
   const on = isWatched(f);
   return `<li class="card${row.onSale ? "" : " nosale"}${row.hidden ? " hid" : ""}" data-id="${esc(f.id)}">
     <a href="#film/${esc(f.id)}">${posterHtml(f).replace('<div class="poster">', `<div class="poster">${flag}${friendsStack(f)}`)}
-      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}</div></a>
+      <h3>${esc(titleOf(f))}</h3><div class="m">${row.meta ?? cardMeta(row)}${saleMarkHtml(row)}</div></a>
     <button class="star${on ? " on" : ""}" data-star="${esc(f.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from" : "Add to"} watchlist" title="${on ? "On your watchlist" : "Add to watchlist"}">${heart(on)}</button>
   </li>`;
 }
@@ -565,7 +655,9 @@ function renderGrid() {
     if (!sections.length || sections.at(-1).key !== r.sec.key) sections.push({ key: r.sec.key, label: r.sec.label, rows: [] });
     sections.at(-1).rows.push(r);
   }
-  const isCollapsed = (s) => sectionShut(s.key);
+  const picked = dayMode() ? pickedDay(localNow().slice(0, 10)) : "";
+  const isFixed = (s) => !!picked && s.key === DAY_KEY;  // the picked day's section can't be collapsed
+  const isCollapsed = (s) => !isFixed(s) && sectionShut(s.key);
   let empty = "No films match these filters.", offerClear = true;  // "Clear filters" only when the filters are why nothing shows
   if (state.q.trim()) empty = `Nothing matching “${esc(state.q.trim())}” in ${esc(state.data.location)}'s listings yet.`;
   else if (state.onlyWatch && !state.watchlist.size) { empty = "Your watchlist is empty. Tap the heart on any poster to add it; it'll be highlighted when tickets go on sale."; offerClear = false; }
@@ -577,9 +669,9 @@ function renderGrid() {
   const today = localNow().slice(0, 10), chosen = chosenDay(today);
   const withDay = dayMode() && !(state.onlyWatch && !watchedHere()) && !(state.onlyFriends && !friendsHere());
   if (withDay && sections[0]?.key !== DAY_KEY) sections.unshift({ key: DAY_KEY, label: dayTitle(chosen, today), rows: [] });
-  // Watchlist tab: films on it that this location doesn't list, above everything, shut until opened. Not while searching.
+  // Watchlist tab: films on it that this location doesn't list, above everything, shut until opened. Not while searching or with a date picked.
   const listed = sections.length;
-  if (state.onlyWatch && !state.q.trim()) {
+  if (state.onlyWatch && !state.q.trim() && !picked) {
     ensureGhosts();
     const gone = goneHere();
     if (gone.length) sections.unshift({ key: GONE_KEY, label: `Not showing in ${state.data.location}`, rows: gone.map((g) => ({ f: g, ghost: true, onSale: false, hidden: false, meta: ghostMeta(g) })) });
@@ -596,16 +688,20 @@ function renderGrid() {
   renderFriendsDialog();
   renderWatchInvite();
   renderActiveChips();
-  $("grid").innerHTML = sections.length ? sections.map((s, i) => {
+  // A picked day ends here: rather than running on into later dates, offer to drop it.
+  const dayEnd = picked ? `<p class="dayend"><button type="button" class="btn dark small" data-dayclear>Show all dates</button></p>` : "";
+  $("grid").innerHTML = (sections.length ? sections.map((s, i) => {
     const shut = isCollapsed(s), isDay = withDay && s.key === DAY_KEY;
     const peek = shut ? `<span class="peek">${esc(s.rows.slice(0, 4).map((r) => titleOf(r.f)).join(" · "))}${s.rows.length > 4 ? " …" : ""}</span>` : "";
+    const title = `<span class="lbl">${esc(s.label)}</span> <span class="n">${s.rows.length}</span>`;
+    const head = isFixed(s) ? `<div class="fixed">${title}</div>` : `<button data-sec="${i}" aria-expanded="${!shut}" aria-controls="secgrid-${i}">
+        ${title}${peek}<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </button>`;
     return `<section class="sec${shut ? " shut" : ""}" id="sec-${i}">
-      <h2 class="sech"><button data-sec="${i}" aria-expanded="${!shut}" aria-controls="secgrid-${i}">
-        <span class="lbl">${esc(s.label)}</span> <span class="n">${s.rows.length}</span>${peek}<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </button></h2>
+      <h2 class="sech">${head}</h2>
       ${shut ? "" : isDay && !s.rows.length ? `<p class="dayempty">${esc(dayEmpty)}${clearBtn(false)}</p>` : `<ul class="grid" id="secgrid-${i}">${s.rows.map(cardHtml).join("")}</ul>`}</section>`;
   }).join("") + (!listed && empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "")
-    : empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "";
+    : empty ? `<p class="empty">${empty}${offerClear || q ? clearBtn(true) : ""}</p>` : "") + dayEnd;
   const hk = hiddenKindsLine();
   $("hiddenKinds").hidden = !hk;
   $("hiddenKinds").innerHTML = hk;
@@ -868,8 +964,10 @@ function markFeedSeen() {
   local.set("feedSeen", feedLatest);
   if (state.user && state.profile) { state.prefs.feedSeen = feedLatest; savePrefs(); }  // the account remembers it too
 }
+// An update's screenshots: [{src, dark?, w, h, alt}], files of the site (w and h: the size to show it at).
+const updateShots = (u) => (u.images || []).map((i) => `<picture class="upshot">${i.dark ? `<source media="(prefers-color-scheme: dark)" srcset="${esc(i.dark)}">` : ""}<img loading="lazy" src="${esc(i.src)}" width="${+i.w}" height="${+i.h}" alt="${esc(i.alt || "")}"></picture>`).join("");
 function postHtml(p) {
-  if (p.type === "update") return `<article class="post"><header class="phead"><span class="pico k-update"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">${FEED_ICONS.update}</svg></span><div class="ptext"><strong>What's new in Cinecrab</strong><time>${esc(ago(p.at))}</time></div></header>${(p.update.bullets || []).length ? `<ul class="uplist">${p.update.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}</article>`;
+  if (p.type === "update") return `<article class="post"><header class="phead"><span class="pico k-update"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">${FEED_ICONS.update}</svg></span><div class="ptext"><strong>What's new in Cinecrab</strong><time>${esc(ago(p.at))}</time></div></header>${(p.update.bullets || []).length ? `<ul class="uplist">${p.update.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}${updateShots(p.update)}</article>`;
   if (p.type === "going") return `<article class="post"><header class="phead"><span class="fdot" style="--h:${friendHue(p.actor.id)}">${esc(initialsOf(p.actor.name))}</span><div class="ptext"><strong>${postText(p)}</strong><time>${esc(ago(p.at))}</time></div></header><div class="cu cuin"><ul class="curows">${p.shows.map((r) => comingRow(r)).join("")}</ul></div></article>`;
   const open = state.feedOpen.has(p.key), n = p.rows.length, shown = open ? p.rows : p.rows.slice(0, postShown());
   const icon = p.type === "friend"
@@ -903,10 +1001,11 @@ function renderSkeleton() {
 // One showing as a row: poster | date, time · cinema (+ who is going), film. Opens the showing. For Coming up and for feed posts.
 function comingRow(r, compact) {
   const f = findFilm(r.film), d = asDate(r.at);
-  const poster = compact ? "" : f ? posterHtml(f) : `<div class="poster"><div class="ph" aria-hidden="true">${esc(r.title)}</div></div>`;  // a small poster, when we have the film
-  // Status, not a button: if you're going, only that; otherwise who is going, so you can see it's open to you.
+  const poster = compact ? "" : f ? posterHtml(f) : `<div class="poster"><div class="ph" aria-hidden="true">${phText(r.title)}</div></div>`;  // a small poster, when we have the film
+  // Status, not a button: if you're going, only that. Signed in, it also says whether it's in your friends' feeds: green with people,
+  // or green with the lock in plain ink (private); a guest gets a green check. Otherwise who is going, so you can see it's open to you.
   const fn = r.friends.map((x) => shortName(x.name)), fwho = fn.length > 2 ? `${fn.slice(0, 2).join(", ")} +${fn.length - 2}` : fn.join(", ");
-  const status = r.hideStatus ? "" : r.note ? `<span class="cstat gone">${esc(r.note)}</span>` : r.you ? `<span class="cstat you"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>You're going</span>`
+  const status = r.hideStatus ? "" : r.note ? `<span class="cstat gone">${esc(r.note)}</span>` : r.you ? `<span class="cstat you${state.user && !r.tell ? " private" : ""}">${state.user ? `<span class="cfeed" role="img" aria-label="${r.tell ? "In friends' feeds:" : "Not in friends' feeds:"}" title="${r.tell ? "In friends' feeds" : "Not in friends' feeds"}">${r.tell ? ICON_FRIENDS : ICON_LOCK}</span>` : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`}You're going</span>`
     : `<span class="cstat fr"><span class="cfn">${esc(fwho)} going</span></span>`;
   return `<li><a href="#film/${encodeURIComponent(r.film)}/${encodeURIComponent(r.at + "|" + r.cinema)}">${compact ? "" : `<span class="cposter">${poster}</span>`}<span class="ctext"><span class="cdt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</span><span class="cline"><span class="ctm"><span class="m">${hhmm(r.at)}</span> · ${esc(r.cinema)}</span></span>${compact ? "" : `<span class="csub">${esc(r.title)}</span>`}</span>${status}<svg class="cgo" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>`;
 }
@@ -916,7 +1015,7 @@ function comingUpHtml(film) {  // `film`: only that film's showings, as rows wit
   const entry = (id, film, title, at, cinema) => by.get(id) || by.set(id, { film, title, at, cinema, people: [], names: [], friends: [], you: false }).get(id);
   for (const [id, p] of Object.entries(plans)) if (p.going && (p.t || id.split("|")[1]) >= now && (!p.region || p.region === state.region)) {
     const [fid, at, cin] = id.split("|");
-    entry(id, p.film || fid, p.title || fid, p.t || at, p.cinema || cin).names.push("You"); by.get(id).you = true;
+    entry(id, p.film || fid, p.title || fid, p.t || at, p.cinema || cin).names.push("You"); by.get(id).you = true; by.get(id).tell = p.tell !== false;
     if (p.gone) by.get(id).note = p.replacedBy ? "Time changed" : "No longer listed";
   }
   for (const r of friendPlansHere()) if (r.starts >= now) { const e = entry(r.showing_id, r.film_id, r.film_title, r.starts, r.cinema); e.names.push(r.name); e.friends.push({ id: r.friend_id, name: r.name }); }
@@ -1174,7 +1273,7 @@ function openGhost(id) {
 }
 
 // The tags a showing's stub shows. "Norsk tekst" is left out: nearly every Oslo showing has it.
-const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst"), s.dub ? "Dubbed" : ""].filter(Boolean);
+const showTags = (s) => [...s.tags.filter((t) => t !== "Norsk tekst" && t !== "Kinoklubben"), s.dub ? "Dubbed" : ""].filter(Boolean);  // the price mark says Kinoklubb's
 const tagKey = (t) => t.toLowerCase();  // Filmweb spells some tags several ways ("MIRAGE", "Mirage")
 const hasTag = (s, k) => showTags(s).some((t) => tagKey(t) === k);
 
@@ -1204,8 +1303,9 @@ function stubGoers(f, s) {
 function stubHtml(s, f) {
   const screen = s.screen && s.screen !== s.cinema ? s.screen.replace(s.cinema, "").trim() : "";
   const tags = showTags(s);
-  const inner = `<span class="t">${hhmm(s.t)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
+  const inner = `<span class="trow"><span class="t">${hhmm(s.t)}</span>${priceMarkHtml(s)}</span><span class="c">${esc(s.cinema)}${screen ? ` · ${esc(screen)}` : ""}</span>`
     + (tags.length ? `<span class="tg">${esc(tags.map((t) => (t === MEAL_TAG ? "🍽 " : "") + t).join(" · "))}</span>` : "")
+    + (priceNeeds(s) ? `<span class="need">* with ${esc(priceNeeds(s))}</span>` : "")
     + (s.note ? `<span class="nt">${esc(s.note)}</span>` : "")
     + (!s.ticket ? `<span class="c">${esc(s.status || "Not on sale yet")}</span>` : "");
   return `<a class="stub${s.ticket ? "" : " nosale"}${planOf(f, s)?.going ? " going" : ""}" href="${showHref(f, s)}">${inner}${stubGoers(f, s)}</a>`;
@@ -1227,7 +1327,7 @@ function extLinks(f) {
   // The film's own Letterboxd page whenever we know it exactly (its slug, or its IMDb/TMDB id, which Letterboxd resolves), with the
   // rating if there is one. Only a film we know nothing about gets a Letterboxd search (its original title, plus the year).
   const url = lb || `https://letterboxd.com/search/films/${encodeURIComponent((f.alt || f.title) + (f.year ? " " + f.year : ""))}/`;
-  const label = rated ? `<b>${x.lbRating.toFixed(1)}${STAR}</b>` : `<span>${lb ? "Letterboxd" : "Search"}<i class="sa" aria-hidden="true"> ↗</i></span>`;
+  const label = rated ? `<b>${x.lbRating.toFixed(1)}${STAR}</b>` : `<span>${lb ? '<span class="lbw">Letterboxd</span>' : "Search"}<i class="sa" aria-hidden="true"> ↗</i></span>`;
   return {
     top: `<a class="rate lbpill" href="${esc(url)}" target="_blank" rel="noopener" title="${rated ? "Letterboxd rating" : lb ? "This film on Letterboxd" : "Search Letterboxd for this film"}" aria-label="${rated ? `Letterboxd rating ${x.lbRating.toFixed(1)}` : lb ? "This film on Letterboxd" : "Search Letterboxd for this film"}">${LB_MARK}${label}</a>`,
     menu: f.links.map((l) => `<a role="menuitem" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="mi">${linkIcon}</span>${esc(l.label)} ↗</a>`).join(""),
@@ -1236,9 +1336,13 @@ function extLinks(f) {
 
 // The film's header (poster, title, details, actions): the film sheet and a showing's page both start with this, so they match.
 // Redrawing the sheet keeps the poster image that is already loaded, so it doesn't blink on every tap.
+// Going between a film and one of its showings slides what's under the header, forwards or back.
 function setSheet(dlg, html) {
-  const old = dlg.querySelector(".fhead img");
-  dlg.innerHTML = html;
+  const old = dlg.querySelector(".fhead img"), view = () => dlg.querySelector(".showpage") ? "show" : dlg.querySelector(".days") ? "film" : "";
+  const title = () => dlg.querySelector("#filmTitle")?.textContent, was = dlg.open ? view() : "", wasTitle = title();
+  dlg.innerHTML = `<div class="sgrab" aria-hidden="true"></div>${html}`;
+  if (was && view() && was !== view() && title() === wasTitle)
+    dlg.querySelector(".showpage, .days").classList.add(view() === "show" ? "slide-on" : "slide-back");
   const fresh = dlg.querySelector(".fhead img");
   if (old && fresh && old.src === fresh.src && old.complete && old.naturalWidth) fresh.replaceWith(old);
 }
@@ -1254,7 +1358,7 @@ function filmHead(f) {
       <div class="actions">${ext.top}
         <button class="btn wl${on ? " on" : ""}" data-star="${esc(f.id)}" aria-pressed="${on}">${heart(on)}<span class="wll">${on ? "On watchlist" : "Watchlist"}</span></button>
         ${f.ghost ? "" : `<div class="dd"><button class="btn ghost icon" aria-haspopup="menu" aria-expanded="false" aria-controls="sheetMoreMenu" data-sheetmenu="sheetMoreMenu" aria-label="More" title="More">${moreIcon}</button>
-          <div class="menu right" id="sheetMoreMenu" role="menu" hidden><button role="menuitem" data-share="${esc(f.id)}"><span class="mi">${canShare ? shareIcon : linkIcon}</span>${canShare ? "Share this film" : "Copy link to this film"}</button>${ext.menu}${ext.menu ? '<div class="menusep"></div>' : ""}<button role="menuitem" data-hide="${esc(f.id)}"><span class="mi">${isHidden(f) ? eyeOn : eyeOff}</span>${isHidden(f) ? "Show this film again" : "Hide this film"}</button></div></div>`}
+          <div class="menu right" id="sheetMoreMenu" role="menu" hidden><button role="menuitem" data-share="${esc(f.id)}"><span class="mi">${canShare ? shareIcon : linkIcon}</span>${canShare ? "Share this film" : "Copy link to this film"}</button><a role="menuitem" href="${esc(googleUrl(f))}" target="_blank" rel="noopener"><span class="mi">${searchIcon}</span>Google search ↗</a>${ext.menu}${ext.menu ? '<div class="menusep"></div>' : ""}<button role="menuitem" data-hide="${esc(f.id)}"><span class="mi">${isHidden(f) ? eyeOn : eyeOff}</span>${isHidden(f) ? "Show this film again" : "Hide this film"}</button></div></div>`}
       </div>
       ${friendsOn(f).length ? `<div class="friendline">${friendsStack(f)}<span>${esc(friendsLine(friendsOn(f)))}</span></div>` : ""}
     </div>
@@ -1276,10 +1380,20 @@ function openFilm(id) {
   if (sh) { showingPage(f, sh, dlg); return; }
   const picked = dayMode() && chosenDay(today) !== today ? chosenDay(today) : "";  // the day picked
   const all = f.shows.filter((s) => s.t >= now);
+  // Only one showing: open straight on its page (the address says which showing, so going and inviting work as usual).
+  if (all.length === 1 && !hp.show) {
+    history.replaceState(null, "", location.pathname + location.search + showHref(f, all[0]));
+    showingPage(f, all[0], dlg);
+    return;
+  }
   // Opened while a day is picked on the main page: list that day (if the film plays then), otherwise all days.
   if (!dlg.open) state.sheetDay = dayMode() && pickedDay(today) && all.some((s) => s.t.startsWith(pickedDay(today))) ? pickedDay(today) : "";
   const filtered = state.showAll ? all : all.filter((s) => showMatches(s, now));
-  const atPicked = state.sheetCinemas.size ? filtered.filter((s) => state.sheetCinemas.has(s.cinema)) : filtered;
+  const atCinemas = state.sheetCinemas.size ? filtered.filter((s) => state.sheetCinemas.has(s.cinema)) : filtered;
+  // The Cheap toggle is offered where there's something to pick: some showings cheap, some not (as for the poster's mark).
+  const ordinary = filtered.filter((s) => !isBaby(s));
+  const canCheap = ordinary.some(isCheap) && !ordinary.every(isCheap);
+  const atPicked = canCheap && state.sheetCheap ? atCinemas.filter(isCheap) : atCinemas;
   const withTags = (keys) => atPicked.filter((s) => keys.every((k) => hasTag(s, k)));
   const shown = withTags([...state.sheetTags]);  // picked tags all apply: "IMAX" + "Engelsk tekst" = IMAX with English subtitles
   const listed = state.sheetDay ? shown.filter((s) => s.t.startsWith(state.sheetDay)) : shown;
@@ -1289,7 +1403,7 @@ function openFilm(id) {
   const meta = [KIND_BADGE[f.kind], f.year, f.runtime ? `${f.runtime} min` : "", f.director ? `Directed by ${f.director}` : "", f.countries.slice(0, 3).join(", "), f.genres.slice(0, 3).join(", ")].filter(Boolean).join(" · ");
   const on = isWatched(f);
   const days = Object.entries(byDay).map(([day, shows]) => `
-    <div class="day${day === today ? " today" : ""}${day === picked ? " picked" : ""}"><h4>${dayLabel(day + "T00:00")}<small>${day.split("-").reverse().join(".")}</small></h4>
+    <div class="day${day === today ? " today" : ""}${day === picked ? " picked" : ""}"><h4>${dayLabel(day + "T00:00")}</h4>
     <div class="stubs">${shows.map((s) => stubHtml(s, f)).join("")}</div></div>`).join("");
   let empty = "";
   // No showings here: before its cinema premiere (or announced without a date), the date and what's to come; otherwise only that
@@ -1298,12 +1412,12 @@ function openFilm(id) {
   if (!all.length && f.scope === "Canada" && ahead) empty = `<p class="hiddenNote">Opens in Canadian cinemas ${dayLabel(f.premiere)}. No ${esc(state.data.location)} cinema has scheduled it yet; it moves to On sale as soon as one lists showtimes.${on ? "" : " Add it to your watchlist to have it highlighted then."}</p>`;
   else if (!all.length && (ahead || !f.premiere)) empty = `<p class="hiddenNote">${ahead ? `Cinema premiere ${dayLabel(f.premiere)}${f.premiereConfirmed ? "" : " (not confirmed)"}. ` : ""}No showings announced in ${esc(state.data.location)} yet.${on ? " You'll see it marked as new when tickets go on sale." : " Add it to your watchlist to have it highlighted when tickets go on sale."}</p>`;
   else if (!all.length) empty = `<p class="hiddenNote">No showings in ${esc(state.data.location)} right now.${on ? " You'll see it marked as new when tickets go on sale." : " Add it to your watchlist to have it highlighted when tickets go on sale."}</p>`;
-  if (all.length && !listed.length && (state.sheetCinemas.size || state.sheetTags.size || state.sheetDay)) empty = `<p class="hiddenNote">No showings match what you picked. <button class="linkbtn" data-sheetclear="1">Show all</button></p>`;
+  if (all.length && !listed.length && (state.sheetCinemas.size || state.sheetTags.size || state.sheetDay || (canCheap && state.sheetCheap))) empty = `<p class="hiddenNote">No showings match what you picked. <button class="linkbtn" data-sheetclear="1">Show all</button></p>`;
   const hiddenNote = hidden ? `<p class="hiddenNote">${hidden} showing${hidden > 1 ? "s" : ""} hidden by your filters. <button class="linkbtn" data-showall="1">Show all</button></p>`
     : state.showAll && all.some((s) => !showMatches(s, now)) ? `<p class="hiddenNote"><button class="linkbtn" data-showall="0">Apply my filters</button></p>` : "";
   // Badges that only describe the film; under the poster, the menus and day strip that narrow its showings.
   const info = isNew(f) ? `<span class="badge new">${f.status === "on_sale" ? "New on sale" : "Newly announced"}</span>` : "";
-  const ext = extLinks(f), picks = sheetPicks(all, shown, withTags, today);
+  const ext = extLinks(f), picks = sheetPicks(all, shown, withTags, today, canCheap);
   const stripAt = dlg.open ? dlg.querySelector(".dstrip")?.scrollLeft : undefined;  // re-rendering: keep the strip where it was
   setSheet(dlg, `<form method="dialog" class="dlg-close"><button class="x" aria-label="Close">×</button></form>
     ${filmHead(f)}
@@ -1328,7 +1442,7 @@ function openFilm(id) {
 // Keyed by the showing's id (s.id, made by the scraper; the database's showings table has the same ids).
 // {going, tell, seats, inv, via, party, gone, replacedBy, ...a copy of the showing so it still shows if the schedule drops it: film, title,
 // cinema, time, region, ticket}. gone / replacedBy come from the database: the cinema no longer lists it / the showing that took its place.
-// tell: always true for now (going is public); kept so a privacy control can come back.
+// tell: shown to your friends (Feed, Coming up, the film's showings) or only to the people going with you (the party); see tellSwitch().
 // inv is the plan's private invite token and party its party: both are made by the server (save_plan), never here.
 const plans = local.get("plans", {});
 if (!local.get("plansV2", false)) { for (const p of Object.values(plans)) delete p.inv; local.set("plansV2", true); }  // tokens used to be made here; the server's are the real ones
@@ -1355,7 +1469,7 @@ function setPlan(f, s, patch) {
 let planTimer = 0, planRetry = 0, syncChain = Promise.resolve();
 const syncPlansSoon = () => { clearTimeout(planTimer); planTimer = setTimeout(syncPlans, 700); };  // typing seats saves once you pause
 // The server takes only the showing, the seats and the invite joined through: the showing's details and ticket link are its own.
-const planArgs = (id, p) => ({ p_showing_id: id, p_seats: p.seats || null, p_joined_via: p.via || null });
+const planArgs = (id, p) => ({ p_showing_id: id, p_seats: p.seats || null, p_joined_via: p.via || null, p_tell: p.tell !== false });
 // Save what changed here: plans that exist are written, plans that were retracted are deleted. One run at a time; a plan that
 // fails is skipped (the rest still save) and everything left is tried again shortly.
 function syncPlans() { syncChain = syncChain.then(runSync, runSync); return syncChain; }
@@ -1394,7 +1508,7 @@ async function runSync() {
 // Signing out, or into a different account, leaves nothing of the last person's plans behind on this device.
 function clearPlansState() {
   for (const k of Object.keys(plans)) delete plans[k];
-  planDirty.clear(); state.friendPlansAll = []; state.friendPlansAt = 0; state.invite = null; state.seatsOpen = ""; clearTimeout(planRetry); clearTimeout(planTimer);
+  planDirty.clear(); state.friendPlansAll = []; state.friendPlansAt = 0; state.invite = null; state.goOpen = ""; state.goDraft = null; clearTimeout(planRetry); clearTimeout(planTimer);
   local.set("plans", {}); local.set("planDirty", []); local.set("plansFor", "");
   for (const k of Object.keys(joinedVia)) delete joinedVia[k]; local.set("joinedVia", {});
 }
@@ -1460,32 +1574,11 @@ function peopleOf(f, s, plan, name) {
 }
 // Seats are kept as "row|seats" ("4|7–9"); older free text without the bar is just shown as the seats.
 const seatParts = (v) => { const s = String(v || ""); const [a, b] = s.includes("|") ? s.split("|") : ["", s]; return { row: (a || "").trim(), seats: (b || "").trim() }; };
-// Two small lines in a grey tag: the word at the left, the number at the right ("Row:   5" / "Seat:   7"). Your own tag has a pencil, and
-// also carries the one-line form others get ("Row 4, Seats 7–9"): fitOwnSeats() shows that one when your line has room for it.
-const PENCIL = `<svg class="pen" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>`;
 // "Seat" for one number, "Seats" when there are two or more ("7-9", "7, 8", "7 8").
 const seatWord = (seats) => ((String(seats || "").match(/\d+/g) || []).length > 1 ? "Seats" : "Seat");
-function seatTag(v, tag = "span", attrs = "", edit = false) {
-  const { row, seats } = seatParts(v);
-  const word = seatWord(seats);
-  const line = (k, val) => `<span class="sl"><span class="k">${k}:</span><span class="v">${esc(val)}</span></span>`;
-  const one = edit ? `<span class="oneline">${esc([row ? `Row ${row}` : "", seats ? `${word} ${seats}` : ""].filter(Boolean).join(", "))}</span>` : "";
-  return `<${tag} class="seat2"${attrs}${edit ? ' aria-label="Edit your seats"' : ""}>${one}<span class="lines">${row ? line("Row", row) : ""}${seats ? line(word, seats) : ""}</span>${edit ? PENCIL : ""}</${tag}>`;
-}
-// Your seats on one line, like everyone else's, when that still leaves your whole name showing; otherwise the two-line tag.
-function fitOwnSeats() {
-  const tag = $("film").querySelector(".prow2.me .seat2"), name = $("film").querySelector(".prow2.me .pname");
-  if (!tag || !name || !tag.querySelector(".oneline")) return;
-  tag.classList.add("one");
-  if (name.scrollWidth > name.clientWidth + 1) tag.classList.remove("one");
-}
-addEventListener("resize", fitOwnSeats);
-// One line for other people: "Row 4, Seats 7–9".
-function seatLine(v) {
-  const { row, seats } = seatParts(v);
-  const word = seatWord(seats);
-  return `<span class="seat1">${[row ? `Row ${esc(row)}` : "", seats ? `${word} ${esc(seats)}` : ""].filter(Boolean).join(", ")}</span>`;
-}
+const PENCIL = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>`;
+// Seats as a quiet line under the person's name: "Row 4 · Seats 7–9".
+const seatSub = (v) => { const { row, seats } = seatParts(v); return [row ? `Row ${row}` : "", seats ? `${seatWord(seats)} ${seats}` : ""].filter(Boolean).join(" · "); };
 function seatLabel(v) {
   const { row, seats } = seatParts(v);
   return [row ? `Row ${row}` : "", seats ? `Seats ${seats}` : ""].filter(Boolean).join(", ");
@@ -1493,50 +1586,82 @@ function seatLabel(v) {
 const AVATARS = ["#5b2d86", "#8a6a2f", "#2f7a5a", "#a3213a", "#2b6cb0", "#b45309"];
 const avatarColor = (n) => AVATARS[[...n].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % AVATARS.length];
 
+// Show in friends' feeds: Yes, your friends see it (Feed, Coming up, the film's showings, the daily email); No, only people who open this
+// showing see it (through an invite link, or friends who go too and so join your group). One line under it says which.
+const TELL_HINT = { on: "Shows in their Feed.", off: "Hidden from their Feed." };
+const ICON_FRIENDS = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14.5c2.4 0 4.2 1.5 4.8 4.5"/></svg>`;
+const ICON_LOCK = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>`;
+// One setting in the plan box: its label with a quiet line under it at the left, its control at the right.
+const boxRow = (label, hint, control, cls = "") => `<div class="brow ${cls}"><span class="bl"><span class="blab">${label}</span><small class="bhint">${hint}</small></span>${control}</div>`;
+const tellSwitch = (tell) => boxRow("Show in friends' feeds", tell ? TELL_HINT.on : TELL_HINT.off, `<span class="segc" role="radiogroup" aria-label="Show in friends' feeds">
+  <label class="yes"><input type="radio" name="tell" value="1" data-tell="1"${tell ? " checked" : ""}>${ICON_FRIENDS}Yes</label>
+  <label class="no"><input type="radio" name="tell" value="0" data-tell="1"${tell ? "" : " checked"}>${ICON_LOCK}No</label></span>`, "tellbox");
+const toldNow = () => $("film").querySelector("[data-tell]:checked")?.value !== "0";
+
+// Your plan in one box: who can see it (anyone who opens the showing; signed in, you also choose whether it's in your friends' feeds:
+// guests have no friends), seats, then Cancel / Save (once going also Not going). Nothing is saved until Save.
+// What's typed or chosen in an open box is kept in state.goDraft, so a redraw (friends' plans arriving, coming back to the tab) puts it back.
+function planBox(id, plan, editing, head = "") {
+  const d = state.goDraft?.id === id ? state.goDraft : null;
+  const { row, seats } = d || seatParts(plan?.seats);
+  const tell = d?.tell ?? (editing ? plan?.tell !== false : local.get("goTell", true));
+  return `<div class="gochoose${editing ? " editing" : ""}">${head}
+    ${state.user ? tellSwitch(tell) : ""}
+    ${boxRow("Seats", "Optional", `<span class="seatedit"><label class="sfield"><span>Row</span><input class="seatinp" data-pre="row" value="${esc(row)}" placeholder="4" maxlength="4" inputmode="numeric"></label><label class="sfield"><span>Seat(s)</span><input class="seatinp wide" data-pre="seats" value="${esc(seats)}" placeholder="7-9" maxlength="22"></label></span>`)}
+    <div class="gobar">${editing ? `<button class="linkbtn leave" data-going="1">Not going</button><span class="sp"></span>` : ""}<button class="pbtn sm" data-gocancel="1">Cancel</button><button class="gopill" data-goconfirm="1">Save</button></div></div>`;
+}
+
 function showingPage(f, s, dlg) {
   const plan = planOf(f, s), day = s.t.slice(0, 10), d = asDate(day);
   const screen = s.screen && s.screen !== s.cinema ? s.screen.replace(s.cinema, "").trim() : "";
-  const sub = [/^\d+$/.test(screen) ? `Screen ${screen}` : screen, ...showTags(s)].filter(Boolean).join(" · ");
+  const hall = /^\d+$/.test(screen) ? `Screen ${screen}` : screen, tags = showTags(s).join(" · ");
+  const sub = [esc(hall), tags ? `<span class="tg">${esc(tags)}</span>` : ""].filter(Boolean).join(" · ");
   const name = myName(), on = !!plan?.going;
+  const more = f.shows.some((x) => x !== s && x.t >= localNow());  // other showings to go back to
   let mine;
   const buy = safeUrl(s.ticket) ? `<a class="tkbtn" href="${esc(safeUrl(s.ticket))}" target="_blank" rel="noopener">Tickets ↗</a>` : `<span class="tkbtn off">${esc(s.status || "Not on sale yet")}</span>`;
   const people = peopleOf(f, s, plan, name);
-  const seatsOpen = on && state.seatsOpen === planId(f, s);
-  const goBtn = `<button class="gopill${on ? " on" : ""}" data-going="1" aria-pressed="${on}"${on ? ' title="Tap to say you\'re not going"' : ""}>${on ? "✓ Going" : "I'm going"}</button>`;  // the words change with the state: a call to action, then a confirmation
+  const editing = on && state.goOpen === planId(f, s);
+  const goBtn = `<button class="gopill" data-going="1">I'm going</button>`;
   const row = (p) => {
-    let seats;
-    if (!p.me) seats = p.seats ? seatLine(p.seats) : "";
-    else seats = seatsOpen ? "" : p.seats ? seatTag(p.seats, "button", ' data-seatstoggle="1"', true) : `<button class="seat add" data-seatstoggle="1">+ add seats</button>`;
-    // Editing your seats happens on your own line when there is room: the boxes and Done take the place of the seats tag and the button.
-    const editor = `<span class="seatedit"><input class="seatinp" data-plan="row" value="${esc(seatParts(p.seats).row)}" placeholder="Row" aria-label="Row" maxlength="4" inputmode="numeric" autofocus><input class="seatinp wide" data-plan="seats" value="${esc(seatParts(p.seats).seats)}" placeholder="Seat(s)" aria-label="Seat or seats, for example 7 or 7-9" maxlength="22"><button class="pbtn sm" data-seatsdone="1">Done</button></span>`;
-    if (p.me) return `<div class="prow2 me${seatsOpen ? " editing" : ""}"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span><span class="pname">${esc(p.name)}</span>${seatsOpen ? editor : seats + goBtn}</div>`;
-    return `<div class="prow2"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span><span class="pname">${esc(p.name)}</span>${seats}</div>`;
+    const sub = p.seats ? seatSub(p.seats) : "";
+    const who = `<span class="pwho"><span class="pname">${esc(p.name)}</span>${sub ? `<span class="psub">${esc(sub)}</span>` : ""}</span>`;
+    // You, once going: a row like everyone else's, marked "You" with a ring round your circle, then whether it's in your friends'
+    // feeds and an Edit at the right; tapping it anywhere opens the plan box in its place.
+    if (p.me) return `<button class="mytile" data-goedit="1"><span class="prow2 me"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span><span class="pwho"><span class="pname">${esc(p.name)}${p.name === "You" ? "" : ` <span class="youtag">You</span>`}</span>${sub ? `<span class="psub">${esc(sub)}</span>` : ""}</span><span class="edit">${PENCIL}Edit</span></span>
+      <span class="mfoot"><span class="vis">${!state.user ? "" : plan?.tell !== false ? ICON_FRIENDS : ICON_LOCK}<span>${!state.user ? "Visible on this showing" : plan?.tell !== false ? "Visible here and in friends' feeds" : "Visible on this showing only"}</span></span></span></button>`;
+    return `<div class="prow2"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span>${who}</div>`;
   };
   // Your line is always the first row of the list, with the I'm going button at its right end (same words either way):
   // not going: "Nobody yet. Be the first." / "Join them." (or a name box for guests); going: your name and seats.
   const others = people.filter((p) => !p.me);
-  const note = `<p class="visnote">Others can see that you're going.</p>`;
+  // Signed in, you choose who sees it (friends, or just this showing). A guest has no friends, so only the people going with them can.
+  const note = "";
   const prompt = others.length ? "Want to join?" : "Nobody is going yet.";
-  if (on) mine = row(people.find((p) => p.me)) + note;
-  else if (state.user) mine = `<div class="prow2 yours"><span class="ask"><span class="pname muted">${prompt}</span><small>If you go, others can see it.</small></span>${goBtn}</div>`;
-  else mine = `<div class="asktop"><span class="pname muted">${prompt}</span><small>If you go, others can see it.</small></div><div class="prow2 yours"><input class="inp" data-plan="name" value="${esc(name)}" placeholder="Your name" maxlength="40" autocomplete="given-name" aria-label="Your name">${goBtn}</div>`;
-  const join = on ? `<div class="pfoot"><button class="pbtn sm" data-sharershow="1">Invite someone ↗</button></div>` : "";
+  // Both plan boxes start with you (your circle and name): joining the list, or (once going) your place in it being edited.
+  // with who can see it as a quiet line under your name, the way seats sit under names in the list
+  const meHead = () => `<div class="prow2 me"><span class="av" style="background:${avatarColor(name || "You")}">${esc((name || "You")[0].toUpperCase())}</span><span class="pwho"><span class="pname">${esc(name || "You")}</span><span class="psub multi">Anyone who opens this showing can see you're going.</span></span></div>`;
+  if (on && editing) mine = planBox(planId(f, s), plan, true, meHead());
+  else if (on) mine = row(people.find((p) => p.me)) + note;
+  else if (!on && state.goOpen === planId(f, s)) mine = planBox(planId(f, s), null, false, meHead());
+  else if (state.user) mine = `<div class="jointile prow2 yours"><span class="ask"><span class="pname muted">${prompt}</span></span>${goBtn}</div>`;
+  else mine = `<div class="jointile"><div class="asktop"><span class="pname muted">${prompt}</span></div><div class="prow2 yours"><input class="inp" data-plan="name" value="${esc(name)}" placeholder="Your name" maxlength="40" autocomplete="given-name" aria-label="Your name">${goBtn}</div></div>`;
+  const invite = on ? `<button class="pbtn sm" data-sharershow="1">Invite someone ↗</button>` : "";  // next to the heading, so it stays in view however long the list
   // A showing the cinema no longer lists (or moved to another time that day): say so, and offer to move your plan to the new time.
   const moved = plan?.replacedBy && f.shows.find((x) => x.id === plan.replacedBy);
   const gone = s.gone || plan?.gone;
-  if (gone && !on) mine = `<div class="prow2 yours"><span class="ask"><span class="pname muted">This showing is no longer listed.</span></span></div>`;
+  if (gone && !on) mine = `<div class="jointile prow2 yours"><span class="ask"><span class="pname muted">This showing is no longer listed.</span></span></div>`;
   const goneNote = !gone || !on ? "" : moved
     ? `<div class="gonenote"><span>The cinema moved this showing to <b>${esc(dayLabel(moved.t))} ${hhmm(moved.t)}</b>.</span><button class="pbtn sm" data-moveplan="1">Move my plan</button></div>`
     : `<div class="gonenote"><span>The cinema no longer lists this showing. Check with the cinema before you go.</span></div>`;
   setSheet(dlg, `<form method="dialog" class="dlg-close"><button class="x" aria-label="Close">×</button></form>
     ${filmHead(f)}
-    <div class="showpage"><div class="backrow"><a class="pill sm back" href="#film/${encodeURIComponent(f.id)}"><span aria-hidden="true">‹</span> All showings</a></div>
-    <div class="plan9"><div class="ph9"><div class="l"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${esc(sub)}</div>` : ""}</div>${buy}</div>
-      <div class="plist">${goneNote}${people.length ? `<div class="wh"><h4>Going · ${people.length}</h4></div>` : ""}${mine}${others.map(row).join("")}${join}</div></div></div>`);
+    <div class="showpage">${more ? `<div class="backrow"><a class="pill sm back" href="#film/${encodeURIComponent(f.id)}"><span aria-hidden="true">‹</span> All showings</a></div>` : ""}
+    <div class="plan9${on ? " going" : ""}"><div class="ph9"><div class="l"><div class="dtrow"><div class="dt">${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}</div>${priceMarkHtml(s)}</div><div class="tm"><span class="m">${hhmm(s.t)}</span> · ${esc(s.cinema)}</div>${sub ? `<div class="sub">${sub}</div>` : ""}${priceHowHtml(s)}${s.note ? `<div class="nt">${esc(s.note)}</div>` : ""}</div>${buy}</div>
+      <div class="plist">${goneNote}${people.length ? `<div class="wh"><h4>Going · ${people.length}</h4>${invite}</div>` : ""}${mine}${others.map(row).join("")}</div></div></div>
+    <form method="dialog" class="sheetbar"><button class="btn ghost">Close</button></form>`);
   if (!dlg.open) { dlg.showModal(); dlg.scrollTop = 0; dlg.setAttribute("tabindex", "-1"); dlg.focus({ preventScroll: true }); }  // focus the sheet, not the ×, so no ring on it
   fitBlurb();
-  fitOwnSeats();
-  if (seatsOpen && !document.activeElement?.matches?.(".seatedit input")) dlg.querySelector('.seatedit [data-plan="row"]')?.focus();  // autofocus only works once per page
 }
 
 // A guest is an anonymous account, made when they first say they're going (so nobody needs an account to join in).
@@ -1574,6 +1699,11 @@ function leaveWarning(f, s, plan) {
   const who = names.length > 3 ? `${names.slice(0, 2).join(", ")} and ${names.length - 2} others` : nameList(names);
   return `${who} ${names.length > 1 ? "are" : "is"} going with you through your invite link. If you take yourself off, your link stops working: you won't be able to see them here any more, and nobody else can join through it.`;
 }
+// Saying you're going: joining through someone's invite if it is for this very showing.
+function goNow(f, s, tell, seats) {
+  const inv = inviteFits(f, s) ? state.invite : null;
+  setPlan(f, s, { going: true, tell, seats, via: inv?.token, party: inv?.rows[0]?.party || undefined });
+}
 async function planClick(t) {
   const { id, show } = hashParts(), f = findFilm(id), s = showFor(f, show);
   if (!s) return;
@@ -1600,22 +1730,33 @@ async function planClick(t) {
       const old = planOf(f, s), warn = leaveWarning(f, s, old);
       if (warn && !confirm(`Not going after all?\n\n${warn}`)) return;
       if (old.via) { joinedVia[planId(f, s)] = old.via; local.set("joinedVia", joinedVia); }
+      state.goOpen = ""; state.goDraft = null;
       setPlan(f, s, null);
     }
     else {
-      joining = true;
-      try {
-        if (!state.user && !state.guest && sb) {  // a guest: a name first, then an anonymous account
-          if (!nm) { $("film").querySelector('[data-plan="name"]')?.focus(); toast("Add your name first, so people know who's going."); return; }
-          if (!(await guestSignIn(nm))) { toast(`Couldn't add you: ${state.guestError || "try again in a moment"}.`); return; }
-        }
-        const inv = inviteFits(f, s) ? state.invite : null;  // joining through someone's invite (only for this showing)
-        setPlan(f, s, { going: true, tell: true, via: inv?.token, party: inv?.rows[0]?.party || undefined });
-      } finally { joining = false; }
+      // A guest gives a name first. Then everyone gets the plan box (seats, who sees it); nothing is saved until its Save.
+      if (!state.user && !state.guest && sb && !nm) { $("film").querySelector('[data-plan="name"]')?.focus(); toast("Add your name first, so people know who's going."); return; }
+      state.goOpen = planId(f, s); state.goDraft = null;
     }
   }
-  else if (t.dataset.seatstoggle) state.seatsOpen = state.seatsOpen === planId(f, s) ? "" : planId(f, s);
-  else if (t.dataset.seatsdone) state.seatsOpen = "";
+  else if (t.dataset.goconfirm) {
+    if (joining) return;  // a second tap while the first is still saving
+    const v = (k) => $("film").querySelector(`[data-pre="${k}"]`)?.value.replace(/\|/g, "").trim() || "";
+    const tell = state.user ? toldNow() : true, row = v("row"), seats = v("seats"), seat = row || seats ? `${row}|${seats}` : "";
+    if (!state.user && !state.guest && sb) {  // a guest: an anonymous account, made on their first Save
+      const open = state.goOpen;
+      joining = true;
+      try { if (!(await guestSignIn(myName()))) { toast(`Couldn't add you: ${state.guestError || "try again in a moment"}.`); return; } }
+      finally { joining = false; }
+      if (state.goOpen !== open || !$("film").open) return;  // cancelled (or the sheet closed) while signing in: don't save
+    }
+    if (state.user) local.set("goTell", tell);  // the next showing starts on the same choice
+    state.goOpen = ""; state.goDraft = null;
+    if (planOf(f, s)?.going) setPlan(f, s, { tell, seats: seat });  // Save
+    else goNow(f, s, tell, seat);
+  }
+  else if (t.dataset.gocancel) { state.goOpen = ""; state.goDraft = null; }
+  else if (t.dataset.goedit) { state.goOpen = planId(f, s); state.goDraft = null; }
   else {
     const url = await inviteUrl(f, s);
     if (!url) { toast("Couldn't make the invite link yet. Try again in a moment."); return; }
@@ -1650,26 +1791,35 @@ async function loadFriendPlans() {
   renderNav();  // the Feed badge counts friends going
   refreshSheet();
 }
-$("film").addEventListener("input", (e) => {  // name, row and seats save as you type
+$("film").addEventListener("input", (e) => {  // a guest's name saves as you type
   const k = e.target.dataset?.plan;
   if (!k) return;
   const { id, show } = hashParts(), f = findFilm(id), s = showFor(f, show);
   if (!s) return;
-  if (k === "name") {
+  if (k === "name") {  // (seats are in the plan box, saved with its button)
     const nm = e.target.value.trim();
     if (!state.user) local.set("guestName", nm);
     if (state.guest && sb) { clearTimeout(nameTimer); nameTimer = setTimeout(() => sb.from("profiles").update({ display_name: nm }).eq("id", state.guest?.id), 700); }
   }
-  else if (planOf(f, s)) {  // row and seats are two boxes, kept as "row|seats"
-    if (e.target.value.includes("|")) e.target.value = e.target.value.replace(/\|/g, "");  // the bar separates row from seats
-    const row = $("film").querySelector('[data-plan="row"]')?.value.trim() || "", seats = $("film").querySelector('[data-plan="seats"]')?.value.trim() || "";
-    setPlan(f, s, { seats: row || seats ? `${row}|${seats}` : "" });
-  }
 });
-$("film").addEventListener("keydown", (e) => {  // Enter in the row or seats box = Done
-  if (e.key !== "Enter" || !["row", "seats"].includes(e.target.dataset?.plan)) return;
-  const { id, show } = hashParts(), f = findFilm(id), s = showFor(f, show);
-  if (s) { state.seatsOpen = ""; showingPage(f, s, $("film")); }
+// The open box's choices, read from the page into state.goDraft as they change.
+function keepDraft() {
+  const { id, show } = hashParts(), f = findFilm(id), s = f && showFor(f, show);
+  if (!s) return;
+  const v = (k) => $("film").querySelector(`[data-pre="${k}"]`)?.value ?? "";
+  const tellEl = $("film").querySelector("[data-tell]");
+  state.goDraft = { id: planId(f, s), row: v("row"), seats: v("seats"), tell: tellEl ? toldNow() : undefined };
+}
+$("film").addEventListener("input", (e) => { if (e.target.dataset?.pre) keepDraft(); });
+$("film").addEventListener("change", (e) => {  // Show in friends' feeds: the line under it follows
+  const k = e.target.dataset?.tell;
+  if (!k) return;
+  const tell = e.target.value === "1";
+  e.target.closest(".tellbox").querySelector(".bhint").textContent = tell ? TELL_HINT.on : TELL_HINT.off;
+  keepDraft();
+});
+$("film").addEventListener("keydown", (e) => {  // Enter in the row or seats box = the box's I'm going / Save
+  if (e.key === "Enter" && e.target.dataset?.pre) { e.preventDefault(); $("film").querySelector("[data-goconfirm]")?.click(); }
 });
 
 
@@ -1687,7 +1837,7 @@ addEventListener("resize", () => { const strip = $("film").querySelector(".dstri
 
 // The film sheet's Cinemas and Format menus (pick several in each) and its strip of days (one, or all).
 // Menus only appear when they can narrow something: two or more cinemas, a tag on some showings but not all.
-function sheetPicks(all, shown, withTags, today) {
+function sheetPicks(all, shown, withTags, today, canCheap) {
   const cinemas = Object.entries(all.reduce((a, s) => ((a[s.cinema] = (a[s.cinema] || 0) + 1), a), {}));
   const tags = sheetTagList(all), cin = [...state.sheetCinemas], fmt = tags.filter((e) => state.sheetTags.has(e.k));
   const item = (attr, on, label, n, extra = "") => `<button role="menuitemcheckbox" aria-checked="${on}" ${attr}${extra}>${esc(label)}${n ? ` <span class="n">${n}</span>` : ""}</button>`;
@@ -1705,6 +1855,7 @@ function sheetPicks(all, shown, withTags, today) {
       const on = state.sheetTags.has(e.k), alone = !on && !withTags([...state.sheetTags, e.k]).length;
       return item(`data-sheettag="${esc(e.k)}"`, on, e.label, e.n, alone ? ` class="alone" title="None of these is also ${esc(fmt.map((x) => x.label).join(" + "))}; picks ${esc(e.label)} alone"` : "");
     }).join(""));
+  if (canCheap) menus += `<button type="button" class="pill sm${state.sheetCheap ? " on" : ""}" data-sheetcheap="1" aria-pressed="${state.sheetCheap}">Cheap<svg viewBox="6 6 12 12" aria-hidden="true">${PERCENT}</svg></button>`;
   // Days with showings under what's picked; a picked day stays even if nothing is left on it, so it can be unpicked.
   const days = [...new Set(shown.map((s) => s.t.slice(0, 10)).concat(state.sheetDay || []))].sort();
   const dayBtn = (day, top, bottom) => `<button data-sheetday="${day || "all"}" aria-pressed="${state.sheetDay === day}"><span>${top}</span><b>${bottom}</b></button>`;
@@ -1732,18 +1883,24 @@ function route() {
     openFilm(hashParts().id || m[1]);
     return;
   }
-  if ($("film").open) $("film").close();
+  if ($("film").open) { state.closedByRoute = true; $("film").close(); }
   if (location.hash === "#feed" || location.hash === "#new") setPage("feed");  // #new: the old "What's new" link
   else setPage("films");
 }
 
 $("film").addEventListener("close", () => {
+  state.goOpen = ""; state.goDraft = null;  // a plan box left open without Save is closed with the sheet
   state.showAll = false;
   state.blurbOpen = "";
   state.sheetCinemas.clear();
   state.sheetTags.clear();
+  state.sheetCheap = false;
   state.sheetDay = "";
-  if (location.hash.startsWith("#film/")) history.pushState("", document.title, location.pathname + location.search + (state.page === "films" ? "#films" : "#feed"));
+  // Closed by hand: take the film out of the address. Not when route() closed it: the address has moved on, and since this
+  // event arrives late, it may already name the next film, which this would undo.
+  const byRoute = state.closedByRoute;
+  state.closedByRoute = false;
+  if (!byRoute && !$("film").open && location.hash.startsWith("#film/")) history.pushState("", document.title, location.pathname + location.search + (state.page === "films" ? "#films" : "#feed"));
   render();  // back in the feed or list: show any heart or hide changes
 });
 // ---------------------------------------------------------------- the page behind an open dialog stays still
@@ -1769,7 +1926,7 @@ function closeOnBackdrop(dlg) {
   dlg.addEventListener("click", (e) => {
     if (e.target !== dlg) return;
     const r = dlg.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.id === "film" ? closeFilm() : dlg.close();
   });
 }
 closeOnBackdrop($("film"));
@@ -1802,10 +1959,10 @@ function setCollapsed(key, shut) {
 const sectionShut = (key) => (key === GONE_KEY ? !state.collapsed.has(GONE_OPEN) : state.collapsed.has(key));
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-seatstoggle],[data-seatsdone],[data-chip],[data-open-prefs],button[data-f]");
+  const t = e.target.closest("[data-sec],[data-collapseall],[data-star],[data-hide],[data-share],[data-showall],[data-sheetcinema],[data-sheettag],[data-sheetcheap],[data-sheetclear],[data-sheetday],[data-sheetmenu],[data-daynav],[data-clearall],[data-dayclear],[data-zoom],[data-blurb],[data-going],[data-moveplan],[data-sharershow],[data-goconfirm],[data-gocancel],[data-goedit],[data-chip],[data-open-prefs],button[data-f]");
   if (!t) return;
   if (t.dataset.zoom) { openZoom(t.dataset.zoom, t); return; }
-  if (t.dataset.going || t.dataset.sharershow || t.dataset.seatstoggle || t.dataset.seatsdone || t.dataset.moveplan) { planClick(t); return; }
+  if (t.dataset.going || t.dataset.sharershow || t.dataset.moveplan || t.dataset.goconfirm || t.dataset.gocancel || t.dataset.goedit) { planClick(t); return; }
   if (t.dataset.blurb) {
     const b = t.closest(".blurb"), open = b.classList.toggle("open");
     state.blurbOpen = open ? t.dataset.blurb : "";
@@ -1827,12 +1984,15 @@ document.addEventListener("click", (e) => {
     for (const s of state.sections) setCollapsed(s.key, t.dataset.collapseall === "1");
     closeMenus(); renderGrid(); window.scrollTo({ top: 0 }); return;
   }
+  if (t.hasAttribute("data-dayclear")) { setDay(""); return; }
   if (t.dataset.clearall === "q") { clearSearch(); if (!activeFilters()) return; }
   if (t.dataset.f === "reset" || t.dataset.clearall) { resetFilters(); return; }
-  if (t.dataset.f === "cinemas-more") { state.cinemasOpen = !state.cinemasOpen; renderFilters(); return; }
+  if (t.dataset.f === "more") { if (!state.openGroups.delete(t.value)) state.openGroups.add(t.value); renderFilters(); return; }
   if (t.dataset.chip) { removeChip(t.dataset.chip); return; }
   if (t.hasAttribute("data-open-prefs")) { openPrefs(); return; }
   if (t.dataset.f === "friends-clear") { state.friendSel = []; render(); return; }
+  if (t.dataset.f === "genres-clear") { setGenres([]); render(); return; }
+  if (t.dataset.f === "decades-clear") { setDecades([]); render(); return; }
   if (t.dataset.f === "cinemas-clear") {
     setCinemas(state.prefs.cinemas.filter((c) => !state.data.cinemas.includes(c)));
     savePrefs(); render(); return;
@@ -1862,9 +2022,10 @@ document.addEventListener("click", (e) => {
   } else if (t.dataset.daynav) {
     const strip = t.parentElement.querySelector(".dstrip");
     strip.scrollBy({ left: Math.sign(+t.dataset.daynav) * strip.clientWidth * 0.8, behavior: "smooth" }); return;
-  } else if (t.dataset.sheetcinema || t.dataset.sheettag || t.dataset.sheetclear || t.dataset.sheetday) {
-    const { sheetcinema: c, sheettag: k, sheetclear: clear, sheetday: day } = t.dataset;
+  } else if (t.dataset.sheetcinema || t.dataset.sheettag || t.dataset.sheetcheap || t.dataset.sheetclear || t.dataset.sheetday) {
+    const { sheetcinema: c, sheettag: k, sheetcheap: cheap, sheetclear: clear, sheetday: day } = t.dataset;
     if (c) state.sheetCinemas.has(c) ? state.sheetCinemas.delete(c) : state.sheetCinemas.add(c);
+    else if (cheap) state.sheetCheap = !state.sheetCheap;
     else if (k) {
       if (state.sheetTags.has(k)) state.sheetTags.delete(k);
       else if (t.classList.contains("alone")) state.sheetTags = new Set([k]);
@@ -1873,6 +2034,7 @@ document.addEventListener("click", (e) => {
     else {
       if (clear !== "formats") state.sheetCinemas.clear();
       if (clear !== "cinemas") state.sheetTags.clear();
+      if (clear === "1") state.sheetCheap = false;
       if (clear === "1") state.sheetDay = "";
     }
     // A menu stays open while picking in it, with the same item focused.
@@ -1897,8 +2059,12 @@ function setCinemas(next) {
   local.set("tix", state.tix);
 }
 
+function setDecades(list) { state.decades = list; local.set("decades", list); }
+function setGenres(list) { state.genres = list; local.set("genres", list); }
 function resetFilters() {
   state.tix = "all"; state.friendSel = [];
+  state.cheap = false; local.set("cheap", false);
+  setDecades([]); setGenres([]);
   state.prefs.hideDubbed = false; state.prefs.englishSubs = false; state.prefs.audioEnNo = false;
   state.prefs.cinemas = state.prefs.cinemas.filter((c) => !state.data.cinemas.includes(c));
   local.set("tix", "all"); savePrefs(); render();
@@ -1907,9 +2073,13 @@ function resetFilters() {
 function activeChips() {
   const chips = [];
   if (state.tix !== "all") chips.push(["tix", state.tix === "on" ? "Tickets on sale" : "Not on sale yet"]);
-  if (DUBBING_REGIONS.includes(state.region) && state.prefs.hideDubbed) chips.push(["dub", "Original language only"]);
-  if (state.region === "oslo" && state.prefs.englishSubs) chips.push(["en", "English subtitles only"]);
+  if (DUBBING_REGIONS.includes(state.region) && state.prefs.hideDubbed) chips.push(["dub", "Original language"]);
+  if (state.region === "oslo" && state.prefs.englishSubs) chips.push(["en", "English subtitles"]);
+  if (cheapOnly()) chips.push(["cheap", "Cheap"]);
   if (state.region === "costadelsol" && state.prefs.audioEnNo) chips.push(["audio", "English or Norwegian audio"]);
+  if (state.genres.length) chips.push(["genres", state.genres.length === 1 ? state.genres[0] : `${state.genres.length} genres`]);
+  if (state.decades.length === 1) chips.push(["decades", DECADES.find(([v]) => v === state.decades[0])?.[1] || state.decades[0]]);
+  else if (state.decades.length > 1) chips.push(["decades", `${state.decades.length} decades`]);
   const mine = myCinemas();  // several cinemas are one chip, to keep the line short (the panel lists them)
   if (mine.length === 1) chips.push(["cinema:" + mine[0], mine[0]]);
   else if (mine.length > 1) chips.push(["cinemas", `${mine.length} cinemas`]);
@@ -1918,7 +2088,7 @@ function activeChips() {
 function renderActiveChips() {
   const chips = activeChips(), el = $("activeChips"), btn = $("filtersBtn");
   el.hidden = !chips.length;
-  // The chips sit on their own row, to the right of the Filters button, which never moves. "Clear all" stays at the end of the line.
+  // The chips follow the Filters button, which never moves, and wrap onto further lines; "Clear all" comes after the last one.
   const list = $("chipList");
   list.querySelectorAll(".achip").forEach((n) => n.remove());
   list.insertAdjacentHTML("beforeend", chips.map(([k, l]) => `<button type="button" class="achip" data-chip="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join(""));
@@ -1934,7 +2104,8 @@ function layoutControls() {
   const c = $("controls"), width = c.clientWidth, chips = !$("activeChips").hidden;
   if (!width) return;
   const btn = $("filtersBtn").offsetWidth, SWITCH = 370, BAR = 200, GAP = 8;
-  const filters = btn + (chips ? GAP + $("chipList").scrollWidth + ($("chipsClear").hidden ? 0 : GAP + $("chipsClear").offsetWidth) : 0);
+  // how wide the button and chips would be on one line (they wrap when given less)
+  const filters = btn + (chips ? [...$("chipList").children, $("chipsClear")].reduce((w, el) => w + (el.offsetWidth ? GAP + el.offsetWidth : 0), 0) : 0);
   let mode = "";
   if (wideControls.matches && width >= SWITCH + GAP + BAR) mode = chips ? "tools-top" : btn + GAP + SWITCH + GAP + BAR <= width ? "all-top" : "";
   else if (chips && filters + GAP + BAR > width) mode = "tools-top";
@@ -1948,6 +2119,9 @@ function removeChip(k) {
   if (k === "tix") { state.tix = "all"; local.set("tix", "all"); }
   else if (k === "dub") state.prefs.hideDubbed = false;
   else if (k === "en") state.prefs.englishSubs = false;
+  else if (k === "decades") setDecades([]);
+  else if (k === "genres") setGenres([]);
+  else if (k === "cheap") { state.cheap = false; local.set("cheap", false); }
   else if (k === "audio") state.prefs.audioEnNo = false;
   else if (k === "cinemas") setCinemas(state.prefs.cinemas.filter((x) => !state.data.cinemas.includes(x)));  // this region's cinemas
   else if (k.startsWith("cinema:")) setCinemas(state.prefs.cinemas.filter((x) => x !== k.slice(7)));
@@ -1972,6 +2146,9 @@ $("filtersBody").addEventListener("change", (e) => {
   const el = e.target, f = el.dataset.f;
   if (f === "within") { state.within = el.value; local.set("within2", state.within); render(); return; }
   if (f === "tix") { state.tix = el.value; local.set("tix", state.tix); }
+  else if (f === "price") { state.cheap = el.value === "cheap"; local.set("cheap", state.cheap); }
+  else if (f === "genre") setGenres(el.checked ? [...new Set([...state.genres, el.value])] : state.genres.filter((x) => x !== el.value));
+  else if (f === "decade") setDecades(el.checked ? [...new Set([...state.decades, el.value])] : state.decades.filter((x) => x !== el.value));
   else if (f === "friend") state.friendSel = el.checked ? [...new Set([...state.friendSel, el.value])] : state.friendSel.filter((x) => x !== el.value);
   else if (f === "cinema") {
     const list = state.prefs.cinemas;
@@ -1979,7 +2156,7 @@ $("filtersBody").addEventListener("change", (e) => {
   } else if (f === "spoken") {
     state.prefs.hideDubbed = el.value === "original"; state.prefs.audioEnNo = el.value === "audio";
   } else if (f === "subs") state.prefs.englishSubs = el.value === "subs";
-  if (f !== "tix" && f !== "friend") savePrefs();
+  if (f !== "tix" && f !== "friend" && f !== "price" && f !== "decade" && f !== "genre") savePrefs();
   render();
 });
 const setFiltersOpen = (open) => {
@@ -2002,6 +2179,55 @@ $("filtersBtn").addEventListener("click", () => {
 });
 $("filtersDone").addEventListener("click", () => { setFiltersOpen(false); $("filtersBtn").focus(); });
 $("scrim").addEventListener("click", () => setFiltersOpen(false));
+// A bottom sheet can also be dragged down to close: by its handle or heading, or by its contents once they are at the top.
+// `scroller` is the part that scrolls; `active` says whether it is a bottom sheet just now.
+function dragToClose(sheet, scroller, active, close) {
+  let start = null;  // {x, y, t, dragging} from touchstart
+  const end = (e) => {
+    if (!start) return;
+    const { y, t, dragging } = start, dy = e.changedTouches[0].clientY - y;
+    start = null;
+    if (!dragging) return;
+    sheet.style.transition = "";
+    if (e.type === "touchend" && (dy > 100 || (dy > 30 && dy / (e.timeStamp - t) > 0.5))) close();  // far, or a flick
+    else sheet.style.transform = "";  // back up from where the finger left it
+  };
+  sheet.addEventListener("touchstart", (e) => {
+    const p = e.touches[0];
+    start = active() && e.touches.length === 1 && (!scroller.contains(e.target) || scroller.scrollTop <= 0)
+      && !e.target.closest("input:not([type=checkbox]):not([type=radio]), textarea, select") ? { x: p.clientX, y: p.clientY, t: e.timeStamp, dragging: false } : null;
+  }, { passive: true });
+  sheet.addEventListener("touchmove", (e) => {
+    if (!start) return;
+    const p = e.touches[0], dy = p.clientY - start.y;
+    if (!start.dragging) {
+      if (Math.abs(dy) < 6 && Math.abs(p.clientX - start.x) < 6) return;
+      if (dy <= Math.abs(p.clientX - start.x)) { start = null; return; }  // upwards or sideways: an ordinary scroll
+      start.dragging = true; sheet.style.transition = "none";
+    }
+    e.preventDefault();
+    sheet.style.transform = `translateY(${Math.max(0, dy)}px)`;
+  }, { passive: false });
+  sheet.addEventListener("touchend", end);
+  sheet.addEventListener("touchcancel", end);
+}
+dragToClose($("filters"), $("filtersBody"), () => !wideScreen.matches, () => { $("filters").style.transform = ""; setFiltersOpen(false); });
+
+// The film's page on phones is a card that slides up; closing it by hand slides it down first.
+const phoneSheet = matchMedia("(max-width: 560px)"), stillPlease = matchMedia("(prefers-reduced-motion: reduce)");
+function closeFilm() {
+  const dlg = $("film"), at = location.hash;
+  const done = () => {
+    dlg.classList.remove("closing"); dlg.style.transform = "";
+    if (dlg.open && location.hash === at) dlg.close();  // not if another page was asked for meanwhile
+  };
+  if (!phoneSheet.matches || stillPlease.matches) { done(); return; }
+  dlg.classList.add("closing"); dlg.style.transform = "translateY(100%)";
+  setTimeout(done, 220);
+}
+dragToClose($("film"), $("film"), () => phoneSheet.matches, closeFilm);
+$("film").addEventListener("cancel", (e) => { e.preventDefault(); closeFilm(); });  // Escape, Android's back gesture
+$("film").addEventListener("submit", (e) => { if (e.target.method === "dialog") { e.preventDefault(); closeFilm(); } });  // × and Close
 $("filtersShow").addEventListener("click", () => { setFiltersOpen(false); window.scrollTo({ top: 0 }); });
 
 // Search: always a field in the bar. Escape or the × button clears it.
@@ -2038,7 +2264,8 @@ function toggleMenu(btn, menu) {
   (menu.querySelector('[aria-checked="true"]') || menu.querySelector("button, a"))?.focus();
 }
 document.addEventListener("click", (e) => {
-  if (!e.target.closest(".dd")) closeMenus();
+  // a click that redrew its own menu (the calendar's month arrows) has left the page by now: it wasn't outside
+  if (e.target.isConnected && !e.target.closest(".dd")) closeMenus();
 });
 document.addEventListener("keydown", (e) => {
   const menu = e.target.closest?.(".menu:not(.cal)");  // the date picker has its own arrow keys
@@ -2762,6 +2989,24 @@ async function handleUnsubscribe() {
 }
 
 // ---------------------------------------------------------------- boot
+// Ratings saved by extension/ show at once, without waiting for the next programme update. Only films the data has no rating
+// for: the saved one may be older than the data's, and the update (which compares their dates) brings a newer one.
+async function overlayRatings(films) {
+  const known = films.filter((f) => !f.ext?.lbRating && (f.ext?.tmdb || f.ext?.imdb));
+  if (!sb || !known.length) return;
+  try {
+    const { data } = await sb.rpc("lb_ratings_for", { tmdbs: known.map((f) => Number(f.ext.tmdb)).filter(Boolean), imdbs: known.map((f) => f.ext.imdb).filter(Boolean) });
+    let changed = false;
+    for (const f of known) {
+      const r = (data || []).find((x) => x.tmdb && x.tmdb === Number(f.ext.tmdb)) || (data || []).find((x) => x.imdb && x.imdb === f.ext.imdb);
+      if (!r) continue;
+      f.ext.lb = r.slug;
+      if (r.rating) f.ext.lbRating = Number(r.rating);
+      changed = true;
+    }
+    if (changed && state.data.films === films) { render(); refreshSheet(); }  // an open film page too
+  } catch (e) { console.error("Reading ratings failed:", e.message); }  // the data file's ratings stay
+}
 async function loadRegion(key) {
   const reg = REGIONS.find((r) => r.key === key) || REGIONS[0];
   state.region = reg.key;
@@ -2786,17 +3031,24 @@ async function loadRegion(key) {
   try { const u = await fetch("updates.json", { cache: "no-cache" }); state.updates = u.ok ? await u.json() : []; } catch { state.updates = []; }  // optional: a missing file is no updates
   const g = state.data.generated;
   $("sub").textContent = `${state.data.location} · ${state.data.sources || "Filmweb + Cinemateket"} · updated ${dayLabel(g, { short: true })} ${hhmm(g)}`;
-  $("foot").innerHTML = reg.key === "costadelsol"
-    ? `Showtimes from <a href="https://www.carteleracines.es" target="_blank" rel="noopener">CarteleraCines.es</a>, which collects them from the cinemas' ticketing systems, and for mk2 Miramar straight from <a href="https://www.mk2cines.es/miramar-fuengirola/es/miramar-fuengirola/vose" target="_blank" rel="noopener">mk2's own website</a>, refreshed twice a day and covering about two weeks ahead. Some ticket links may pay CarteleraCines a commission; the price doesn't change. Times are Spanish time. Showings in the original language are marked "Original language" (with Spanish subtitles). Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : reg.key === "winnipeg"
-    ? `Data from <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a>, <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a> and the <a href="https://davebarbercinematheque.com" target="_blank" rel="noopener">Dave Barber Cinematheque</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : reg.key === "oslo"
-    ? `Data from <a href="https://www.filmweb.no" target="_blank" rel="noopener">Filmweb</a>, <a href="https://www.cinemateket.no" target="_blank" rel="noopener">Cinemateket</a>, <a href="https://www.eventbrite.com/o/revier-117564493841" target="_blank" rel="noopener">Revier Film Club</a> (Eventbrite), <a href="https://deichman.hoopla.no" target="_blank" rel="noopener">Deichman Bjørvika</a> (Hoopla) and <a href="https://www.sommerrohouse.com/kultur/filmopplevelser/" target="_blank" rel="noopener">Sommerro</a>, refreshed several times a day. Tickets are bought on the cinemas' own sites; Revier's and Deichman's screenings are free but need a reserved seat, and Sommerro's are prepaid dinner + film packages. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`
-    : `Data from <a href="https://www.cinemaclock.com" target="_blank" rel="noopener">CinemaClock</a>, <a href="https://moviescout.ca" target="_blank" rel="noopener">MovieScout</a> and the <a href="https://evanstheatre.ca" target="_blank" rel="noopener">Evans Theatre</a>, refreshed twice a day. CinemaClock covers about the next week; showings further ahead are the cinemas' advance sales. Small theatres sell tickets at the door. Times are Manitoba time. Film descriptions and some posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB.`;
+  // Where the listings come from, and the notice TMDB requires; anything about tickets belongs with the showings.
+  const src = (url, name) => `<a href="${url}" target="_blank" rel="noopener">${name}</a>`;
+  const SOURCES = {
+    oslo: [src("https://www.filmweb.no", "Filmweb"), src("https://www.cinemateket.no", "Cinemateket"), src("https://filmklubb.revier.no", "Revier Film Club"),
+      src("https://deichman.hoopla.no", "Deichman Bjørvika"), src("https://www.sommerrohouse.com/kultur/filmopplevelser/", "Sommerro"),
+      src("https://cinemaneuf.apps.neuf.no", "Cinema Neuf"), src("https://www.oslofilmrullklubb.no", "Oslo Filmrullklubb")],
+    winnipeg: [src("https://moviescout.ca", "MovieScout"), src("https://www.cinemaclock.com", "CinemaClock"), src("https://davebarbercinematheque.com", "Dave Barber Cinematheque")],
+    costadelsol: [src("https://www.carteleracines.es", "CarteleraCines.es"), src("https://www.mk2cines.es/miramar-fuengirola/es/miramar-fuengirola/vose", "mk2")],
+    westman: [src("https://www.cinemaclock.com", "CinemaClock"), src("https://moviescout.ca", "MovieScout"), src("https://evanstheatre.ca", "Evans Theatre")],
+  };
+  $("foot").innerHTML = `Listings from ${nameList(SOURCES[reg.key] || SOURCES.westman)}.`
+    + (reg.key === "costadelsol" ? " Some ticket links may pay CarteleraCines a commission." : "")
+    + " This product uses the TMDB API but is not endorsed or certified by TMDB.";
   document.title = `Cinecrab · ${reg.name}`;
   if (!state.routed) state.page = /^#(feed|new)$/.test(location.hash) ? "feed" : "films";  // which page we open on (Films unless asked for the feed), before anything is drawn
   render();
   route();
+  overlayRatings(state.data.films);
 }
 
 // First visit on a device whose time zone is one of ours: offer that location (once). Everyone else just gets Oslo.

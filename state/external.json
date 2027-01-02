@@ -1,83 +1,92 @@
 {
-"cc-aakasamlo-oka-tara-2026": {
+"cc-angry-birds-3-2026": {
+"imdb": "tt32557122",
+"imdbAll": [
+"tt32557122"
+],
+"lb": "the-angry-birds-movie-3",
+"rt": "m/the_angry_birds_movie_3",
+"mc": "movie/the-angry-birds-movie-3",
+"en": "The Angry Birds Movie 3",
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1322273,
-"lang": "te",
-"imdb": "tt33044571",
-"en": null
-},
-"cc-always-yours-never-mine-2026": {
-"imdb": null,
-"tmdb": 1748404,
-"imdbAll": [],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-armageddon-road-2026": {
-"tmdbChecked": "2026-11-17",
-"tv": 2,
-"v": 4,
-"checked": "2026-11-17",
-"tmdb": 1565413,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1300926,
 "lang": "en",
-"imdb": "tt32358871",
-"en": "Armageddon Road",
 "enFrom": "tmdb"
 },
-"cc-chakkven-2026": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3,
-"tmdb": 1650834,
-"lang": "pa",
-"imdb": "tt40304652",
-"en": null
-},
-"cc-clayface-2026": {
-"imdb": "tt34890576",
-"tmdb": 1400940,
+"cc-artificial-2026": {
+"imdb": "tt37171180",
 "imdbAll": [
-"tt34890576"
+"tt37171180"
+],
+"lb": "artificial-1",
+"rt": "m/artificial_2026",
+"mc": "movie/artificial",
+"en": "Artificial",
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"tmdb": 1492198,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cc-athimanoharam-2026": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-25"
+},
+"cc-avengers-doomsday-2026": {
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"tmdb": 1003596,
+"imdb": "tt21357150",
+"en": "Avengers: Doomsday",
+"enFrom": "tmdb",
+"imdbAll": [
+"tt21357150"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
 "source": "moviescout"
 },
-"cc-doctor-who-the-satan-pit-event": {
-"imdb": null,
-"tmdb": 1770183,
-"imdbAll": [],
+"cc-behemoth-2026": {
+"imdb": "tt36415529",
+"tmdb": 1452168,
+"imdbAll": [
+"tt36415529"
+],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"cc-drishyam-the-conclusion-2026": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"cc-dancing-on-the-elephant-2025": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-21"
-},
-"cc-drummer-boy-2026": {
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1697911,
+"checked": "2026-12-25",
+"tmdb": 1257429,
 "lang": "en",
-"imdb": "tt10098420",
-"en": "Drummer Boy",
-"enFrom": "tmdb",
+"imdb": "tt10229640",
+"en": "Dancing on the Elephant",
+"enFrom": "tmdb"
+},
+"cc-dune-part-three-2026": {
+"imdb": "tt31378509",
+"tmdb": null,
+"imdbAll": [
+"tt31378509"
+],
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"source": "moviescout"
 },
 "cc-ebenezer-2026": {
 "imdb": "tt38773219",
@@ -86,21 +95,9 @@
 "tt38773219"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-festive-fun-with-peppa-cinema-experience-2026": {
-"imdb": "tt46666063",
-"tmdb": 1778515,
-"imdbAll": [
-"tt46666063"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-focker-in-law-2026": {
@@ -110,88 +107,9 @@
 "tt34966140"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-ghost-soldier-2026": {
-"imdb": "tt38686316",
-"tmdb": 1562642,
-"imdbAll": [
-"tt38686316"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-giant-the-play-2026": {
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1694097,
-"lang": "en",
-"imdb": "tt42870035",
-"en": "Giant",
-"enFrom": "tmdb"
-},
-"cc-godzilla-minus-zero-2026": {
-"imdb": "tt34384661",
-"tmdb": 1381071,
-"imdbAll": [
-"tt34384661"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-hadoota-2026": {
-"imdb": "tt43638234",
-"imdbAll": [
-"tt43638234"
-],
-"lb": "hadoota",
-"rt": null,
-"mc": null,
-"en": "A Story",
-"v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
-"tv": 3,
-"tmdb": 1658555,
-"lang": "ar"
-},
-"cc-hen-2025": {
-"imdb": "tt29283995",
-"imdbAll": [
-"tt29283995"
-],
-"lb": "hen-2025",
-"rt": "m/hen",
-"mc": "movie/hen",
-"en": "Hen",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1382513,
-"lang": "el"
-},
-"cc-hershey-2026": {
-"imdb": "tt17055444",
-"tmdb": 1461490,
-"imdbAll": [
-"tt17055444"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-hexed-2026": {
@@ -201,37 +119,9 @@
 "tt38077943"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-hope-2026": {
-"imdb": "tt27369017",
-"imdbAll": [
-"tt27369017"
-],
-"lb": "hope-2026",
-"rt": "m/hope_2026",
-"mc": "movie/hope-2026",
-"en": "Hope",
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-12",
-"tv": 2,
-"tmdb": 1058424,
-"lang": "ko"
-},
-"cc-how-to-rob-a-bank-2026": {
-"imdb": "tt35866986",
-"tmdb": 1437511,
-"imdbAll": [
-"tt35866986"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-i-play-rocky-2026": {
@@ -241,65 +131,133 @@
 "tt11995650"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"cc-klara-and-the-sun-2026": {
-"imdb": "tt14371256",
-"tmdb": 858035,
+"cc-irandu-vaanam-2026": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-29"
+},
+"cc-jumanji-open-world-2026": {
+"imdb": "tt26735127",
+"tmdb": 1260649,
 "imdbAll": [
-"tt14371256"
+"tt26735127"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"cc-om-chapter-one-the-blood-wood-2026": {
-"v": 4,
-"checked": "2026-11-20",
-"tmdbChecked": "2026-11-20",
-"tv": 3
-},
-"cc-ramayana-rise-of-a-legend-2026": {
-"imdb": "tt27988879",
+"cc-kabhi-khushi-kabhie-gham-2001": {
+"imdb": "tt0248126",
 "imdbAll": [
-"tt27988879"
+"tt0248126"
 ],
-"lb": "ramayana-2026",
-"rt": "m/ramayana",
-"mc": "movie/ramayana",
-"en": "Ramayana: Rise of a Legend",
+"lb": "kabhi-khushi-kabhie-gham",
+"rt": "m/kabhi_khushi_kabhie_gham",
+"mc": null,
+"en": "Sometimes Happiness Sometimes Sadness...",
 "v": 4,
-"checked": "2026-10-29",
-"tmdbChecked": "2026-10-29",
-"tv": 2,
-"tmdb": 656908,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 10757,
 "lang": "hi"
 },
-"cc-remember-2026": {
-"imdb": null,
-"tmdb": 1710024,
-"imdbAll": [],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-sense-and-sensibility-2026": {
-"imdb": "tt13609648",
-"tmdb": 1503762,
+"cc-king-2026": {
+"imdb": "tt28228084",
 "imdbAll": [
-"tt13609648"
+"tt28228084"
+],
+"lb": "king-2026",
+"rt": "m/king_2026",
+"mc": "movie/king",
+"en": "King",
+"v": 4,
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-27",
+"tv": 3,
+"tmdb": 1145110,
+"lang": "hi"
+},
+"cc-mr-irrelevant-2026": {
+"imdb": "tt30093348",
+"tmdb": 1372443,
+"imdbAll": [
+"tt30093348"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"source": "moviescout"
+},
+"cc-mysaa-2026": {
+"v": 4,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 1504630,
+"lang": "te",
+"imdb": "tt37454145",
+"en": null
+},
+"cc-november-1963-2026": {
+"v": 4,
+"checked": "2026-12-01",
+"tmdbChecked": "2026-12-01",
 "tv": 3,
+"tmdb": 1287520,
+"lang": "en",
+"imdb": "tt9219630",
+"en": "November 1963",
+"enFrom": "tmdb"
+},
+"cc-paper-tiger-2026": {
+"imdb": "tt34385689",
+"tmdb": 1381273,
+"imdbAll": [
+"tt34385689"
+],
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"source": "moviescout"
+},
+"cc-pendulum-2026": {
+"imdb": "tt34378250",
+"imdbAll": [
+"tt34378250"
+],
+"lb": "pendulum-1",
+"rt": "m/pendulum_2027",
+"mc": "movie/pendulum",
+"en": "Pendulum",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1380163,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"cc-the-angry-birds-movie-3-2026": {
+"imdb": "tt32557122",
+"tmdb": 1300926,
+"imdbAll": [
+"tt32557122"
+],
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-the-cat-in-the-hat-2026": {
@@ -309,9 +267,21 @@
 "tt2321555"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"source": "moviescout"
+},
+"cc-the-debut-2026": {
+"imdb": "tt34718200",
+"tmdb": 1391239,
+"imdbAll": [
+"tt34718200"
+],
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-the-hunger-games-sunrise-on-the-reaping-2026": {
@@ -321,110 +291,96 @@
 "tt32558705"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"cc-the-lord-of-the-rings-the-rings-of-power-2022": {
-"imdb": "tt41902195",
-"tmdb": 1828101,
-"imdbAll": [
-"tt41902195"
-],
+"cc-the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"tmdb": 120,
+"lang": "en",
+"imdb": "tt0120737",
+"en": "The Lord of the Rings: The Fellowship of the Ring",
+"enFrom": "tmdb"
 },
-"cc-whalefall-2026": {
-"imdb": "tt28535715",
-"tmdb": 1255833,
+"cc-werwulf-2026": {
+"imdb": "tt35514120",
+"tmdb": 1421903,
 "imdbAll": [
-"tt28535715"
+"tt35514120"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-wicker-2026": {
-"imdb": "tt29611136",
-"tmdb": 1195803,
-"imdbAll": [
-"tt29611136"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-wild-horse-nine-2026": {
-"imdb": "tt15799564",
-"tmdb": 891621,
-"imdbAll": [
-"tt15799564"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"cc-wildwood-2026": {
-"imdb": "tt2056785",
-"tmdb": 791523,
-"imdbAll": [
-"tt2056785"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "cc-you-can-see-everything-2026": {
-"imdb": "tt45368240",
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "tmdb": 1765072,
+"lang": "en",
+"imdb": "tt45368240",
+"en": "You Can See Everything",
+"enFrom": "tmdb",
 "imdbAll": [
 "tt45368240"
 ],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
 "source": "moviescout"
 },
-"cl-ahora-suegros-son-ellos": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"cl-angry-birds-3-pelicula": {
+"imdb": "tt32557122",
+"imdbAll": [
+"tt32557122"
+],
+"lb": "the-angry-birds-movie-3",
+"rt": "m/the_angry_birds_movie_3",
+"mc": null,
+"en": "The Angry Birds Movie 3",
 "v": 4,
-"checked": "2026-11-22"
-},
-"cl-apartamento": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 284,
+"tmdb": 1300926,
 "lang": "en",
-"imdb": "tt0053604",
-"en": "The Apartment",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1300926,
+"year": "2026",
+"directors": [
+"John Rice"
+]
+}
 },
-"cl-blade-runner": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"cl-ano-cero-nacimiento-cristo": {
+"imdb": "tt34491649",
+"imdbAll": [
+"tt34491649"
+],
+"lb": "zero-ad",
+"rt": "m/zero_ad",
+"mc": null,
+"en": "Zero A.D.: The Birth of Christ",
 "v": 4,
-"checked": "2026-11-13",
-"tmdb": 78,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1408207,
 "lang": "en",
-"imdb": "tt0083658",
-"en": "Blade Runner",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1408207,
+"year": "2026",
+"directors": [
+"Alejandro Monteverde"
+]
+}
 },
 "cl-bola-negra": {
 "imdb": "tt35511966",
@@ -434,142 +390,45 @@
 "lb": "the-black-ball-2026",
 "rt": "m/la_bola_negra",
 "mc": "movie/the-black-ball",
-"en": null,
+"en": "La bola negra",
 "v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1422041,
-"lang": "es"
+"lang": "es",
+"theirs": {
+"tmdb": 1422041,
+"year": "2026",
+"directors": [
+"Javier Ambrossi",
+"Javier Calvo"
+]
+}
 },
-"cl-buscavidas": {
+"cl-corsaire-26-27": {
+"v": 4,
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
+"tv": 4
+},
+"cl-dune-parte-tres": {
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "v": 4,
 "checked": "2026-11-13",
-"tmdb": 990,
+"tmdb": 1170608,
 "lang": "en",
-"imdb": "tt0054997",
-"en": "The Hustler",
-"enFrom": "tmdb"
-},
-"cl-campamento-miasma": {
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3
-},
-"cl-cascanueces-26-27-1": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3
-},
-"cl-citas-pelicula": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3
-},
-"cl-clayface": {
-"imdb": "tt34890576",
-"imdbAll": [
-"tt34890576"
-],
-"lb": "clayface",
-"rt": "m/clayface",
-"mc": null,
-"en": "Clayface",
-"v": 4,
-"checked": "2026-10-10",
-"tmdbChecked": "2026-10-10",
-"tv": 2,
-"tmdb": 1400940,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"cl-como-robar-banco": {
-"imdb": "tt35866986",
-"imdbAll": [
-"tt35866986"
-],
-"lb": "how-to-rob-a-bank-2026",
-"rt": "m/how_to_rob_a_bank_2026",
-"mc": "movie/how-to-rob-a-bank-2026",
-"en": "How to Rob a Bank",
-"v": 4,
-"checked": "2026-11-11",
-"tmdbChecked": "2026-11-11",
-"tv": 2,
-"tmdb": 1437511,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"cl-corazon-bestia": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1263337,
-"lang": "en",
-"imdb": "tt7526136",
-"en": "Heart of the Beast",
+"imdb": "tt31378509",
+"en": "Dune: Part Three",
 "enFrom": "tmdb",
-"v": 4
-},
-"cl-delitos-faltas": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 11562,
-"lang": "en",
-"imdb": "tt0097123",
-"en": "Crimes and Misdemeanors",
-"enFrom": "tmdb"
-},
-"cl-director": {
-"imdb": "tt38454494",
-"imdbAll": [
-"tt38454494"
-],
-"lb": "el-director-1",
-"rt": null,
-"mc": null,
-"en": "The Editor",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1550356,
-"lang": "es"
-},
-"cl-dune": {
-"imdb": "tt1160419",
-"imdbAll": [
-"tt1160419"
-],
-"lb": "dune-2021",
-"rt": "m/dune_2021",
-"mc": "movie/dune-part-one",
-"en": "Dune",
-"v": 4,
-"checked": "2026-11-21",
-"tmdbChecked": "2026-11-21",
-"tv": 3,
-"tmdb": 438631,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"cl-dune-parte-dos": {
-"v": 4,
-"checked": "2026-11-21",
-"tmdbChecked": "2026-11-21",
-"tv": 3,
-"tmdb": 693134,
-"lang": "en",
-"imdb": "tt15239678",
-"en": "Dune: Part Two",
-"enFrom": "tmdb"
+"theirs": {
+"tmdb": 1170608,
+"year": "2026",
+"directors": [
+"Denis Villeneuve"
+]
+}
 },
 "cl-gato-sombrero": {
 "imdb": "tt2321555",
@@ -578,15 +437,23 @@
 ],
 "lb": "the-cat-in-the-hat-2026",
 "rt": "m/the_cat_in_the_hat",
-"mc": null,
+"mc": "movie/the-cat-in-the-hat-2026",
 "en": "The Cat in the Hat",
 "v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1117898,
 "lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1117898,
+"year": "2026",
+"directors": [
+"Erica Rivinoja",
+"Alessandro Carloni"
+]
+}
 },
 "cl-hechizo-bienvenidos-hexe": {
 "imdb": "tt38077943",
@@ -598,12 +465,38 @@
 "mc": "movie/hexed",
 "en": "Hexed",
 "v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1538497,
 "lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1538497,
+"year": "2026",
+"directors": [
+"Jason Hand",
+"Fawn Veerasunthorn"
+]
+}
+},
+"cl-ink-escandalo-es-noticia": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1532610,
+"lang": "en",
+"imdb": "tt37967547",
+"en": "INK",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1532610,
+"year": "2026",
+"directors": [
+"Danny Boyle"
+]
+}
 },
 "cl-juegos-hambre-amanecer-cosecha": {
 "imdb": "tt32558705",
@@ -615,1256 +508,2993 @@
 "mc": "movie/the-hunger-games-sunrise-on-the-reaping",
 "en": "The Hunger Games: Sunrise on the Reaping",
 "v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1300968,
 "lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1300968,
+"year": "2026",
+"directors": [
+"Francis Lawrence"
+]
+}
 },
-"cl-karateka": {
+"cl-jumanji-mundo-abierto": {
 "v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
-"tmdb": 1365224,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1260649,
+"lang": "en",
+"imdb": "tt26735127",
+"en": "Jumanji: Open World",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1260649,
+"year": "2026",
+"directors": [
+"Jake Kasdan"
+]
+}
+},
+"cl-licantropo": {
+"v": 4,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1421903,
+"lang": "en",
+"imdb": "tt35514120",
+"en": "Werwulf",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1421903,
+"year": "2026",
+"directors": [
+"Robert Eggers"
+]
+}
+},
+"cl-perfectos-conocidos": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1548560,
 "lang": "es",
-"imdb": "tt36462691",
-"en": null
+"imdb": "tt38973665",
+"en": "Familiar Strangers",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1548560,
+"year": "2027",
+"directors": [
+"Javier Fesser"
+]
+}
 },
 "cl-ratones-ataque-operacion-navidad": {
 "v": 4,
-"checked": "2026-11-11",
-"tmdbChecked": "2026-11-11",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1427833,
 "lang": "no",
 "imdb": "tt35727399",
 "en": "A Mouse Hunt for Christmas",
-"enFrom": "tmdb"
-},
-"cl-ruega-nosotras": {
-"v": 4,
-"checked": "2026-11-04",
-"tmdbChecked": "2026-11-04",
-"tv": 2,
-"tmdb": 1522071,
-"lang": "es",
-"imdb": "tt37729109",
-"en": "Pray for Us",
-"enFrom": "tmdb"
-},
-"cl-scrooge-fantasmas-navidad": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-16"
-},
-"cl-wild-horse-nine": {
-"imdb": "tt15799564",
-"imdbAll": [
-"tt15799564"
-],
-"lb": "wild-horse-nine",
-"rt": "m/wild_horse_nine",
-"mc": "movie/wild-horse-nine",
-"en": "Wild Horse Nine",
-"v": 4,
-"checked": "2026-11-11",
-"tmdbChecked": "2026-11-11",
-"tv": 2,
-"tmdb": 891621,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"cm-13-lakes": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 36067,
-"imdb": "tt0445158",
-"en": "13 Lakes",
-"imdbAll": [
-"tt0445158"
-],
-"lb": "13-lakes",
-"rt": "m/thirteen-lakes",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-2026-troll-i-eske-desember": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-19"
-},
-"cm-a-better-tomorrow": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 11471,
-"imdb": "tt0092263",
-"en": "A Better Tomorrow",
-"imdbAll": [
-"tt0092263"
-],
-"lb": "a-better-tomorrow",
-"rt": "m/better_tomorrow",
-"mc": "movie/a-better-tomorrow",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-a-fox-under-a-pink-moon": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 951018,
-"imdb": "tt18163224",
-"en": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-aldri-annet-enn-brak": {
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 56643,
-"imdb": "tt0179068",
-"en": "Nothing but Troubles",
 "enFrom": "tmdb",
-"imdbAll": [
-"tt0179068"
-],
-"lb": "nothing-but-troubles",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
+"theirs": {
+"tmdb": 1427833,
+"year": "2025",
+"directors": [
+"Henrik Martin Dahlsbakken"
+]
+}
 },
-"cm-angst": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 452481,
-"imdb": "tt0185882",
-"en": null,
-"imdbAll": [
-"tt0185882"
-],
-"lb": "angst-1976",
-"rt": null,
-"mc": null,
+"cl-rocky": {
 "v": 4,
-"checked": "2026-10-03"
-},
-"cm-bawke-hedda": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-celine-og-julie": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 27019,
-"imdb": "tt0071381",
-"en": "Celine and Julie Go Boating",
-"imdbAll": [
-"tt0071381"
-],
-"lb": "celine-and-julie-go-boating",
-"rt": "m/celine-et-julie-vont-en-bateau-celine-and-julie-go-boating",
-"mc": "movie/celine-and-julie-go-boating",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-death-becomes-her": {
-"imdb": "tt0104070",
-"imdbAll": [
-"tt0104070"
-],
-"lb": "death-becomes-her",
-"rt": "m/death_becomes_her",
-"mc": "movie/death-becomes-her",
-"en": "Death Becomes Her",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 9374,
+"tmdb": 1366,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"cm-die-hard": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 562,
-"imdb": "tt0095016",
-"en": "Die Hard",
-"imdbAll": [
-"tt0095016"
-],
-"lb": "die-hard",
-"rt": "m/die_hard",
-"mc": "movie/die-hard",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-die-hard-2": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1573,
-"imdb": "tt0099423",
-"en": "Die Hard 2",
-"imdbAll": [
-"tt0099423"
-],
-"lb": "die-hard-2",
-"rt": "m/die_hard_2_1990",
-"mc": "movie/die-hard-2",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-en-fremmed-flytter-inn": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 470415,
-"imdb": "tt7290748",
-"en": "The Stranger",
+"imdb": "tt0075148",
+"en": "Rocky",
 "enFrom": "tmdb",
-"v": 4,
-"checked": "2026-10-03"
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
 },
-"cm-everything-everywhere-all-at-once": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 545611,
-"imdb": "tt6710474",
-"en": "Everything Everywhere All at Once",
-"imdbAll": [
-"tt6710474"
-],
-"lb": "everything-everywhere-all-at-once",
-"rt": "m/everything_everywhere_all_at_once",
-"mc": "movie/everything-everywhere-all-at-once",
+"cl-taxi-driver": {
 "v": 4,
-"checked": "2026-10-03"
-},
-"cm-eyes-wide-shut": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 345,
-"imdb": "tt0120663",
-"en": "Eyes Wide Shut",
-"imdbAll": [
-"tt0120663"
-],
-"lb": "eyes-wide-shut",
-"rt": "m/eyes_wide_shut",
-"mc": "movie/eyes-wide-shut",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-fanny-og-alexander": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 5961,
-"imdb": "tt0083922",
-"en": "Fanny and Alexander",
-"imdbAll": [
-"tt0083922"
-],
-"lb": "fanny-and-alexander",
-"rt": "m/fanny_and_alexander",
-"mc": "movie/fanny-and-alexander",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-fire-eventyr-med-reinette-mirabelle": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 37189,
-"imdb": "tt0090565",
-"en": null,
-"imdbAll": [
-"tt0090565"
-],
-"lb": "four-adventures-of-reinette-and-mirabelle",
-"rt": "m/four_adventures_of_reinette_and_mirabelle",
-"mc": "movie/four-adventures-of-reinette-and-mirabelle",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-fra-nrk-arkivet-julekalender-spesial": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-fullmanenetter": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 27102,
-"imdb": "tt0087821",
-"en": "Full Moon in Paris",
-"imdbAll": [
-"tt0087821"
-],
-"lb": "full-moon-in-paris",
-"rt": "m/full_moon_in_paris",
-"mc": "movie/full-moon-in-paris",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-funny-face": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 13320,
-"imdb": "tt0050419",
-"en": "Funny Face",
-"imdbAll": [
-"tt0050419"
-],
-"lb": "funny-face",
-"rt": "m/funny_face",
-"mc": "movie/funny-face",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-gaza": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 566212,
-"imdb": "tt8995252",
-"en": "Gaza",
-"imdbAll": [
-"tt8995252"
-],
-"lb": "gaza",
-"rt": "m/gaza",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-ghost-world": {
-"imdb": "tt0162346",
-"imdbAll": [
-"tt0162346"
-],
-"lb": "ghost-world",
-"rt": "m/ghost_world",
-"mc": "movie/ghost-world",
-"en": "Ghost World",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1548,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"cm-gubben-og-katten-og-nissemaskinen": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 39702,
-"imdb": "tt0493440",
-"en": "Pettson & Findus III - Pettson's Promise",
-"imdbAll": [
-"tt0493440"
-],
-"lb": "pettson-findus-the-tomte-machine",
-"rt": "m/770684223",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-harold-and-maude": {
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 343,
-"imdb": "tt0067185",
-"en": "Harold and Maude",
-"imdbAll": [
-"tt0067185"
-],
-"lb": "harold-and-maude",
-"rt": "m/harold_and_maude",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-herr-bachmann-og-klassen-hans": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 795812,
-"imdb": "tt14035048",
-"en": "Mr. Bachmann and His Class",
-"imdbAll": [
-"tt14035048"
-],
-"lb": "mr-bachmann-and-his-class",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-idiotene": {
-"imdb": "tt0154421",
-"imdbAll": [
-"tt0154421"
-],
-"lb": "the-idiots",
-"rt": "m/the-idiots",
-"mc": "movie/the-idiots",
-"en": "The Idiots",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 452,
-"lang": "da",
-"enFrom": "tmdb"
-},
-"cm-its-a-wonderful-life": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1585,
-"enFrom": "tmdb"
-},
-"cm-karlsson-pa-taket-1974": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 30576,
-"imdb": "tt0073227",
-"en": "Karlsson on the Roof",
-"imdbAll": [
-"tt0073227"
-],
-"lb": "karlsson-on-the-roof-1974",
-"rt": "m/770681352",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-kristin-lavransdatter": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 57438,
-"imdb": "tt0113576",
-"en": null,
-"imdbAll": [
-"tt0113576"
-],
-"lb": "kristin-lavransdatter",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-la-defense-trilogien": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-lille-frk-norge": {
-"imdb": "tt0378255",
-"imdbAll": [
-"tt0378255"
-],
-"lb": "the-beast-of-beauty",
-"rt": "m/the_beast_of_beauty_2003",
-"mc": null,
-"en": "The Beast of Beauty",
-"v": 4,
-"checked": "2026-11-04",
-"tmdbChecked": "2026-11-04",
-"tv": 2,
-"tmdb": 382012,
-"lang": "no",
-"enFrom": "tmdb"
-},
-"cm-min-venninnes-venn": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 64544,
-"imdb": "tt0092550",
-"en": "Boyfriends and Girlfriends",
-"imdbAll": [
-"tt0092550"
-],
-"lb": "boyfriends-and-girlfriends",
-"rt": "m/boyfriends_and_girlfriends",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-miracle-on-34th-street": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 11881,
-"imdb": "tt0039628",
-"en": "Miracle on 34th Street",
-"imdbAll": [
-"tt0039628"
-],
-"lb": "miracle-on-34th-street",
-"rt": "m/miracle_on_34th_street",
-"mc": "movie/miracle-on-34th-street",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-mitt-palestina": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1219620,
-"imdb": "tt29344894",
-"en": "All That's Left Of You",
-"imdbAll": [
-"tt29344894"
-],
-"lb": "all-thats-left-of-you",
-"rt": "m/all_thats_left_of_you",
-"mc": "movie/all-thats-left-of-you",
-"v": 4,
-"checked": "2026-10-05"
-},
-"cm-mongoland": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 71807,
-"imdb": "tt0273833",
-"en": null,
-"imdbAll": [
-"tt0273833"
-],
-"lb": "mongoland",
-"rt": "m/573759462",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-my-national-gallery": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-of-mud-and-blood": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1108782,
-"imdb": "tt24801574",
-"en": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-orlando": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 9300,
-"imdb": "tt0107756",
-"en": "Orlando",
-"imdbAll": [
-"tt0107756"
-],
-"lb": "orlando",
-"rt": "m/orlando",
-"mc": "movie/orlando",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-oslo-31-august": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 75233,
-"imdb": "tt1736633",
-"en": "Oslo, August 31st",
-"imdbAll": [
-"tt1736633"
-],
-"lb": "oslo-august-31st",
-"rt": "m/oslo_august_31st",
-"mc": "movie/oslo-august-31st",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-paraplyene-i-cherbourg": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 5967,
-"imdb": "tt0058450",
-"en": "The Umbrellas of Cherbourg",
-"imdbAll": [
-"tt0058450"
-],
-"lb": "the-umbrellas-of-cherbourg",
-"rt": "m/the_umbrellas_of_cherbourg_1964",
-"mc": "movie/the-umbrellas-of-cherbourg",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-pauline-pa-stranden": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 10293,
-"imdb": "tt0086087",
-"en": "Pauline at the Beach",
-"imdbAll": [
-"tt0086087"
-],
-"lb": "pauline-at-the-beach",
-"rt": "m/pauline_at_the_beach",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-pushwagner": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 71536,
-"imdb": "tt1941627",
-"en": null,
-"imdbAll": [
-"tt1941627"
-],
-"lb": "pushwagner",
-"rt": "m/pushwagner",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-reisen-til-julestjernen": {
-"imdb": "tt0075128",
-"imdbAll": [
-"tt0075128"
-],
-"lb": "journey-to-the-christmas-star-1976",
-"rt": null,
-"mc": null,
-"en": "Journey to the Christmas Star",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 60767,
-"enFrom": "tmdb"
-},
-"cm-resilience": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1446201,
-"imdb": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-small-roads": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
-"cm-snekker-andersen-og-julenissen": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 422791,
-"imdb": "tt5531536",
-"en": "Santa Swap: Merry Christmas Mr. Andersen",
-"imdbAll": [
-"tt5531536",
-"tt10474510"
-],
-"lb": "santa-swap-merry-christmas-mr-andersen",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-solan-og-ludvig---jul-i-flaklypa": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 230731,
-"imdb": "tt2769896",
-"en": "Snow for Christmas",
-"imdbAll": [
-"tt2769896"
-],
-"lb": "louis-luca-and-the-snow-machine",
-"rt": "m/louis_and_luca_and_the_snow_machine",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-stargate-en-julefortelling": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1173147,
-"imdb": "tt29010529",
-"en": "Brightly Shining",
-"enFrom": "tmdb",
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-stemple-pass": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3,
-"tmdb": 170884,
-"lang": "en",
-"imdb": "tt2652874",
-"en": "Stemple Pass",
-"enFrom": "tmdb"
-},
-"cm-streik-bull-tuhus": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 368108,
-"imdb": "tt0217070",
-"en": null,
-"imdbAll": [
-"tt0217070"
-],
-"lb": "streik",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"cm-syk-pike": {
-"imdb": "tt18816518",
-"imdbAll": [
-"tt18816518"
-],
-"lb": "sick-of-myself",
-"rt": "m/sick_of_myself",
-"mc": "movie/sick-of-myself",
-"en": "Sick of Myself",
-"v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 788734,
-"lang": "no",
-"enFrom": "tmdb"
-},
-"cm-taxi-driver": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
 "tmdb": 103,
+"lang": "en",
 "imdb": "tt0075314",
 "en": "Taxi Driver",
-"imdbAll": [
-"tt0075314"
-],
-"lb": "taxi-driver",
-"rt": "m/taxi_driver",
-"mc": "movie/taxi-driver-1976",
-"v": 4,
-"checked": "2026-10-03"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
+]
+}
 },
-"cm-the-big-lebowski": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 115,
-"imdb": "tt0118715",
-"en": "The Big Lebowski",
-"imdbAll": [
-"tt0118715"
-],
-"lb": "the-big-lebowski",
-"rt": "m/the_big_lebowski",
-"mc": "movie/the-big-lebowski",
+"cl-testigo-cargo": {
 "v": 4,
-"checked": "2026-10-03"
-},
-"cm-the-shining": {
-"imdb": "tt0081505",
-"imdbAll": [
-"tt0081505"
-],
-"lb": "the-shining",
-"rt": "m/shining",
-"mc": "movie/the-shining",
-"en": "The Shining",
-"v": 4,
-"checked": "2026-10-03",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"tmdb": 694,
+"tmdb": 37257,
 "lang": "en",
-"enFrom": "tmdb"
+"imdb": "tt0051201",
+"en": "Witness for the Prosecution",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 37257,
+"year": "1957",
+"directors": [
+"Billy Wilder"
+]
+}
 },
-"cm-tillitsmannen": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 973513,
-"imdb": "tt0261355",
+"cl-vaya-tropa": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1783068,
+"lang": "es",
+"imdb": null,
 "en": null,
-"imdbAll": [
-"tt0261355"
-],
-"lb": "tillitsmannen",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
+"theirs": {
+"tmdb": 1783068,
+"year": "2027",
+"directors": [
+"Curro Velázquez"
+]
+}
 },
-"cm-vagabond": {
-"imdb": "tt0089960",
-"imdbAll": [
-"tt0089960"
-],
-"lb": "vagabond",
-"rt": "m/vagabond",
-"mc": null,
-"en": "Vagabond",
-"v": 4,
-"checked": "2026-11-05",
-"tmdbChecked": "2026-11-05",
-"tv": 2,
-"tmdb": 44018,
-"lang": "fr"
-},
-"cm-white-paradise": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 404224,
-"imdb": "tt0165659",
-"en": "White Paradise",
-"imdbAll": [
-"tt0165659"
-],
-"lb": "white-paradise",
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"db-its-a-wonderful-life-4k-restoration": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-11-17",
+"cl-vengadores-doomsday": {
 "tmdbChecked": "2026-11-17",
 "tv": 3,
-"tmdb": 1585,
+"v": 4,
+"checked": "2026-11-13",
+"tmdb": 1003596,
 "lang": "en",
-"enFrom": "tmdb"
+"imdb": "tt21357150",
+"en": "Avengers: Doomsday",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1003596,
+"year": "2026",
+"directors": [
+"Joe Russo",
+"Anthony Russo"
+]
+}
 },
-"db-mares-nest": {
-"imdb": "tt37537649",
+"cm-12-edsvorne-menn": {
+"imdb": "tt0050083",
 "imdbAll": [
-"tt37537649"
+"tt0050083"
 ],
-"lb": "mares-nest-2025",
-"rt": null,
-"mc": null,
-"en": "Mare's Nest",
+"lb": "12-angry-men",
+"rt": "m/1000013_12_angry_men",
+"mc": "movie/12-angry-men",
+"en": "12 Angry Men",
 "v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
-"tmdb": 1510310,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 389,
 "lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 389,
+"year": "1957",
+"directors": [
+"Sidney Lumet"
+]
+}
 },
-"db-my-brothers-wedding-4k-restoration": {
-"v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
-"tmdb": 91735,
-"lang": "en",
-"imdb": "tt0087763",
-"en": "My Brother's Wedding",
-"enFrom": "tmdb"
-},
-"db-otium": {
-"v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
-"tmdb": 1596933,
-"lang": "en",
-"imdb": "tt39372926",
-"en": "Otium",
-"enFrom": "tmdb"
-},
-"db-rex-a-dinosaurs-story": {
-"imdb": "tt0227379",
+"cm-1958": {
+"imdb": "tt0080314",
 "imdbAll": [
-"tt0227379"
+"tt0080314"
 ],
-"lb": "rex-a-dinosaurs-story",
+"lb": "1958",
 "rt": null,
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 627110,
-"lang": "ja"
+"tmdb": 76440,
+"lang": "no",
+"theirs": {
+"tmdb": 76440,
+"year": "1980",
+"directors": [
+"Oddvar Bull Tuhus"
+]
+}
 },
-"db-saigon-story-two-shootings-in-the-forest-kingdom": {
+"cm-2027-troll-i-eske-januar": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-27"
+},
+"cm-a-well-for-the-thirsty": {
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
 "tv": 3,
-"tmdb": 1606750,
+"tmdb": 149455,
+"lang": "uk",
+"imdb": "tt0059655",
+"en": "A Spring for the Thirsty",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 149455,
+"year": "1965",
+"directors": [
+"Yuri Ilyenko"
+]
+}
+},
+"cm-a-woman-under-the-influence": {
+"imdb": "tt0072417",
+"imdbAll": [
+"tt0072417"
+],
+"lb": "a-woman-under-the-influence",
+"rt": "m/woman_under_the_influence",
+"mc": "movie/a-woman-under-the-influence",
+"en": "A Woman Under the Influence",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 29845,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 29845,
+"year": "1974",
+"directors": [
+"John Cassavetes"
+]
+}
+},
+"cm-affeksjonsverdi": {
+"imdb": "tt27714581",
+"imdbAll": [
+"tt27714581"
+],
+"lb": "sentimental-value-2025",
+"rt": "m/sentimental_value",
+"mc": "movie/sentimental-value",
+"en": "Sentimental Value",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1124566,
+"lang": "no",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1124566,
+"year": "2025",
+"directors": [
+"Joachim Trier"
+]
+}
+},
+"cm-alle-os-og-siloen": {
+"v": 4,
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1620138,
+"lang": "da",
+"imdb": null,
+"en": "The Silo and Us",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1620138,
+"year": "2026",
+"directors": [
+"Carina Randløv"
+]
+}
+},
+"cm-ante": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 452923,
+"lang": "se",
+"imdb": "tt0231157",
+"en": "The Boy from Lapland",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 452923,
+"year": "1976",
+"directors": [
+"Arvid Skauge"
+]
+}
+},
+"cm-arriettas-hemmelige-verden": {
+"imdb": "tt1568921",
+"imdbAll": [
+"tt1568921"
+],
+"lb": "the-secret-world-of-arrietty",
+"rt": "m/the_secret_world_of_arrietty",
+"mc": "movie/the-secret-world-of-arrietty",
+"en": "Arrietty",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 51739,
+"lang": "ja",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 51739,
+"year": "2010",
+"directors": [
+"Hiromasa Yonebayashi"
+]
+}
+},
+"cm-barry-lyndon": {
+"imdb": "tt0072684",
+"imdbAll": [
+"tt0072684"
+],
+"lb": "barry-lyndon",
+"rt": "m/barry_lyndon",
+"mc": "movie/barry-lyndon",
+"en": "Barry Lyndon",
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 3175,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 3175,
+"year": "1975",
+"directors": [
+"Stanley Kubrick"
+]
+}
+},
+"cm-belle-de-jour": {
+"imdb": "tt0061395",
+"imdbAll": [
+"tt0061395"
+],
+"lb": "belle-de-jour",
+"rt": "m/belle_de_jour",
+"mc": null,
+"en": null,
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 649,
 "lang": "fr",
-"imdb": "tt36451987",
-"en": null
+"theirs": {
+"tmdb": 649,
+"year": "1967",
+"directors": [
+"Luis Buñuel"
+]
+}
 },
-"db-the-best-way-is-by-accident": {
-"imdb": "tt42353729",
+"cm-bestevenner": {
+"imdb": "tt1503710",
 "imdbAll": [
-"tt42353729"
+"tt1503710"
 ],
-"lb": "la-meilleure-facon-cest-par-accident",
+"lb": "rafiki",
+"rt": "m/bestevenner",
+"mc": null,
+"en": "Rafiki",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 160498,
+"lang": "no",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 160498,
+"year": "2009",
+"directors": [
+"Christian Lo"
+]
+}
+},
+"cm-big-trouble-in-little-china": {
+"imdb": "tt0090728",
+"imdbAll": [
+"tt0090728"
+],
+"lb": "big-trouble-in-little-china",
+"rt": "m/big_trouble_in_little_china",
+"mc": "movie/big-trouble-in-little-china",
+"en": "Big Trouble in Little China",
+"v": 4,
+"checked": "2026-12-12",
+"tmdbChecked": "2026-12-12",
+"tv": 3,
+"tmdb": 6978,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 6978,
+"year": "1986",
+"directors": [
+"John Carpenter"
+]
+}
+},
+"cm-black-narcissus": {
+"imdb": "tt0039192",
+"imdbAll": [
+"tt0039192"
+],
+"lb": "black-narcissus",
+"rt": "m/black_narcissus",
+"mc": null,
+"en": "Black Narcissus",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 16391,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 16391,
+"year": "1947",
+"directors": [
+"Michael Powell",
+"Emeric Pressburger"
+]
+}
+},
+"cm-blucher": {
+"imdb": "tt0094772",
+"imdbAll": [
+"tt0094772"
+],
+"lb": "blucher",
 "rt": null,
 "mc": null,
-"en": "The Best Way is by Accident",
+"en": null,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
 "tv": 3,
-"tmdb": 1571076,
-"lang": "fr"
+"tmdb": 140084,
+"lang": "no",
+"theirs": {
+"tmdb": 140084,
+"year": "1988",
+"directors": [
+"Oddvar Bull Tuhus"
+]
+}
 },
-"db-the-changeling": {
-"imdb": "tt0080516",
+"cm-buddy": {
+"imdb": "tt0371589",
 "imdbAll": [
-"tt0080516"
+"tt0371589"
 ],
-"lb": "the-changeling",
-"rt": "m/changeling",
-"mc": "movie/the-changeling-1980",
-"en": "The Changeling",
+"lb": "buddy-2003",
+"rt": "m/343380391",
+"mc": null,
+"en": null,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 13550,
+"tmdb": 15177,
+"lang": "no",
+"theirs": {
+"tmdb": 15177,
+"year": "2003",
+"directors": [
+"Morten Tyldum"
+]
+}
+},
+"cm-camouflage": {
+"imdb": "tt0075730",
+"imdbAll": [
+"tt0075730"
+],
+"lb": "camouflage-1977",
+"rt": "m/770811178",
+"mc": null,
+"en": "Camouflage",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 139467,
+"lang": "pl",
+"theirs": {
+"tmdb": 139467,
+"year": "1977",
+"directors": [
+"Krzysztof Zanussi"
+]
+}
+},
+"cm-carsten-e-munch": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
+},
+"cm-cctv-social": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-30"
+},
+"cm-citizen-kane": {
+"imdb": "tt0033467",
+"imdbAll": [
+"tt0033467"
+],
+"lb": "citizen-kane",
+"rt": "m/citizen_kane",
+"mc": "movie/citizen-kane-1941",
+"en": "Citizen Kane",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 15,
 "lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 15,
+"year": "1941",
+"directors": [
+"Orson Welles"
+]
+}
 },
-"db-the-cook-the-thief-his-wife-her-lover": {
-"imdb": "tt0097108",
+"cm-close": {
+"imdb": "tt9660502",
 "imdbAll": [
-"tt0097108"
+"tt9660502"
 ],
-"lb": "the-cook-the-thief-his-wife-her-lover",
-"rt": "m/cook_the_thief_his_wife_and_her_lover",
-"mc": "movie/the-cook-the-thief-his-wife-her-lover",
-"en": "The Cook, the Thief, His Wife and Her Lover",
+"lb": "close-2022",
+"rt": "m/close_2022",
+"mc": "movie/close-2022",
+"en": null,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 7452,
-"lang": "en"
+"tmdb": 901563,
+"lang": "fr",
+"theirs": {
+"tmdb": 901563,
+"year": "2022",
+"directors": [
+"Lukas Dhont"
+]
+}
 },
-"db-the-day-she-returns": {
-"imdb": "tt39368030",
+"cm-closure": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1596319,
+"lang": "pl",
+"imdb": "tt39075417",
+"en": null,
+"theirs": {
+"tmdb": 1596319,
+"year": "2026",
+"directors": [
+"Michał Marczak"
+]
+}
+},
+"cm-cold-war": {
+"imdb": "tt6543652",
 "imdbAll": [
-"tt39368030"
+"tt6543652"
 ],
-"lb": "the-day-she-returns",
+"lb": "cold-war-2018",
+"rt": "m/cold_war_2018",
+"mc": "movie/cold-war",
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 440298,
+"lang": "pl",
+"theirs": {
+"tmdb": 440298,
+"year": "2018",
+"directors": [
+"Paweł Pawlikowski"
+]
+}
+},
+"cm-contact": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 686,
+"lang": "en",
+"imdb": "tt0118884",
+"en": "Contact",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 686,
+"year": "1997",
+"directors": [
+"Robert Zemeckis"
+]
+}
+},
+"cm-crazy": {
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
+},
+"cm-creature-from-the-black-lagoon-3d": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
+},
+"cm-da-mumbo-jumbo-ble-kjempestor": {
+"imdb": "tt28942997",
+"imdbAll": [
+"tt28942997"
+],
+"lb": null,
+"rt": "m/when_mumbo_jumbo_grew_giant",
+"mc": null,
+"en": "Mumbo Jumbo",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1218067,
+"lang": "da",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1218067,
+"year": "2026",
+"directors": [
+"Karsten Kiilerich"
+]
+}
+},
+"cm-de-andres-liv": {
+"imdb": "tt0405094",
+"imdbAll": [
+"tt0405094"
+],
+"lb": "the-lives-of-others",
+"rt": "m/the_lives_of_others",
+"mc": "movie/the-lives-of-others",
+"en": "The Lives of Others",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 582,
+"lang": "de",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 582,
+"year": "2006",
+"directors": [
+"Florian Henckel von Donnersmarck"
+]
+}
+},
+"cm-de-elskende-ved-polarsirkelen": {
+"imdb": "tt0133363",
+"imdbAll": [
+"tt0133363"
+],
+"lb": "lovers-of-the-arctic-circle",
+"rt": "m/lovers_of_the_arctic_circle",
+"mc": null,
+"en": "Lovers of the Arctic Circle",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1414,
+"lang": "es",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1414,
+"year": "1998",
+"directors": [
+"Julio Medem"
+]
+}
+},
+"cm-de-toffeste-gutta": {
+"imdb": "tt2750632",
+"imdbAll": [
+"tt2750632"
+],
+"lb": "the-tough-guys",
+"rt": "m/de_toffeste_gutta",
+"mc": null,
+"en": "The Tough Guys",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 249146,
+"lang": "no",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 249146,
+"year": "2013",
+"directors": [
+"Christian Lo"
+]
+}
+},
+"cm-decay": {
+"imdb": "tt0105220",
+"imdbAll": [
+"tt0105220"
+],
+"lb": "collapse-1990",
 "rt": null,
 "mc": null,
-"en": "The Day She Returns",
+"en": "Decay",
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
 "tv": 3,
-"tmdb": 1498915,
-"lang": "ko"
+"tmdb": 82851,
+"lang": "ru",
+"theirs": {
+"tmdb": 82851,
+"year": "1990",
+"directors": [
+"Mykhailo Belikov"
+]
+}
 },
-"db-two-cuckolds-go-swimming": {
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1099216,
-"lang": "en",
-"imdb": "tt21375462",
-"en": "Two Cuckolds Go Swimming",
-"enFrom": "tmdb"
-},
-"db-unzipped-4k-restoration": {
-"imdb": "tt0114805",
+"cm-dog-day-afternoon": {
+"imdb": "tt0072890",
 "imdbAll": [
-"tt0114805"
+"tt0072890"
 ],
-"lb": "unzipped",
-"rt": "m/unzipped",
+"lb": "dog-day-afternoon",
+"rt": "m/dog_day_afternoon",
+"mc": "movie/dog-day-afternoon",
+"en": "Dog Day Afternoon",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 968,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 968,
+"year": "1975",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-dogfight": {
+"imdb": "tt0101748",
+"imdbAll": [
+"tt0101748"
+],
+"lb": "dogfight",
+"rt": "m/1036458-dogfight",
 "mc": null,
-"en": "Unzipped",
+"en": "Dogfight",
 "v": 4,
-"checked": "2026-11-14",
-"tmdbChecked": "2026-11-14",
-"tv": 2,
-"tmdb": 77350,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 14667,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 14667,
+"year": "1991",
+"directors": [
+"Nancy Savoca"
+]
+}
+},
+"cm-donkey-skin": {
+"imdb": "tt0066207",
+"imdbAll": [
+"tt0066207"
+],
+"lb": "donkey-skin",
+"rt": "m/donkey_skin",
+"mc": "movie/donkey-skin",
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 5590,
+"lang": "fr",
+"theirs": {
+"tmdb": 5590,
+"year": "1970",
+"directors": [
+"Jacques Demy"
+]
+}
+},
+"cm-ernest-og-celestine": {
+"imdb": "tt1816518",
+"imdbAll": [
+"tt1816518"
+],
+"lb": "ernest-celestine",
+"rt": "m/ernest_and_celestine",
+"mc": "movie/ernest-celestine",
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 126319,
+"lang": "fr",
+"theirs": {
+"tmdb": 126319,
+"year": "2012",
+"directors": [
+"Vincent Patar",
+"Stéphane Aubier",
+"Benjamin Renner"
+]
+}
+},
+"cm-f-for-fake": {
+"imdb": "tt0072962",
+"imdbAll": [
+"tt0072962"
+],
+"lb": "f-for-fake",
+"rt": "m/f_for_fake",
+"mc": "movie/f-for-fake",
+"en": "F for Fake",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 43003,
+"lang": "fr",
+"theirs": {
+"tmdb": 43003,
+"year": "1973",
+"directors": [
+"Orson Welles",
+"François Reichenbach"
+]
+}
+},
+"cm-fail-safe": {
+"imdb": "tt0058083",
+"imdbAll": [
+"tt0058083"
+],
+"lb": "fail-safe",
+"rt": "m/failsafe",
+"mc": "movie/fail-safe",
+"en": "Fail-Safe",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 502,
+"lang": "en",
+"theirs": {
+"tmdb": 502,
+"year": "1964",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-farlig-begjaer": {
+"imdb": "tt0093010",
+"imdbAll": [
+"tt0093010"
+],
+"lb": "fatal-attraction",
+"rt": "m/1007141-fatal_attraction",
+"mc": "movie/fatal-attraction",
+"en": "Fatal Attraction",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 10998,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 10998,
+"year": "1987",
+"directors": [
+"Adrian Lyne"
+]
+}
+},
+"cm-fatherland": {
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 1437696,
+"imdb": "tt37304295",
+"en": "Fatherland",
+"imdbAll": [
+"tt37304295"
+],
+"lb": "fatherland-3",
+"rt": "m/fatherland_2026",
+"mc": "movie/fatherland",
+"v": 4,
+"checked": "2026-10-04",
+"theirs": {
+"tmdb": 1437696,
+"year": "2026",
+"directors": [
+"Paweł Pawlikowski"
+]
+},
 "lang": "en",
 "enFrom": "tmdb"
 },
-"db-vinyl-25th-anniversary-re-release": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-22"
-},
-"db-yellow-letters": {
-"imdb": "tt32888226",
+"cm-faust": {
+"imdb": "tt0016847",
 "imdbAll": [
-"tt32888226"
+"tt0016847"
 ],
-"lb": "yellow-letters",
-"rt": "m/yellow_letters",
-"mc": "movie/yellow-letters",
-"en": "Yellow Letters",
+"lb": "faust-1926",
+"rt": "m/1031274-faust",
+"mc": null,
+"en": "Faust",
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
 "tv": 3,
-"tmdb": 1315657,
-"lang": "tr"
+"tmdb": 10728,
+"lang": "de",
+"theirs": {
+"tmdb": 10728,
+"year": "1926",
+"directors": [
+"F. W. Murnau"
+]
+}
 },
-"db-you-can-see-everything": {
-"imdb": "tt45368240",
-"tmdb": 1765072,
+"cm-fifty-fifty": {
+"imdb": "tt0217977",
 "imdbAll": [
-"tt45368240"
+"tt0217977"
 ],
+"lb": "fifty-fifty-1982",
+"rt": null,
+"mc": null,
+"en": null,
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"source": "moviescout"
+"tmdb": 438699,
+"lang": "no",
+"theirs": {
+"tmdb": 438699,
+"year": "1982",
+"directors": [
+"Oddvar Bull Tuhus"
+]
+}
 },
-"db-zi": {
-"imdb": "tt39150111",
+"cm-giganten-2005": {
+"imdb": "tt0475965",
 "imdbAll": [
-"tt39150111"
+"tt0475965"
 ],
-"lb": "zi-2026",
-"rt": "m/zi",
-"mc": "movie/zi",
-"en": "zi",
+"lb": "giganten",
+"rt": "m/giganten_2011",
+"mc": null,
+"en": "Giganten",
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 1595346,
-"lang": "en"
+"tmdb": 743437,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 743437,
+"year": "2005",
+"directors": [
+"Hallvard Bræin",
+"Arne B. Rostad"
+]
+}
 },
-"dm-1051553638": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-23"
-},
-"dm-127862487": {
-"imdb": "tt33077003",
+"cm-hackers": {
+"imdb": "tt0113243",
 "imdbAll": [
-"tt33077003"
+"tt0113243"
+],
+"lb": "hackers",
+"rt": "m/hackers",
+"mc": "movie/hackers",
+"en": "Hackers",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 10428,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 10428,
+"year": "1995",
+"directors": [
+"Iain Softley"
+]
+}
+},
+"cm-happyend": {
+"imdb": "tt29279903",
+"imdbAll": [
+"tt29279903"
+],
+"lb": "happyend",
+"rt": "m/happyend",
+"mc": "movie/happyend",
+"en": "Happyend",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 730251,
+"lang": "ja",
+"theirs": {
+"tmdb": 730251,
+"year": "2024",
+"directors": [
+"Neo Sora"
+]
+}
+},
+"cm-hedda-gabler": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 585006,
+"lang": "nl",
+"imdb": "tt0212987",
+"en": null,
+"theirs": {
+"tmdb": 585006,
+"year": "1978",
+"directors": [
+"Jan Decorte"
+]
+}
+},
+"cm-hockeyfeber": {
+"imdb": "tt0214770",
+"imdbAll": [
+"tt0214770"
+],
+"lb": "hockeyfeber",
+"rt": null,
+"mc": null,
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 366010,
+"lang": "no",
+"theirs": {
+"tmdb": 366010,
+"year": "1983",
+"directors": [
+"Oddvar Bull Tuhus"
+]
+}
+},
+"cm-hold-onto-me": {
+"v": 4,
+"checked": "2026-11-26",
+"tmdbChecked": "2026-11-26",
+"tv": 3,
+"tmdb": 1318824,
+"lang": "el",
+"imdb": "tt36840995",
+"en": null,
+"theirs": {
+"tmdb": 1318824,
+"year": "2026",
+"directors": [
+"Myrsini Aristidou"
+]
+}
+},
+"cm-hostsonaten": {
+"imdb": "tt0077711",
+"imdbAll": [
+"tt0077711"
+],
+"lb": "autumn-sonata",
+"rt": "m/autumn_sonata",
+"mc": null,
+"en": "Autumn Sonata",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 12761,
+"lang": "sv",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 12761,
+"year": "1978",
+"directors": [
+"Ingmar Bergman"
+]
+}
+},
+"cm-i-claude-monet": {
+"imdb": "tt6233946",
+"imdbAll": [
+"tt6233946"
+],
+"lb": "i-claude-monet",
+"rt": "m/i_claude_monet",
+"mc": null,
+"en": "I, Claude Monet",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 443822,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 443822,
+"year": "2017",
+"directors": [
+"Phil Grabsky"
+]
+}
+},
+"cm-i-matter": {
+"imdb": "tt29256288",
+"imdbAll": [
+"tt29256288"
 ],
 "lb": null,
 "rt": null,
 "mc": null,
-"en": "Animal Tales of Christmas Magic",
+"en": "I Matter",
 "v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-11-26",
+"tmdbChecked": "2026-11-26",
 "tv": 3,
-"tmdb": 978102,
-"lang": "fr",
-"enFrom": "tmdb"
+"tmdb": 1736496,
+"lang": "ro",
+"theirs": {
+"tmdb": 1736496,
+"year": "2026",
+"directors": [
+"Alina Șerban"
+]
+}
 },
-"dm-15280150": {
-"imdb": "tt32890033",
+"cm-ida": {
+"imdb": "tt2718492",
 "imdbAll": [
-"tt32890033"
+"tt2718492"
 ],
-"lb": "minions-monsters-2026",
-"rt": "m/minions_and_monsters",
-"mc": "movie/minions-and-monsters",
-"en": "Minions & Monsters",
+"lb": "ida",
+"rt": "m/ida_2013",
+"mc": "movie/ida",
+"en": null,
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1315772,
-"enFrom": "tmdb"
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 209274,
+"lang": "pl",
+"theirs": {
+"tmdb": 209274,
+"year": "2013",
+"directors": [
+"Paweł Pawlikowski"
+]
+}
 },
-"dm-1609958980": {
-"imdb": "tt39368552",
+"cm-iron-boy": {
+"imdb": "tt36639956",
 "imdbAll": [
-"tt39368552"
+"tt36639956"
 ],
-"lb": "siri-hustvedt-dance-around-the-self",
+"lb": "iron-boy",
+"rt": "m/iron_boy",
+"mc": "movie/iron-boy",
+"en": "Iron Boy",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 947493,
+"lang": "fr",
+"theirs": {
+"tmdb": 947493,
+"year": "2026",
+"directors": [
+"Louis Clichy"
+]
+}
+},
+"cm-kjaere-jeg-krympet-barna": {
+"imdb": "tt0097523",
+"imdbAll": [
+"tt0097523"
+],
+"lb": "honey-i-shrunk-the-kids",
+"rt": "m/honey_i_shrunk_the_kids",
+"mc": "movie/honey-i-shrunk-the-kids",
+"en": "Honey, I Shrunk the Kids",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 9354,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 9354,
+"year": "1989",
+"directors": [
+"Joe Johnston"
+]
+}
+},
+"cm-kranes-konditori": {
+"imdb": "tt0043715",
+"imdbAll": [
+"tt0043715"
+],
+"lb": "kranes-confectionery",
+"rt": "m/kranes-konditori",
+"mc": null,
+"en": "Krane's Bakery Shop",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 367070,
+"lang": "no",
+"theirs": {
+"tmdb": 367070,
+"year": "1951",
+"directors": [
+"Astrid Henning-Jensen"
+]
+}
+},
+"cm-kvinnen-i-gull": {
+"imdb": "tt2404425",
+"imdbAll": [
+"tt2404425"
+],
+"lb": "woman-in-gold",
+"rt": "m/woman_in_gold",
+"mc": "movie/woman-in-gold",
+"en": "The Woman in Gold",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 304357,
+"lang": "en",
+"theirs": {
+"tmdb": 304357,
+"year": "2015",
+"directors": [
+"Simon Curtis"
+]
+}
+},
+"cm-last-resort": {
+"imdb": "tt0258761",
+"imdbAll": [
+"tt0258761"
+],
+"lb": "last-resort",
+"rt": "m/last_resort_2001",
+"mc": "movie/last-resort",
+"en": "Last Resort",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 31875,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 31875,
+"year": "2000",
+"directors": [
+"Paweł Pawlikowski"
+]
+}
+},
+"cm-letters-from-vancouver": {
+"v": 4,
+"checked": "2026-12-27",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 787782,
+"lang": "en",
+"imdb": null,
+"en": "Letters from Vancouver",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 787782,
+"year": "1973",
+"directors": [
+"Kirk Tougas"
+]
+}
+},
+"cm-los-bando": {
+"imdb": "tt6696124",
+"imdbAll": [
+"tt6696124"
+],
+"lb": "rock-band",
 "rt": null,
 "mc": null,
-"en": "Siri Hustvedt – Dance Around the Self",
+"en": "Rock Band",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1616153,
-"enFrom": "tmdb"
-},
-"dm-221733318": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1587950,
-"imdb": "tt32228484",
-"en": "The Curse of Kane",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 502098,
+"lang": "no",
 "enFrom": "tmdb",
-"v": 4,
-"checked": "2026-10-05"
+"theirs": {
+"tmdb": 502098,
+"year": "2018",
+"directors": [
+"Christian Lo"
+]
+}
 },
-"dm-564210868": {
-"imdb": "tt33029380",
+"cm-lovetannens-reise": {
+"imdb": "tt32284798",
 "imdbAll": [
-"tt33029380"
+"tt32284798"
 ],
-"lb": "marsupilami-2026",
-"rt": "m/marsupilami",
+"lb": "dandelions-odyssey",
+"rt": null,
+"mc": null,
+"en": "Dandelion's Odyssey",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 999140,
+"lang": "fr",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 999140,
+"year": "2026",
+"directors": [
+"Momoko Seto"
+]
+}
+},
+"cm-magnolia": {
+"imdb": "tt0175880",
+"imdbAll": [
+"tt0175880"
+],
+"lb": "magnolia",
+"rt": "m/magnolia",
+"mc": "movie/magnolia",
+"en": "Magnolia",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 334,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 334,
+"year": "1999",
+"directors": [
+"Paul Thomas Anderson"
+]
+}
+},
+"cm-martin-guerre": {
+"imdb": "tt0084589",
+"imdbAll": [
+"tt0084589"
+],
+"lb": "the-return-of-martin-guerre",
+"rt": "m/the_return_of_martin_guerre",
 "mc": null,
 "en": null,
 "v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 1145899,
-"lang": "fr"
-},
-"ev-armageddon-road": {
-"tmdbChecked": "2026-11-17",
-"tv": 2,
-"v": 4,
-"checked": "2026-11-17",
-"tmdb": 1565413,
-"lang": "en",
-"imdb": "tt32358871",
-"en": "Armageddon Road",
-"enFrom": "tmdb"
-},
-"ev-hen": {
-"imdb": "tt29283995",
-"imdbAll": [
-"tt29283995"
-],
-"lb": "hen-2025",
-"rt": "m/hen",
-"mc": "movie/hen",
-"en": "Hen",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1382513,
-"lang": "el"
-},
-"ev-hope": {
-"imdb": "tt27369017",
-"imdbAll": [
-"tt27369017"
-],
-"lb": "hope-2026",
-"rt": "m/hope_2026",
-"mc": "movie/hope-2026",
-"en": "Hope",
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-12",
-"tv": 2,
-"tmdb": 1058424,
-"lang": "ko"
-},
-"fw-AWE20141009": {
-"imdb": "tt3235888",
-"imdbAll": [
-"tt3235888"
-],
-"lb": "it-follows",
-"rt": "m/it_follows",
-"mc": "movie/it-follows",
-"en": "It Follows",
-"v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 270303,
-"lang": "en",
-"enFrom": "tmdb"
+"tmdb": 4483,
+"lang": "fr",
+"theirs": {
+"tmdb": 4483,
+"year": "1982",
+"directors": [
+"Daniel Vigne"
+]
+}
 },
-"fw-AWE20150500": {
-"imdb": "tt2664880",
+"cm-menace-2-society": {
+"imdb": "tt0107554",
 "imdbAll": [
-"tt2664880"
+"tt0107554"
 ],
-"lb": "dark-woods-ii",
-"rt": "m/villmark_2",
+"lb": "menace-ii-society",
+"rt": "m/menace_ii_society",
+"mc": "movie/menace-ii-society",
+"en": "Menace II Society",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 9516,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 9516,
+"year": "1993",
+"directors": [
+"Albert Hughes",
+"Allen Hughes"
+]
+}
+},
+"cm-milantropolis": {
+"imdb": "tt36554869",
+"imdbAll": [
+"tt36554869"
+],
+"lb": null,
+"rt": null,
 "mc": null,
-"en": "Dark Woods 2",
+"en": null,
 "v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
 "tv": 3,
-"tmdb": 336884,
-"lang": "no"
+"tmdb": 1464885,
+"lang": "uk",
+"theirs": {
+"tmdb": 1464885,
+"year": "2026",
+"directors": [
+"Alina Gorlova",
+"Yelizaveta Smith",
+"Simon Mozgovyi"
+]
+}
 },
-"fw-AWE20220356": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 545611,
-"imdb": "tt6710474",
-"en": "Everything Everywhere All at Once",
+"cm-mini-zlatan-og-verdens-beste-onkel": {
+"imdb": "tt14922432",
 "imdbAll": [
-"tt6710474"
+"tt14922432"
 ],
-"lb": "everything-everywhere-all-at-once",
-"rt": "m/everything_everywhere_all_at_once",
-"mc": "movie/everything-everywhere-all-at-once",
+"lb": "mini-zlatan-and-uncle-darling",
+"rt": null,
+"mc": null,
+"en": "Mini-Zlatan and Uncle Darling",
 "v": 4,
-"checked": "2026-10-03"
-},
-"fw-AWE20230421": {
-"imdb": "tt27546190",
-"imdbAll": [
-"tt27546190"
-],
-"lb": "the-sweet-east",
-"rt": "m/the_sweet_east",
-"mc": "movie/the-sweet-east",
-"en": "The Sweet East",
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
 "tv": 3,
-"tmdb": 1010639,
+"tmdb": 945444,
+"lang": "sv",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 945444,
+"year": "2022",
+"directors": [
+"Christian Lo"
+]
+}
+},
+"cm-mio-min-mio": {
+"imdb": "tt0093543",
+"imdbAll": [
+"tt0093543"
+],
+"lb": "mio-in-the-land-of-faraway",
+"rt": "m/mio_in_the_land_of_faraway",
+"mc": null,
+"en": "Mio in the Land of Faraway",
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
+"tmdb": 14499,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 14499,
+"year": "1987",
+"directors": [
+"Vladimir Grammatikov"
+]
+}
+},
+"cm-monty-pythons-the-meaning-of-life": {
+"imdb": "tt0085959",
+"imdbAll": [
+"tt0085959"
+],
+"lb": "monty-pythons-the-meaning-of-life",
+"rt": "m/monty_pythons_the_meaning_of_life",
+"mc": "movie/the-meaning-of-life",
+"en": "Monty Python's The Meaning of Life",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 4543,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 4543,
+"year": "1983",
+"directors": [
+"Terry Jones"
+]
+}
+},
+"cm-moonwalker": {
+"imdb": "tt0095655",
+"imdbAll": [
+"tt0095655"
+],
+"lb": "moonwalker",
+"rt": "m/michael_jackson_moonwalker",
+"mc": null,
+"en": "Moonwalker",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 13192,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 13192,
+"year": "1988",
+"directors": [
+"Colin Chilvers",
+"Will Vinton",
+"Jerry Kramer",
+"Jim Blashfield"
+]
+}
+},
+"cm-mord-pa-orientekspressen": {
+"imdb": "tt0071877",
+"imdbAll": [
+"tt0071877"
+],
+"lb": "murder-on-the-orient-express",
+"rt": "m/murder_on_the_orient_express",
+"mc": "movie/murder-on-the-orient-express-1974",
+"en": "Murder on the Orient Express",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 4176,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 4176,
+"year": "1974",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-my-summer-of-love": {
+"imdb": "tt0382189",
+"imdbAll": [
+"tt0382189"
+],
+"lb": "my-summer-of-love",
+"rt": "m/my_summer_of_love",
+"mc": "movie/my-summer-of-love",
+"en": "My Summer of Love",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 9709,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 9709,
+"year": "2004",
+"directors": [
+"Paweł Pawlikowski"
+]
+}
+},
+"cm-nadja": {
+"imdb": "tt0110620",
+"imdbAll": [
+"tt0110620"
+],
+"lb": "nadja",
+"rt": "m/nadja",
+"mc": null,
+"en": "Nadja",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 34574,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 34574,
+"year": "1995",
+"directors": [
+"Michael Almereyda"
+]
+}
+},
+"cm-neighbors-one-week": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"cm-network": {
+"imdb": "tt0074958",
+"imdbAll": [
+"tt0074958"
+],
+"lb": "network",
+"rt": "m/network",
+"mc": "movie/network",
+"en": "Network",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 10774,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 10774,
+"year": "1976",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-nova-78": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1510390,
+"lang": "en",
+"imdb": "tt37379020",
+"en": "Nova '78",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1510390,
+"year": "2026",
+"directors": [
+"Rodrigo Areias",
+"Aaron Brookner"
+]
+}
+},
+"cm-per-pusling": {
+"imdb": "tt0100264",
+"imdbAll": [
+"tt0100264"
+],
+"lb": "nils-karlsson-pyssling",
+"rt": "m/simon-small",
+"mc": null,
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 30583,
+"lang": "sv",
+"theirs": {
+"tmdb": 30583,
+"year": "1990",
+"directors": [
+"Staffan Götestam"
+]
+}
+},
+"cm-point-break": {
+"imdb": "tt0102685",
+"imdbAll": [
+"tt0102685"
+],
+"lb": "point-break",
+"rt": "m/point_break",
+"mc": "movie/point-break-1991",
+"en": "Point Break",
+"v": 4,
+"checked": "2026-12-12",
+"tmdbChecked": "2026-12-12",
+"tv": 3,
+"tmdb": 1089,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1089,
+"year": "1991",
+"directors": [
+"Kathryn Bigelow"
+]
+}
+},
+"cm-prosjekter-25-26-filip-kaloudis-gustav-thiis-evensen": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-02"
+},
+"cm-pusher-ii": {
+"imdb": "tt0396184",
+"imdbAll": [
+"tt0396184"
+],
+"lb": "pusher-ii",
+"rt": "m/pusher_ii_with_blood_on_my_hands",
+"mc": "movie/pusher-ii-with-blood-on-my-hands",
+"en": null,
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 11328,
+"lang": "da",
+"theirs": {
+"tmdb": 11328,
+"year": "2004",
+"directors": [
+"Nicolas Winding Refn"
+]
+}
+},
+"cm-ran": {
+"imdb": "tt0089881",
+"imdbAll": [
+"tt0089881"
+],
+"lb": "ran",
+"rt": "m/ran",
+"mc": "movie/ran",
+"en": "Ran",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 11645,
+"lang": "ja",
+"theirs": {
+"tmdb": 11645,
+"year": "1985",
+"directors": [
+"Akira Kurosawa"
+]
+}
+},
+"cm-rose-of-nevada": {
+"imdb": "tt35674521",
+"imdbAll": [
+"tt35674521"
+],
+"lb": "rose-of-nevada",
+"rt": "m/rose_of_nevada",
+"mc": "movie/rose-of-nevada",
+"en": "Rose of Nevada",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1399525,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1399525,
+"year": "2026",
+"directors": [
+"Mark Jenkin"
+]
+}
+},
+"cm-secretary": {
+"imdb": "tt0274812",
+"imdbAll": [
+"tt0274812"
+],
+"lb": "secretary",
+"rt": "m/secretary",
+"mc": "movie/secretary",
+"en": "Secretary",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 11013,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 11013,
+"year": "2002",
+"directors": [
+"Steven Shainberg"
+]
+}
+},
+"cm-serpico": {
+"imdb": "tt0070666",
+"imdbAll": [
+"tt0070666"
+],
+"lb": "serpico",
+"rt": "m/serpico",
+"mc": "movie/serpico",
+"en": "Serpico",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 9040,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 9040,
+"year": "1973",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-silent-flood": {
+"imdb": "tt38732117",
+"imdbAll": [
+"tt38732117"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Silent Flood",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 951038,
+"lang": "uk",
+"theirs": {
+"tmdb": 951038,
+"year": "2026",
+"directors": [
+"Dmytro Sukholytkyi-Sobchuk"
+]
+}
+},
+"cm-silver": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1352472,
+"lang": "pl",
+"imdb": "tt38552697",
+"en": null,
+"theirs": {
+"tmdb": 1352472,
+"year": "2025",
+"directors": [
+"Natalia Koniarz"
+]
+}
+},
+"cm-some-kind-of-heaven": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 638741,
+"lang": "en",
+"imdb": "tt11358166",
+"en": "Some Kind of Heaven",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 638741,
+"year": "2021",
+"directors": [
+"Lance Oppenheim"
+]
+}
+},
+"cm-spartacus": {
+"imdb": "tt0054331",
+"imdbAll": [
+"tt0054331"
+],
+"lb": "spartacus",
+"rt": "m/1019544-spartacus",
+"mc": "movie/spartacus",
+"en": "Spartacus",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 967,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 967,
+"year": "1960",
+"directors": [
+"Stanley Kubrick"
+]
+}
+},
+"cm-star-wars": {
+"imdb": "tt0076759",
+"imdbAll": [
+"tt0076759"
+],
+"lb": "star-wars",
+"rt": "m/star_wars_episode_iv_a_new_hope",
+"mc": "movie/star-wars-episode-iv---a-new-hope",
+"en": "Star Wars",
+"v": 4,
+"checked": "2026-12-29",
+"rejected": [
+1417668,
+"tt28069611"
+],
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 11,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 11,
+"year": "1977",
+"directors": [
+"George Lucas"
+]
+}
+},
+"cm-stardust": {
+"imdb": "tt0486655",
+"imdbAll": [
+"tt0486655"
+],
+"lb": "stardust-2007",
+"rt": "m/stardust",
+"mc": "movie/stardust",
+"en": "Stardust",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 2270,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 2270,
+"year": "2007",
+"directors": [
+"Matthew Vaughn"
+]
+}
+},
+"cm-stop-zemlia": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 794785,
+"lang": "uk",
+"imdb": "tt14028890",
+"en": null,
+"theirs": {
+"tmdb": 794785,
+"year": "2022",
+"directors": [
+"Kateryna Gornostai"
+]
+}
+},
+"cm-stories-of-losses-delayed-i": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-31"
+},
+"cm-stories-of-losses-delayed-ii": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-31"
+},
+"cm-stuart-little": {
+"imdb": "tt0164912",
+"imdbAll": [
+"tt0164912"
+],
+"lb": "stuart-little",
+"rt": "m/stuart_little",
+"mc": "movie/stuart-little",
+"en": "Stuart Little",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 10137,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 10137,
+"year": "1999",
+"directors": [
+"Rob Minkoff"
+]
+}
+},
+"cm-superman-the-movie": {
+"imdb": "tt0078346",
+"imdbAll": [
+"tt0078346"
+],
+"lb": "superman",
+"rt": "m/superman_the_movie",
+"mc": "movie/superman",
+"en": "Superman",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1924,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1924,
+"year": "1978",
+"directors": [
+"Richard Donner"
+]
+}
+},
+"cm-svk-store-vennlige-kjempe": {
+"imdb": "tt3691740",
+"imdbAll": [
+"tt3691740"
+],
+"lb": "the-bfg-2016",
+"rt": "m/the_bfg_2016",
+"mc": "movie/the-bfg",
+"en": "The BFG",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 267935,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 267935,
+"year": "2016",
+"directors": [
+"Steven Spielberg"
+]
+}
+},
+"cm-taking-off": {
+"imdb": "tt0067820",
+"imdbAll": [
+"tt0067820"
+],
+"lb": "taking-off",
+"rt": "m/taking_off",
+"mc": null,
+"en": "Taking Off",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 59881,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 59881,
+"year": "1971",
+"directors": [
+"Miloš Forman"
+]
+}
+},
+"cm-the-dark-crystal": {
+"imdb": "tt0083791",
+"imdbAll": [
+"tt0083791"
+],
+"lb": "the-dark-crystal",
+"rt": "m/dark_crystal",
+"mc": "movie/the-dark-crystal",
+"en": "The Dark Crystal",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 11639,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 11639,
+"year": "1982",
+"directors": [
+"Jim Henson",
+"Frank Oz"
+]
+}
+},
+"cm-the-godfather": {
+"imdb": "tt0068646",
+"imdbAll": [
+"tt0068646"
+],
+"lb": "the-godfather",
+"rt": "m/the_godfather",
+"mc": "movie/the-godfather",
+"en": "The Godfather",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 238,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 238,
+"year": "1972",
+"directors": [
+"Francis Ford Coppola"
+]
+}
+},
+"cm-the-godfather-part-ii": {
+"imdb": "tt0071562",
+"imdbAll": [
+"tt0071562"
+],
+"lb": "the-godfather-part-ii",
+"rt": "m/godfather_part_ii",
+"mc": "movie/the-godfather-part-ii",
+"en": "The Godfather Part II",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 240,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 240,
+"year": "1974",
+"directors": [
+"Francis Ford Coppola"
+]
+}
+},
+"cm-the-godfather-part-iii": {
+"imdb": "tt0099674",
+"imdbAll": [
+"tt0099674"
+],
+"lb": "the-godfather-part-iii",
+"rt": "m/godfather_part_iii",
+"mc": "movie/the-godfather-part-iii",
+"en": "The Godfather Part III",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 242,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 242,
+"year": "1990",
+"directors": [
+"Francis Ford Coppola"
+]
+}
+},
+"cm-the-idiot-s": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1478243,
+"lang": "en",
+"imdb": "tt18160728",
+"en": "The Idiot(s)",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1478243,
+"year": "2027",
+"directors": [
+"Małgorzata Szumowska",
+"Michał Englert"
+]
+}
+},
+"cm-the-pawnbroker": {
+"imdb": "tt0059575",
+"imdbAll": [
+"tt0059575"
+],
+"lb": "the-pawnbroker",
+"rt": "m/the_pawnbroker",
+"mc": null,
+"en": "The Pawnbroker",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 20540,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 20540,
+"year": "1965",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-the-performing-city": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
+},
+"cm-the-wiz": {
+"imdb": "tt0078504",
+"imdbAll": [
+"tt0078504"
+],
+"lb": "the-wiz",
+"rt": "m/wiz",
+"mc": "movie/the-wiz",
+"en": "The Wiz",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 24961,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 24961,
+"year": "1978",
+"directors": [
+"Sidney Lumet"
+]
+}
+},
+"cm-time-life": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
+},
+"cm-to-the-victory": {
+"imdb": "tt37661902",
+"imdbAll": [
+"tt37661902"
+],
+"lb": "to-the-victory",
+"rt": null,
+"mc": null,
+"en": "To the Victory!",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1036954,
+"lang": "uk",
+"theirs": {
+"tmdb": 1036954,
+"year": "2026",
+"directors": [
+"Valentyn Vasyanovych"
+]
+}
+},
+"cm-touch-of-evil": {
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 1480,
+"lang": "en",
+"imdb": "tt0052311",
+"en": "Touch of Evil",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1480,
+"year": "1958",
+"directors": [
+"Orson Welles"
+]
+}
+},
+"cm-trillingene-fra-belleville": {
+"imdb": "tt0286244",
+"imdbAll": [
+"tt0286244"
+],
+"lb": "the-triplets-of-belleville",
+"rt": "m/the_triplets_of_belleville",
+"mc": "movie/the-triplets-of-belleville",
+"en": "The Triplets of Belleville",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 9662,
+"lang": "fr",
+"theirs": {
+"tmdb": 9662,
+"year": "2003",
+"directors": [
+"Sylvain Chomet"
+]
+}
+},
+"cm-uten-tittel-xviiii": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"cm-where-dragons-live": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1300374,
+"lang": "en",
+"imdb": "tt32596655",
+"en": "Where Dragons Live",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1300374,
+"year": "2024",
+"directors": [
+"Suzanne Raes"
+]
+}
+},
+"db-a-long-winter": {
+"imdb": "tt38220998",
+"imdbAll": [
+"tt38220998"
+],
+"lb": "a-long-winter-2026",
+"rt": null,
+"mc": null,
+"en": "A Long Winter",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1534221,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1534221,
+"year": "2026",
+"directors": [
+"Andrew Haigh"
+]
+}
+},
+"db-a-shot-in-the-dark": {
+"imdb": "tt0058586",
+"imdbAll": [
+"tt0058586"
+],
+"lb": "a-shot-in-the-dark",
+"rt": "m/1018909-shot_in_the_dark",
+"mc": "movie/a-shot-in-the-dark-1969",
+"en": "A Shot in the Dark",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1594,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1594,
+"year": "1964",
+"directors": [
+"Blake Edwards"
+]
+}
+},
+"db-babe": {
+"imdb": "tt0112431",
+"imdbAll": [
+"tt0112431"
+],
+"lb": "babe",
+"rt": "m/1065598-babe",
+"mc": "movie/babe",
+"en": "Babe",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 9598,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 9598,
+"year": "1995",
+"directors": [
+"Chris Noonan"
+]
+}
+},
+"db-ferngully-the-last-rainforest": {
+"imdb": "tt0104254",
+"imdbAll": [
+"tt0104254"
+],
+"lb": "ferngully-the-last-rainforest",
+"rt": "m/ferngully_the_last_rainforest",
+"mc": "movie/ferngully-the-last-rainforest",
+"en": "FernGully: The Last Rainforest",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 13225,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 13225,
+"year": "1992",
+"directors": [
+"Bill Kroyer"
+]
+}
+},
+"db-flying-embers-and-a-fortress-alipato-at-muog": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4
+},
+"db-hey-happy": {
+"imdb": "tt0220514",
+"imdbAll": [
+"tt0220514"
+],
+"lb": "hey-happy",
+"rt": null,
+"mc": null,
+"en": "Hey, Happy!",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 41870,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 41870,
+"year": "2001",
+"directors": [
+"Noam Gonick"
+]
+}
+},
+"db-la-gradiva": {
+"imdb": "tt36107185",
+"imdbAll": [
+"tt36107185"
+],
+"lb": "la-gradiva",
+"rt": "m/la_gradiva",
+"mc": "movie/la-gradiva",
+"en": null,
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1154730,
+"lang": "fr",
+"theirs": {
+"tmdb": 1154730,
+"year": "2026",
+"directors": [
+"Marine Atlan"
+]
+}
+},
+"db-mfm-hothouse-award-for-creative-development-quan-luong": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4
+},
+"db-nuisance-bear": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1595210,
+"lang": "en",
+"imdb": "tt39150922",
+"en": "Nuisance Bear",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1595210,
+"year": "2026",
+"directors": [
+"Gabriela Osio Vanden",
+"Jack Weisman"
+]
+}
+},
+"db-one-hundred-and-one-dalmatians": {
+"imdb": "tt0055254",
+"imdbAll": [
+"tt0055254"
+],
+"lb": "one-hundred-and-one-dalmatians",
+"rt": "m/101_dalmatians",
+"mc": "movie/101-dalmatians-1961",
+"en": "One Hundred and One Dalmatians",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 12230,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 12230,
+"year": "1961",
+"directors": [
+"Clyde Geronimi",
+"Hamilton Luske",
+"Wolfgang Reitherman"
+]
+}
+},
+"db-permanent-tourist": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1297963,
+"lang": "en",
+"imdb": null,
+"en": "Permanent Tourist",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1297963,
+"year": "2025",
+"directors": [
+"Alex Lo"
+]
+}
+},
+"db-relax-open-your-eyes": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1775025,
+"lang": "en",
+"imdb": null,
+"en": "Relax, Open Your Eyes",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1775025,
+"year": "2026",
+"directors": [
+"David Ehrenreich"
+]
+}
+},
+"db-robin-hood": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 11886,
+"lang": "en",
+"imdb": "tt0070608",
+"en": "Robin Hood",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 11886,
+"year": "1973",
+"directors": [
+"Wolfgang Reitherman"
+]
+}
+},
+"db-the-black-box-is-orange": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1744013,
+"lang": "ar",
+"imdb": "tt43744621",
+"en": null,
+"theirs": {
+"tmdb": 1744013,
+"year": "2026",
+"directors": [
+"Yuula Benivolski"
+]
+}
+},
+"db-the-films-of-norman-mclaren": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4
+},
+"db-the-land-before-time": {
+"imdb": "tt0095489",
+"imdbAll": [
+"tt0095489"
+],
+"lb": "the-land-before-time",
+"rt": "m/land_before_time",
+"mc": "movie/the-land-before-time",
+"en": "The Land Before Time",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 12144,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 12144,
+"year": "1988",
+"directors": [
+"Don Bluth"
+]
+}
+},
+"db-the-neverending-story": {
+"imdb": "tt0088323",
+"imdbAll": [
+"tt0088323"
+],
+"lb": "the-neverending-story",
+"rt": "m/the_neverending_story_1984",
+"mc": "movie/the-neverending-story",
+"en": "The NeverEnding Story",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 34584,
+"lang": "de",
+"theirs": {
+"tmdb": 34584,
+"year": "1984",
+"directors": [
+"Wolfgang Petersen"
+]
+}
+},
+"db-they-shoot-horses-dont-they": {
+"imdb": "tt0065088",
+"imdbAll": [
+"tt0065088"
+],
+"lb": "they-shoot-horses-dont-they",
+"rt": "m/they_shoot_horses_dont_they",
+"mc": "movie/they-shoot-horses-dont-they",
+"en": "They Shoot Horses, Don't They?",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 28145,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 28145,
+"year": "1969",
+"directors": [
+"Sydney Pollack"
+]
+}
+},
+"db-who-killed-teddy-bear": {
+"imdb": "tt0059909",
+"imdbAll": [
+"tt0059909"
+],
+"lb": "who-killed-teddy-bear",
+"rt": "m/who_killed_teddy_bear",
+"mc": null,
+"en": "Who Killed Teddy Bear?",
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 85246,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 85246,
+"year": "1965",
+"directors": [
+"Joseph Cates"
+]
+}
+},
+"dm-2228643662": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-31"
+},
+"dm-2359315877": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"dm-2372748934": {
+"imdb": "tt29612071",
+"imdbAll": [
+"tt29612071"
+],
+"lb": "charlie-the-wonderdog",
+"rt": "m/charlie_the_wonderdog",
+"mc": "movie/charlie-the-wonderdog",
+"en": "Charlie the Wonderdog",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1276521,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"dm-2561026968": {
+"imdb": "tt12042730",
+"imdbAll": [
+"tt12042730"
+],
+"lb": "project-hail-mary",
+"rt": "m/project_hail_mary",
+"mc": "movie/project-hail-mary",
+"en": "Project Hail Mary",
+"v": 4,
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 687163,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"dm-2587171187": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"dm-3107866130": {
+"imdb": "tt10954718",
+"imdbAll": [
+"tt10954718"
+],
+"lb": "dog-man",
+"rt": "m/dog_man",
+"mc": "movie/dog-man",
+"en": "Dog Man",
+"v": 4,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
+"tmdb": 774370,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"dm-3436852735": {
+"v": 4,
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
+"tv": 4
+},
+"dm-3448715013": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"fk-marilyn-monroe-i-bus-stop-1956-13-januar": {
+"imdb": "tt0049038",
+"imdbAll": [
+"tt0049038"
+],
+"lb": "bus-stop",
+"rt": "m/1003296-bus_stop",
+"mc": null,
+"en": "Bus Stop",
+"v": 4,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 24010,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-ART20170024": {
+"imdb": "tt0119698",
+"imdbAll": [
+"tt0119698"
+],
+"lb": "princess-mononoke",
+"rt": "m/princess_mononoke",
+"mc": "movie/princess-mononoke",
+"en": "Princess Mononoke",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 128,
+"lang": "ja"
+},
+"fw-ART20180008": {
+"imdb": "tt0097814",
+"imdbAll": [
+"tt0097814"
+],
+"lb": "kikis-delivery-service",
+"rt": "m/kikis_delivery_service",
+"mc": "movie/kikis-delivery-service",
+"en": "Kiki's Delivery Service",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 16859,
+"lang": "ja",
+"enFrom": "tmdb"
+},
+"fw-ART20230580": {
+"imdb": "tt6587046",
+"imdbAll": [
+"tt8055182",
+"tt6587046"
+],
+"lb": "the-boy-and-the-heron",
+"rt": "m/the_boy_and_the_heron",
+"mc": "movie/the-boy-and-the-heron",
+"en": "The Boy and the Heron",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 508883,
+"lang": "ja",
+"enFrom": "tmdb"
+},
+"fw-BIF20150966": {
+"imdb": "tt4263482",
+"imdbAll": [
+"tt4263482"
+],
+"lb": "the-witch-2015",
+"rt": "m/the_witch_2016",
+"mc": "movie/the-witch",
+"en": "The Witch",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 310131,
 "lang": "en",
 "enFrom": "tmdb"
 },
 "fw-BVI20190482": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1417668,
 "imdb": "tt28069611",
 "en": "Star Wars: Starfighter",
@@ -1875,7 +3505,9 @@
 "rt": "m/star_wars_starfighter",
 "mc": "movie/star-wars-starfighter",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-BVI20200545": {
 "imdb": "tt21357150",
@@ -1887,15 +3519,16 @@
 "mc": "movie/avengers-doomsday",
 "en": "Avengers: Doomsday",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1003596,
+"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20240080": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1467853,
 "imdb": "tt36731244",
 "en": "Miami Vice '85",
@@ -1906,11 +3539,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20240230": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1571521,
 "imdb": "tt38886307",
 "en": "Viqueens",
@@ -1921,19 +3556,20 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20240549": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20240550": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20240689": {
 "tmdbChecked": "2026-10-25",
@@ -1947,8 +3583,8 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20240731": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1384758,
 "imdb": "tt34512981",
 "en": "Ice Age: Boiling Point",
@@ -1959,7 +3595,9 @@
 "rt": "m/ice_age_boiling_point",
 "mc": "movie/ice-age-boiling-point",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20240786": {
 "imdb": "tt39443962",
@@ -1979,8 +3617,8 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20240874": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1414081,
 "imdb": "tt28301231",
 "en": "Kevlar Soul",
@@ -1991,11 +3629,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "sv",
+"enFrom": "tmdb"
 },
 "fw-EDI20250047": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 621304,
 "imdb": "tt6779038",
 "en": "Children of Blood and Bone",
@@ -2006,17 +3646,30 @@
 "rt": "m/children_of_blood_and_bone",
 "mc": "movie/children-of-blood-and-bone",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
-"fw-EDI20250084": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-EDI20250064": {
+"imdb": "tt32916440",
+"imdbAll": [
+"tt32916440"
+],
+"lb": "marty-supreme",
+"rt": "m/marty_supreme",
+"mc": "movie/marty-supreme",
+"en": "Marty Supreme",
 "v": 4,
-"checked": "2026-11-20"
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1317288,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250142": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1718699,
 "imdb": "tt43609247",
 "en": "Not Alone",
@@ -2027,11 +3680,13 @@
 "rt": "m/not_alone_2027",
 "mc": "movie/not-alone",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250146": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1421903,
 "imdb": "tt35514120",
 "en": "Werwulf",
@@ -2042,11 +3697,13 @@
 "rt": "m/werwulf",
 "mc": "movie/werwulf",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250148": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1401586,
 "imdb": "tt16744566",
 "en": "Sonic the Hedgehog 4",
@@ -2057,12 +3714,14 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250183": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1498743,
 "lang": "nb",
 "imdb": "tt39453840",
@@ -2071,19 +3730,27 @@
 "v": 4
 },
 "fw-EDI20250282": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1300926,
 "imdb": "tt32557122",
-"en": "The Angry Birds Movie 3",
 "imdbAll": [
 "tt32557122"
 ],
 "lb": "the-angry-birds-movie-3",
 "rt": "m/the_angry_birds_movie_3",
 "mc": null,
+"en": "The Angry Birds Movie 3",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1300926,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20250296": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-30"
 },
 "fw-EDI20250448": {
 "imdb": "tt35621542",
@@ -2102,53 +3769,32 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20250596": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 562,
-"imdb": "tt0095016",
-"en": "Die Hard",
+"fw-EDI20250509": {
+"imdb": "tt35603011",
 "imdbAll": [
-"tt0095016"
+"tt35603011"
 ],
-"lb": "die-hard",
-"rt": "m/die_hard",
-"mc": "movie/die-hard",
+"lb": "low-expectations",
+"rt": null,
+"mc": null,
+"en": "Low Expectations",
 "v": 4,
-"checked": "2026-10-03"
-},
-"fw-EDI20250597": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
+"checked": "2026-11-27",
+"tmdbChecked": "2026-11-27",
+"tv": 3,
+"tmdb": 1425487,
+"lang": "no",
 "enFrom": "tmdb"
 },
 "fw-EDI20250681": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20250688": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
+"checked": "2027-01-01"
 },
 "fw-EDI20250728": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1648927,
 "imdb": "tt40335152",
 "en": "Frost without Snow and Ice",
@@ -2159,49 +3805,33 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20250767": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-21"
+"checked": "2026-10-05",
+"lang": "no"
 },
 "fw-EDI20250777": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1478993,
 "imdb": null,
 "en": "Det nye museet",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01",
+"lang": "en"
 },
 "fw-EDI20250783": {
-"tmdbChecked": "2026-11-17",
+"tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20250794": {
-"imdb": "tt36841161",
-"imdbAll": [
-"tt36841161"
-],
-"lb": "shaun-the-sheep-the-beast-of-mossy-bottom",
-"rt": "m/shaun_the_sheep_the_beast_of_mossy_bottom",
-"mc": "movie/shaun-the-sheep-the-beast-of-mossy-bottom",
-"en": "Shaun the Sheep: The Beast of Mossy Bottom",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1477104,
-"enFrom": "tmdb"
+"checked": "2027-01-01",
+"tmdb": 1842310,
+"lang": "nb",
+"imdb": null,
+"en": null
 },
 "fw-EDI20250797": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1497464,
 "imdb": "tt26443610",
 "en": "Gatto",
@@ -2212,11 +3842,13 @@
 "rt": "m/gatto",
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20250806": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1400336,
 "imdb": "tt34966140",
 "en": "Focker-in-Law",
@@ -2227,11 +3859,12 @@
 "rt": "m/focker_in_law",
 "mc": "movie/focker-in-law",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en"
 },
 "fw-EDI20250843": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1177369,
 "imdb": "tt29873948",
 "en": "The Legend of Zelda",
@@ -2242,27 +3875,46 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20250893": {
-"imdb": "tt36586020",
-"imdbAll": [
-"tt36586020"
-],
-"lb": "other-mommy",
-"rt": "m/other_mommy",
-"mc": "movie/other-mommy",
-"en": "Other Mommy",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1400837,
+"checked": "2026-10-05",
+"lang": "en",
 "enFrom": "tmdb"
 },
+"fw-EDI20250855": {
+"imdb": "tt12042730",
+"imdbAll": [
+"tt12042730"
+],
+"lb": "project-hail-mary",
+"rt": "m/project_hail_mary",
+"mc": "movie/project-hail-mary",
+"en": "Project Hail Mary",
+"v": 4,
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 687163,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20250867": {
+"imdb": "tt32298285",
+"imdbAll": [
+"tt32298285"
+],
+"lb": "sirat-2025",
+"rt": "m/sirat",
+"mc": "movie/sirat",
+"en": "Sirāt",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1151272,
+"lang": "es"
+},
 "fw-EDI20251018": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1195803,
 "imdb": "tt29611136",
 "en": "Wicker",
@@ -2273,7 +3925,9 @@
 "rt": "m/wicker",
 "mc": "movie/wicker",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251021": {
 "imdb": "tt32359344",
@@ -2302,15 +3956,16 @@
 "mc": "movie/dune-part-three",
 "en": "Dune: Part Three",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1170608,
+"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20251030": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1300968,
 "imdb": "tt32558705",
 "en": "The Hunger Games: Sunrise on the Reaping",
@@ -2321,11 +3976,13 @@
 "rt": "m/the_hunger_games_sunrise_on_the_reaping",
 "mc": null,
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251212": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1538497,
 "imdb": "tt38077943",
 "en": "Hexed",
@@ -2336,11 +3993,13 @@
 "rt": "m/hexed_2026",
 "mc": null,
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251288": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1403836,
 "imdb": "tt35050152",
 "en": "The Bluey Movie",
@@ -2351,22 +4010,8 @@
 "rt": "m/the_bluey_movie",
 "mc": "movie/bluey-the-movie",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20251380": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1585,
+"checked": "2026-10-05",
+"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20251399": {
@@ -2379,38 +4024,45 @@
 "mc": null,
 "en": "Growth of the Soil",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1729732,
+"lang": "no",
 "enFrom": "tmdb"
 },
 "fw-EDI20251442": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
-"fw-EDI20251555": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1635570,
-"lang": "nn",
-"imdb": "tt31451181",
-"en": "Beloved",
-"enFrom": "tmdb",
-"v": 4
+"fw-EDI20251445": {
+"imdb": "tt33071426",
+"imdbAll": [
+"tt33071426"
+],
+"lb": "the-drama",
+"rt": "m/the_drama",
+"mc": "movie/the-drama",
+"en": "The Drama",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1325734,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251576": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20251646": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 755679,
 "imdb": "tt27550022",
 "en": "Fast Forever",
@@ -2421,11 +4073,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251675": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1567605,
 "imdb": "tt38773219",
 "en": "Ebenezer",
@@ -2436,27 +4090,35 @@
 "rt": "m/ebenezer_a_christmas_carol",
 "mc": "movie/ebenezer",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20251703": {
+"imdb": "tt44272926",
+"imdbAll": [
+"tt44272926"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": null,
 "v": 4,
-"checked": "2026-11-23",
-"tmdbChecked": "2026-10-30",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1751226,
-"lang": "no",
-"imdb": null,
-"en": null
+"lang": "no"
 },
 "fw-EDI20251749": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20251759": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1480503,
 "imdb": "tt31339071",
 "en": "CoComelon: The Movie",
@@ -2467,28 +4129,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20251787": {
-"imdb": "tt13609648",
-"imdbAll": [
-"tt37439146",
-"tt13609648"
-],
-"lb": "sense-and-sensibility-2026",
-"rt": "m/sense_and_sensibility_2026",
-"mc": "movie/sense-and-sensibility-2026",
-"en": "Sense and Sensibility",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1503762,
+"checked": "2026-10-05",
+"lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20251836": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1399462,
 "imdb": "tt32429174",
 "en": null,
@@ -2499,49 +4146,18 @@
 "rt": "m/calle_malaga",
 "mc": "movie/calle-malaga",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "es"
 },
 "fw-EDI20260041": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20260077": {
-"imdb": "tt13868840",
-"imdbAll": [
-"tt13868840"
-],
-"lb": null,
-"rt": "m/no_good_men",
-"mc": null,
-"en": "No Good Men",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1241574,
-"lang": "ps"
-},
-"fw-EDI20260087": {
-"imdb": "tt35410859",
-"imdbAll": [
-"tt35410859"
-],
-"lb": "fjord-2026",
-"rt": "m/fjord",
-"mc": "movie/fjord",
-"en": "Fjord",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1401459,
-"lang": "ro"
+"checked": "2027-01-01"
 },
 "fw-EDI20260129": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1297467,
 "imdb": "tt32492552",
 "en": "The Exorcist: Martyrs",
@@ -2552,27 +4168,30 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260132": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1466228,
 "imdb": "tt36593129",
 "en": "The Comeback King",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20260207": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20260236": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1380415,
 "imdb": "tt32461003",
 "en": "The Last Supper",
@@ -2583,23 +4202,9 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20260251": {
-"imdb": "tt28228084",
-"imdbAll": [
-"tt28228084"
-],
-"lb": "king-2026",
-"rt": null,
-"mc": null,
-"en": "King",
-"v": 4,
-"checked": "2026-10-04",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1145110,
-"lang": "hi"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260283": {
 "imdb": "tt36495786",
@@ -2616,16 +4221,6 @@
 "tv": 3,
 "tmdb": 1324923,
 "lang": "en"
-},
-"fw-EDI20260347": {
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1380070,
-"lang": "de",
-"imdb": "tt32433627",
-"en": null
 },
 "fw-EDI20260362": {
 "imdb": "tt22408968",
@@ -2645,8 +4240,8 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20260369": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 891621,
 "imdb": "tt15799564",
 "en": "Wild Horse Nine",
@@ -2657,7 +4252,9 @@
 "rt": "m/wild_horse_nine",
 "mc": "movie/wild-horse-nine",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260371": {
 "tmdbChecked": "2026-10-17",
@@ -2670,97 +4267,63 @@
 "en": "La det swinge",
 "enFrom": "tmdb"
 },
-"fw-EDI20260432": {
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 1425472,
-"imdb": "tt35606013",
-"en": "The Rescue",
-"imdbAll": [
-"tt35606013"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"v": 4,
-"checked": "2026-10-05"
-},
 "fw-EDI20260435": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1587950,
 "imdb": "tt32228484",
 "en": "The Curse of Kane",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20260454": {
-"imdb": "tt33029380",
-"imdbAll": [
-"tt33029380"
-],
-"lb": "marsupilami-2026",
-"rt": "m/marsupilami",
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 1145899,
-"lang": "fr"
-},
-"fw-EDI20260513": {
-"imdb": "tt38807889",
-"imdbAll": [
-"tt38807889"
-],
-"lb": "monster-mia",
-"rt": null,
-"mc": null,
-"en": "Monster Mia",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1572116
+"checked": "2026-10-05",
+"lang": "no"
 },
 "fw-EDI20260514": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1088548,
 "imdb": "tt28088049",
-"en": "Bitter Christmas",
 "imdbAll": [
 "tt28088049"
 ],
 "lb": "bitter-christmas",
 "rt": "m/bitter_christmas",
 "mc": "movie/bitter-christmas",
+"en": "Bitter Christmas",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 1088548,
+"lang": "es",
+"enFrom": "tmdb"
 },
 "fw-EDI20260550": {
-"tmdbChecked": "2026-11-17",
+"tmdbChecked": "2026-11-25",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01",
+"tmdb": 1829496,
+"lang": "nb",
+"imdb": null,
+"en": null
 },
 "fw-EDI20260560": {
-"tmdbChecked": "2026-11-17",
+"tmdbChecked": "2026-12-19",
 "tv": 3,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01",
+"tmdb": 1687877,
+"lang": "no",
+"imdb": null,
+"en": null
 },
 "fw-EDI20260562": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1466230,
 "imdb": "tt39772804",
 "en": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "sv"
 },
 "fw-EDI20260563": {
 "imdb": "tt32368068",
@@ -2772,10 +4335,11 @@
 "mc": null,
 "en": "Whispers in the Woods",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1309373,
+"lang": "fr",
 "enFrom": "tmdb"
 },
 "fw-EDI20260564": {
@@ -2788,14 +4352,15 @@
 "mc": "movie/rose-2026",
 "en": null,
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1176962
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
+"tmdb": 1176962,
+"lang": "de"
 },
 "fw-EDI20260565": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1315657,
 "imdb": "tt32888226",
 "en": "Yellow Letters",
@@ -2806,20 +4371,23 @@
 "rt": "m/yellow_letters",
 "mc": "movie/yellow-letters",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "de",
+"enFrom": "tmdb"
 },
 "fw-EDI20260573": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1635299,
 "imdb": null,
 "en": null,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01",
+"lang": "no"
 },
 "fw-EDI20260574": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1431677,
 "imdb": "tt13975248",
 "en": "Árru",
@@ -2830,11 +4398,12 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "se"
 },
 "fw-EDI20260578": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1299329,
 "imdb": "tt32321285",
 "en": "Josephine",
@@ -2845,11 +4414,13 @@
 "rt": "m/josephine",
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260581": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1378791,
 "imdb": "tt34347792",
 "en": "Everybody Digs Bill Evans",
@@ -2860,21 +4431,24 @@
 "rt": "m/everybody_digs_bill_evans",
 "mc": null,
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260601": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1188748,
 "imdb": "tt33366208",
 "en": "Murder, She Wrote",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20260620": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1517333,
 "imdb": "tt8992304",
 "en": "K-Pop: The Debut",
@@ -2885,7 +4459,8 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20260632": {
 "imdb": "tt39368552",
@@ -2897,52 +4472,22 @@
 "mc": null,
 "en": "Siri Hustvedt – Dance Around the Self",
 "v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
+"tv": 3,
 "tmdb": 1616153,
-"enFrom": "tmdb"
-},
-"fw-EDI20260641": {
-"imdb": "tt35866986",
-"imdbAll": [
-"tt35866986"
-],
-"lb": "how-to-rob-a-bank-2026",
-"rt": "m/how_to_rob_a_bank_2026",
-"mc": "movie/how-to-rob-a-bank-2026",
-"en": "How to Rob a Bank",
-"v": 4,
-"checked": "2026-11-05",
-"tmdbChecked": "2026-11-05",
-"tv": 2,
-"tmdb": 1437511,
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20260645": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1440769,
-"imdb": "tt35935357",
-"en": "The Beekeeper 2",
-"imdbAll": [
-"tt35935357"
-],
-"lb": "the-beekeeper-2",
-"rt": "m/the_beekeeper_2",
-"mc": null,
-"v": 4,
-"checked": "2026-10-05"
-},
 "fw-EDI20260655": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1579442,
 "imdb": "tt38935136",
 "en": null,
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "ur"
 },
 "fw-EDI20260707": {
 "v": 4,
@@ -2955,48 +4500,27 @@
 "en": "Snoop",
 "enFrom": "tmdb"
 },
-"fw-EDI20260732": {
+"fw-EDI20260715": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-10-27",
-"tmdbChecked": "2026-10-27",
-"tv": 2,
-"tmdb": 1503771,
-"lang": "fi",
-"imdb": "tt31995671",
-"en": null
-},
-"fw-EDI20260739": {
-"imdb": "tt32102935",
-"imdbAll": [
-"tt32102935"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "The Catch",
-"v": 4,
-"checked": "2026-10-19",
-"tmdbChecked": "2026-10-19",
-"tv": 2,
-"tmdb": 1273739,
-"lang": "en",
-"enFrom": "tmdb"
+"checked": "2026-12-27"
 },
 "fw-EDI20260748": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-EDI20260755": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-17"
+"checked": "2026-12-27"
 },
 "fw-EDI20260767": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 532652,
 "imdb": "tt5795232",
 "en": "The Resurrection of the Christ: Part One",
@@ -3007,11 +4531,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260768": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1212489,
 "imdb": "tt32021219",
 "en": "The Resurrection of the Christ: Part Two",
@@ -3022,28 +4548,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20260811": {
-"imdb": "tt14129116",
-"imdbAll": [
-"tt14129116"
-],
-"lb": "switzerland-1",
-"rt": "m/a_talent_for_murder_2026",
-"mc": "movie/a-talent-for-murder",
-"en": "A Talent for Murder",
-"v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 1084409,
+"checked": "2026-10-05",
 "lang": "en",
 "enFrom": "tmdb"
 },
 "fw-EDI20260828": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1024604,
 "imdb": "tt26680923",
 "en": "Frozen 3",
@@ -3054,38 +4565,52 @@
 "rt": "m/frozen_3",
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20260830": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20260840": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
+"checked": "2027-01-01"
 },
 "fw-EDI20260846": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 791523,
 "imdb": "tt2056785",
-"en": "Wildwood",
 "imdbAll": [
 "tt2056785"
 ],
 "lb": "wildwood-1",
 "rt": "m/wildwood",
 "mc": "movie/wildwood",
+"en": "Wildwood",
 "v": 4,
-"checked": "2026-10-03"
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 791523,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20260849": {
+"imdb": "tt32243339",
+"imdbAll": [
+"tt32243339"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Asterix: The Kingdom of Nubia",
+"v": 4,
+"checked": "2026-11-25",
+"tmdbChecked": "2026-11-25",
+"tv": 3,
+"tmdb": 1084728,
+"lang": "fr",
+"enFrom": "tmdb"
 },
 "fw-EDI20260853": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1074074,
 "imdb": "tt33451014",
 "en": "The Beloved",
@@ -3096,11 +4621,13 @@
 "rt": "m/the_beloved_2026",
 "mc": "movie/the-beloved",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "es",
+"enFrom": "tmdb"
 },
 "fw-EDI20260861": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1666683,
 "imdb": "tt41592086",
 "en": "Congo Boy",
@@ -3111,14 +4638,15 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "sg"
 },
 "fw-EDI20260862": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1061799,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 1750870,
 "imdb": "tt31109276",
-"en": "Julián",
+"en": "Julian",
 "enFrom": "tmdb",
 "imdbAll": [
 "tt31109276"
@@ -3127,28 +4655,12 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20260873": {
-"imdb": "tt35298123",
-"imdbAll": [
-"tt35298123"
-],
-"lb": "teenage-sex-and-death-at-camp-miasma",
-"rt": "m/teenage_sex_and_death_at_camp_miasma",
-"mc": "movie/teenage-sex-and-death-at-camp-miasma",
-"en": "Teenage Sex and Death at Camp Miasma",
-"v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
-"tv": 3,
-"tmdb": 1240889,
-"lang": "en",
-"enFrom": "tmdb"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20260878": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1437882,
 "imdb": "tt36931184",
 "en": "A Place in Hell",
@@ -3159,11 +4671,13 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260881": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1381273,
 "imdb": "tt34385689",
 "en": "Paper Tiger",
@@ -3174,11 +4688,13 @@
 "rt": "m/paper_tiger",
 "mc": "movie/paper-tiger-2026",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260888": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1404684,
 "imdb": "tt36842933",
 "en": null,
@@ -3189,7 +4705,8 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "fr"
 },
 "fw-EDI20260903": {
 "tmdbChecked": "2026-11-17",
@@ -3213,47 +4730,15 @@
 "en": "Joe's Assignment",
 "enFrom": "tmdb"
 },
-"fw-EDI20260913": {
-"imdb": "tt34587446",
-"imdbAll": [
-"tt34587446"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Bloody Men",
-"v": 4,
-"checked": "2026-10-04",
-"tmdbChecked": "2026-10-04",
-"tv": 2,
-"tmdb": 1481789,
-"lang": "sv",
-"enFrom": "tmdb"
-},
 "fw-EDI20260919": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20260920": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1329016,
-"imdb": "tt33095251",
-"en": "Tony",
-"imdbAll": [
-"tt33095251"
-],
-"lb": "tony-2026",
-"rt": "m/tony_2026",
-"mc": "movie/tony",
-"v": 4,
-"checked": "2026-10-03"
+"checked": "2027-01-01"
 },
 "fw-EDI20260961": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1476614,
 "imdb": "tt36834996",
 "en": "All of a Sudden",
@@ -3264,11 +4749,12 @@
 "rt": "m/all_of_a_sudden_2026",
 "mc": "movie/all-of-a-sudden",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "ja"
 },
 "fw-EDI20260963": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1437696,
 "imdb": "tt37304295",
 "en": "Fatherland",
@@ -3279,11 +4765,20 @@
 "rt": "m/fatherland_2026",
 "mc": "movie/fatherland",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"theirs": {
+"tmdb": 1437696,
+"year": "2026",
+"directors": [
+"Paweł Pawlikowski"
+]
+},
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20260966": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1241052,
 "imdb": "tt13652154",
 "en": "Mouse",
@@ -3294,72 +4789,32 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20260974": {
-"imdb": "tt34383465",
-"imdbAll": [
-"tt34383465"
-],
-"lb": "nightborn",
-"rt": "m/nightborn",
-"mc": null,
-"en": "Nightborn",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 964849,
-"lang": "fi"
-},
-"fw-EDI20261025": {
-"imdb": "tt39400168",
-"imdbAll": [
-"tt39400168"
-],
-"lb": "blue-lock-2026",
-"rt": null,
-"mc": null,
-"en": "Blue Lock",
-"v": 4,
-"checked": "2026-11-07",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1623376,
-"lang": "ja",
+"checked": "2026-10-05",
+"lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261027": {
-"imdb": "tt34384661",
-"imdbAll": [
-"tt34384661"
-],
-"lb": "godzilla-minus-zero",
-"rt": "m/godzilla_minus_zero",
-"mc": "movie/godzilla-minus-zero",
-"en": "Godzilla Minus Zero",
+"fw-EDI20260975": {
 "v": 4,
-"checked": "2026-10-04",
-"tmdbChecked": "2026-10-20",
-"tv": 2,
-"tmdb": 1381071,
-"lang": "ja"
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4
 },
-"fw-EDI20261033": {
-"imdb": "tt39382808",
+"fw-EDI20261026": {
+"imdb": "tt7967302",
 "imdbAll": [
-"tt39382808"
+"tt7967302"
 ],
-"lb": "the-loneliest-man-in-town-2026",
-"rt": "m/the_loneliest_man_in_town",
-"mc": null,
-"en": "The Loneliest Man in Town",
+"lb": null,
+"rt": "m/the_king_of_kings",
+"mc": "movie/the-king-of-kings",
+"en": "The King of Kings",
 "v": 4,
-"checked": "2026-11-03",
-"tmdbChecked": "2026-11-03",
-"tv": 2,
-"tmdb": 1426957,
-"lang": "de"
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1181107,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261047": {
 "imdb": "tt36770512",
@@ -3379,8 +4834,8 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261052": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 615121,
 "imdb": "tt5500064",
 "en": "The Thomas Crown Affair",
@@ -3391,11 +4846,19 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20261062": {
+"v": 4,
+"checked": "2026-12-26",
+"tmdbChecked": "2026-12-29",
+"tv": 4
 },
 "fw-EDI20261073": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1248217,
 "imdb": "tt35010081",
 "en": "Berlin Hero",
@@ -3407,11 +4870,12 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "de"
 },
 "fw-EDI20261082": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1299382,
 "imdb": "tt32528560",
 "en": "A Brief Affair",
@@ -3422,11 +4886,13 @@
 "rt": "m/breve_storia_damore",
 "mc": null,
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "it",
+"enFrom": "tmdb"
 },
 "fw-EDI20261123": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1596163,
 "imdb": "tt6155016",
 "en": "The Quiet Beekeper",
@@ -3437,11 +4903,12 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "sv"
 },
 "fw-EDI20261141": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1585239,
 "imdb": "tt38058097",
 "en": "Club Kid",
@@ -3452,42 +4919,13 @@
 "rt": "m/club_kid",
 "mc": "movie/club-kid",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261145": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1058424,
-"imdb": "tt27369017",
-"en": "Hope",
-"imdbAll": [
-"tt27369017"
-],
-"lb": "hope-2026",
-"rt": "m/hope_2026",
-"mc": "movie/hope-2026",
-"v": 4,
-"checked": "2026-10-04"
-},
-"fw-EDI20261152": {
-"imdb": "tt29279937",
-"imdbAll": [
-"tt29279937"
-],
-"lb": "elephants-in-the-fog",
-"rt": null,
-"mc": null,
-"en": "Elephants in the Fog",
-"v": 4,
-"checked": "2026-11-20",
-"tmdbChecked": "2026-11-20",
-"tv": 3,
-"tmdb": 1661926,
-"lang": "ne"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261191": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1532610,
 "imdb": "tt37967547",
 "en": "Ink",
@@ -3498,24 +4936,8 @@
 "rt": "m/ink_2026",
 "mc": "movie/ink",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261192": {
-"imdb": "tt0066993",
-"imdbAll": [
-"tt0066993"
-],
-"lb": "the-devils",
-"rt": "m/the_devils",
-"mc": "movie/the-devils",
-"en": "The Devils",
-"v": 4,
-"checked": "2026-11-20",
-"tmdbChecked": "2026-11-20",
-"tv": 3,
-"tmdb": 31767,
-"lang": "en",
-"enFrom": "tmdb"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20261219": {
 "v": 4,
@@ -3529,8 +4951,8 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261220": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1422041,
 "imdb": "tt35511966",
 "en": null,
@@ -3541,11 +4963,12 @@
 "rt": "m/la_bola_negra",
 "mc": "movie/the-black-ball",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "es"
 },
 "fw-EDI20261221": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 848700,
 "imdb": "tt37118301",
 "en": "Minotaur",
@@ -3556,36 +4979,39 @@
 "rt": "m/minotaur_2026",
 "mc": "movie/minotaur",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "fr"
 },
-"fw-EDI20261230": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1452168,
-"imdb": "tt36415529",
-"en": "Behemoth!",
+"fw-EDI20261222": {
+"imdb": "tt38551209",
 "imdbAll": [
-"tt36415529"
+"tt38551209"
 ],
-"lb": null,
-"rt": "m/behemoth_2026",
-"mc": "movie/behemoth!",
+"lb": "sheep-in-the-box",
+"rt": "m/sheep_in_the_box",
+"mc": "movie/sheep-in-the-box",
+"en": "Sheep in the Box",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
+"tv": 3,
+"tmdb": 1553969,
+"lang": "ja"
 },
 "fw-EDI20261231": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1303855,
 "imdb": "tt32605118",
 "en": "Possession",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20261256": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1286656,
 "imdb": "tt11995650",
 "en": "I Play Rocky",
@@ -3596,16 +5022,9 @@
 "rt": "m/i_play_rocky",
 "mc": "movie/i-play-rocky",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261386": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1728047,
-"imdb": "tt35434009",
-"en": null,
-"v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261394": {
 "v": 4,
@@ -3618,66 +5037,15 @@
 "en": "Everest: The Other Side",
 "enFrom": "tmdb"
 },
-"fw-EDI20261399": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1228834,
-"imdb": "tt9601292",
-"en": "The Fix",
-"imdbAll": [
-"tt9601292"
-],
-"lb": "hotel-tehran",
-"rt": "m/the_fix_2026",
-"mc": null,
-"v": 4,
-"checked": "2026-10-04"
-},
-"fw-EDI20261408": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-20"
-},
 "fw-EDI20261419": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 920167,
 "imdb": "tt31970593",
 "en": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261468": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 10722,
-"imdb": "tt0112922",
-"en": "The Day of the Beast",
-"imdbAll": [
-"tt0112922"
-],
-"lb": "the-day-of-the-beast",
-"rt": "m/el_dia_de_la_bestia",
-"mc": null,
-"v": 4,
-"checked": "2026-10-03"
-},
-"fw-EDI20261469": {
-"imdb": "tt0811080",
-"imdbAll": [
-"tt0811080"
-],
-"lb": "speed-racer",
-"rt": "m/speed_racer",
-"mc": "movie/speed-racer",
-"en": "Speed Racer",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 7459,
-"enFrom": "tmdb"
+"checked": "2026-10-05",
+"lang": "ja"
 },
 "fw-EDI20261481": {
 "imdb": "tt34206385",
@@ -3697,17 +5065,18 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20261483": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1617044,
 "imdb": "tt38796196",
 "en": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "sv"
 },
 "fw-EDI20261484": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1492198,
 "imdb": "tt37171180",
 "en": "Artificial",
@@ -3718,7 +5087,9 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261485": {
 "tmdbChecked": "2026-10-17",
@@ -3731,19 +5102,9 @@
 "en": "Lords of War",
 "enFrom": "tmdb"
 },
-"fw-EDI20261493": {
-"v": 4,
-"checked": "2026-11-23",
-"tmdbChecked": "2026-11-23",
-"tv": 3,
-"tmdb": 1301248,
-"lang": "tr",
-"imdb": "tt43350807",
-"en": null
-},
 "fw-EDI20261496": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1599230,
 "imdb": "tt37363222",
 "en": "Elsinore",
@@ -3754,11 +5115,13 @@
 "rt": "m/elsinore",
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261511": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1147572,
 "imdb": "tt9077514",
 "en": "Narnia: The Magician's Nephew",
@@ -3769,34 +5132,32 @@
 "rt": null,
 "mc": "movie/narnia",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261518": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1755291,
 "imdb": "tt44766123",
-"en": "NAZA",
 "imdbAll": [
 "tt44766123"
 ],
 "lb": "naza",
 "rt": "m/naza",
 "mc": "movie/naza",
+"en": "NAZA",
 "v": 4,
-"checked": "2026-10-03"
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
+"tv": 3,
+"tmdb": 1755291,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261520": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-EDI20261524": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-21"
+"checked": "2027-01-01"
 },
 "fw-EDI20261525": {
 "v": 4,
@@ -3809,19 +5170,36 @@
 "en": "What Lies Between Us",
 "enFrom": "tmdb"
 },
+"fw-EDI20261526": {
+"imdb": "tt29010951",
+"imdbAll": [
+"tt29010951"
+],
+"lb": "brace-your-heart",
+"rt": null,
+"mc": null,
+"en": "Brace Your Heart",
+"v": 4,
+"checked": "2026-12-18",
+"tmdbChecked": "2026-12-18",
+"tv": 3,
+"tmdb": 1432701,
+"lang": "se"
+},
 "fw-EDI20261527": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1381087,
 "imdb": "tt34383418",
 "en": "Monitor",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20261531": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1391239,
 "imdb": "tt34718200",
 "en": "The Debut",
@@ -3832,44 +5210,35 @@
 "rt": "m/the_debut_2026",
 "mc": "movie/the-debut-2026",
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261558": {
-"imdb": "tt0208502",
-"imdbAll": [
-"tt0208502"
-],
-"lb": "angels-egg",
-"rt": "m/angels_egg_1985",
-"mc": "movie/angels-egg-1985",
-"en": "Angel's Egg",
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 2,
-"tmdb": 15916,
-"lang": "ja"
-},
-"fw-EDI20261593": {
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 656908,
-"lang": "hi",
-"imdb": "tt27988879",
-"en": "Ramayana",
+"checked": "2026-10-05",
+"lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261614": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-EDI20261555": {
+"imdb": "tt37740247",
+"imdbAll": [
+"tt37740247"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "9 Temples to Heaven",
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
+"tv": 4,
+"tmdb": 1046304,
+"lang": "th"
+},
+"fw-EDI20261614": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
 },
 "fw-EDI20261615": {
-"tmdbChecked": "2026-10-02",
-"tv": 2,
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "tmdb": 1540936,
 "imdb": "tt38120758",
 "en": "Anything but Ghosts",
@@ -3880,18 +5249,8 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-EDI20261654": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-11",
-"tmdb": 1760298,
-"lang": "lt",
-"imdb": "tt45116436",
-"en": "Not Waiting for Christmas",
-"enFrom": "tmdb"
+"checked": "2026-10-05",
+"lang": "en"
 },
 "fw-EDI20261657": {
 "imdb": "tt38066489",
@@ -3927,220 +5286,15 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261676": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-EDI20261736": {
 "v": 4,
-"checked": "2026-11-15",
-"tmdb": 1760298,
-"lang": "lt",
-"imdb": "tt45116436",
-"en": "Not Waiting for Christmas",
-"enFrom": "tmdb"
-},
-"fw-EDI20261677": {
-"imdb": "tt38440263",
-"imdbAll": [
-"tt38440263"
-],
-"lb": "no-mercy-2025-1",
-"rt": "m/no_mercy_2025",
-"mc": null,
-"en": "No Mercy",
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1525176,
-"lang": "de"
-},
-"fw-EDI20261678": {
-"imdb": "tt39292036",
-"imdbAll": [
-"tt39292036"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1601856,
-"lang": "de"
-},
-"fw-EDI20261679": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-18"
-},
-"fw-EDI20261680": {
-"imdb": "tt39382755",
-"imdbAll": [
-"tt39382755"
-],
-"lb": "home-stories-2026",
-"rt": "m/home_stories_2026",
-"mc": null,
-"en": "Home Stories",
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1299061,
-"lang": "de"
-},
-"fw-EDI20261681": {
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1477087,
-"lang": "de",
-"imdb": "tt41692123",
-"en": null
-},
-"fw-EDI20261682": {
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1356484,
-"lang": "de",
-"imdb": "tt33888334",
-"en": null
-},
-"fw-EDI20261683": {
-"imdb": "tt34998116",
-"imdbAll": [
-"tt34998116"
-],
-"lb": "babystar",
-"rt": null,
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1356474,
-"lang": "de"
-},
-"fw-EDI20261684": {
-"imdb": "tt35582469",
-"imdbAll": [
-"tt35582469"
-],
-"lb": "donkey-days",
-"rt": null,
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1510304,
-"lang": "de"
-},
-"fw-EDI20261685": {
-"imdb": "tt34959040",
-"imdbAll": [
-"tt34959040"
-],
-"lb": "you-believe-in-angels-mr-drowak",
-"rt": null,
-"mc": null,
-"en": "You Believe in Angels, Mr. Drowak?",
-"v": 4,
-"checked": "2026-11-02",
-"tmdbChecked": "2026-11-02",
-"tv": 2,
-"tmdb": 1497823,
-"lang": "de"
-},
-"fw-EDI20261693": {
-"imdb": "tt38805050",
-"imdbAll": [
-"tt38805050"
-],
-"lb": "visitation-2026-1",
-"rt": null,
-"mc": null,
-"en": "Visitation",
-"v": 4,
-"checked": "2026-11-03",
-"tmdbChecked": "2026-11-03",
-"tv": 2,
-"tmdb": 1477572,
-"lang": "de"
-},
-"fw-EDI20261707": {
-"imdb": "tt37281055",
-"imdbAll": [
-"tt37281055"
-],
-"lb": "buddy-2026",
-"rt": "m/buddy_2026",
-"mc": "movie/buddy-2026",
-"en": "Buddy",
-"v": 4,
-"checked": "2026-10-19",
-"tmdbChecked": "2026-10-19",
-"tv": 2,
-"tmdb": 1514026,
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 141,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261746": {
-"imdb": "tt18270542",
-"imdbAll": [
-"tt18270542"
-],
-"lb": "ray-gunn",
-"rt": "m/ray_gunn",
-"mc": null,
-"en": "Ray Gunn",
-"v": 4,
-"checked": "2026-10-26",
-"tmdbChecked": "2026-10-26",
-"tv": 2,
-"tmdb": 940009,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261747": {
-"imdb": "tt36408401",
-"imdbAll": [
-"tt36408401"
-],
-"lb": "the-adventures-of-cliff-booth",
-"rt": "m/the_further_mis-adventures_of_cliff_booth",
-"mc": "movie/the-further-mis-adventures-of-cliff-booth",
-"en": "The Further Mis-Adventures of Cliff Booth",
-"v": 4,
-"checked": "2026-10-27",
-"tmdbChecked": "2026-10-27",
-"tv": 2,
-"tmdb": 1457866,
-"lang": "en"
-},
-"fw-EDI20261750": {
-"imdb": "tt0443706",
-"imdbAll": [
-"tt0443706"
-],
-"lb": "zodiac",
-"rt": "m/zodiac",
-"mc": "movie/zodiac",
-"en": "Zodiac",
-"v": 4,
-"checked": "2026-10-28",
-"tmdbChecked": "2026-10-28",
-"tv": 2,
-"tmdb": 1949,
-"lang": "en",
+"imdb": "tt0246578",
+"en": "Donnie Darko",
 "enFrom": "tmdb"
 },
 "fw-EDI20261752": {
@@ -4160,93 +5314,21 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261755": {
-"imdb": "tt36629665",
+"fw-EDI20261761": {
+"imdb": "tt36955518",
 "imdbAll": [
-"tt36629665",
-"tt36629891"
+"tt36955518"
 ],
-"lb": "her-private-hell-2026",
-"rt": "m/her_private_hell",
-"mc": "movie/her-private-hell",
-"en": "Her Private Hell",
+"lb": "jim-queen",
+"rt": "m/jim_queen",
+"mc": "movie/jim-queen",
+"en": null,
 "v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
+"checked": "2026-12-04",
+"tmdbChecked": "2026-12-04",
 "tv": 3,
-"tmdb": 1469342,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261775": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-18",
-"tmdb": 1601776,
-"lang": "pl",
-"imdb": null,
-"en": null
-},
-"fw-EDI20261778": {
-"imdb": "tt0077514",
-"imdbAll": [
-"tt0077514"
-],
-"lb": "the-fortress",
-"rt": null,
-"mc": null,
-"en": "The Fortress",
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 131015,
-"lang": "hu"
-},
-"fw-EDI20261780": {
-"imdb": "tt1798709",
-"imdbAll": [
-"tt1798709"
-],
-"lb": "her",
-"rt": "m/her",
-"mc": "movie/her",
-"en": "Her",
-"v": 4,
-"checked": "2026-11-06",
-"tmdbChecked": "2026-11-06",
-"tv": 2,
-"tmdb": 152601,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-EDI20261798": {
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 1820088,
-"lang": "en",
-"imdb": "tt50488328",
-"en": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-"enFrom": "tmdb"
-},
-"fw-EDI20261800": {
-"imdb": "tt0464106",
-"imdbAll": [
-"tt0464106"
-],
-"lb": "manmadhan",
-"rt": "m/manmadhan",
-"mc": null,
-"en": "Manmadhan",
-"v": 4,
-"checked": "2026-11-05",
-"tmdbChecked": "2026-11-05",
-"tv": 2,
-"tmdb": 69627,
-"lang": "ta"
+"tmdb": 1061798,
+"lang": "fr"
 },
 "fw-EDI20261810": {
 "imdb": "tt39328391",
@@ -4264,78 +5346,9 @@
 "tmdb": 1437981,
 "lang": "fr"
 },
-"fw-EDI20261811": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-17"
-},
-"fw-EDI20261813": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-17"
-},
-"fw-EDI20261814": {
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1384528,
-"lang": "ta",
-"imdb": "tt34515768",
-"en": null
-},
-"fw-EDI20261820": {
-"v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 949,
-"lang": "en",
-"imdb": "tt0113277",
-"en": "Heat",
-"enFrom": "tmdb"
-},
-"fw-EDI20261823": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-19"
-},
-"fw-EDI20261827": {
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-12",
-"tv": 2,
-"tmdb": 1510775,
-"lang": "hi",
-"imdb": "tt37539573",
-"en": null
-},
-"fw-EDI20261829": {
-"v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-12",
-"tv": 2,
-"tmdb": 1234054,
-"lang": "tr",
-"imdb": "tt39150157",
-"en": null
-},
-"fw-EDI20261830": {
-"v": 4,
-"checked": "2026-11-20",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1764175,
-"lang": "tr",
-"imdb": null,
-"en": null
-},
 "fw-EDI20261831": {
 "v": 4,
-"checked": "2026-11-21",
+"checked": "2026-12-31",
 "tmdbChecked": "2026-11-13",
 "tv": 2,
 "tmdb": 1773511,
@@ -4345,7 +5358,7 @@
 },
 "fw-EDI20261832": {
 "v": 4,
-"checked": "2026-11-21",
+"checked": "2026-12-31",
 "tmdbChecked": "2026-11-17",
 "tv": 3,
 "tmdb": 1793219,
@@ -4353,59 +5366,26 @@
 "imdb": null,
 "en": null
 },
-"fw-EDI20261840": {
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-17",
-"tv": 3
-},
-"fw-EDI20261841": {
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3
-},
-"fw-EDI20261844": {
-"imdb": "tt27610832",
+"fw-EDI20261851": {
+"imdb": "tt35638092",
 "imdbAll": [
-"tt27610832"
-],
-"lb": "maatrubhumi-may-war-rest-in-peace",
-"rt": null,
-"mc": null,
-"en": "Maatrubhumi: May War Rest in Peace",
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 2,
-"tmdb": 1475768,
-"lang": "hi"
-},
-"fw-EDI20261847": {
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3
-},
-"fw-EDI20261848": {
-"imdb": "tt38840418",
-"imdbAll": [
-"tt38840418"
+"tt35638092"
 ],
 "lb": null,
 "rt": null,
 "mc": null,
-"en": "Eetha",
+"en": "Tender Loving Care",
 "v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
+"checked": "2026-11-24",
+"tmdbChecked": "2026-11-24",
 "tv": 3,
-"tmdb": 1489396,
-"lang": "hi"
+"tmdb": 1370191,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-EDI20261853": {
 "v": 4,
-"checked": "2026-11-23",
+"checked": "2027-01-02",
 "tmdbChecked": "2026-11-23",
 "tv": 3,
 "tmdb": 1821892,
@@ -4430,39 +5410,379 @@
 "lang": "hi"
 },
 "fw-EDI20261859": {
-"imdb": "tt28069611",
+"imdb": "tt0076759",
 "imdbAll": [
+"tt0076759"
+],
+"lb": "star-wars",
+"rt": "m/star_wars_episode_iv_a_new_hope",
+"mc": "movie/star-wars-episode-iv---a-new-hope",
+"en": "Star Wars",
+"v": 4,
+"checked": "2026-12-29",
+"rejected": [
+1417668,
 "tt28069611"
 ],
-"lb": "star-wars-starfighter",
-"rt": "m/star_wars_starfighter",
-"mc": "movie/star-wars-starfighter",
-"en": "Star Wars: Starfighter",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 11,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 11,
+"year": "1977",
+"directors": [
+"George Lucas"
+]
+}
+},
+"fw-EDI20261866": {
+"imdb": "tt34966562",
+"imdbAll": [
+"tt34966562"
+],
+"lb": "the-christophers",
+"rt": "m/the_christophers",
+"mc": "movie/the-christophers",
+"en": "The Christophers",
 "v": 4,
-"checked": "2026-11-19",
-"tmdbChecked": "2026-11-19",
+"checked": "2026-11-24",
+"tmdbChecked": "2026-11-24",
 "tv": 3,
-"tmdb": 1417668,
+"tmdb": 1400357,
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-EDI20261861": {
-"imdb": "tt12042730",
+"fw-EDI20261867": {
+"imdb": "tt37020296",
 "imdbAll": [
-"tt12042730"
+"tt37020296"
 ],
-"lb": "project-hail-mary",
-"rt": "m/project_hail_mary",
-"mc": "movie/project-hail-mary",
-"en": "Project Hail Mary",
+"lb": "gentle-monster",
+"rt": "m/gentle_monster",
+"mc": "movie/gentle-monster",
+"en": null,
 "v": 4,
-"checked": "2026-11-23",
-"tmdbChecked": "2026-11-23",
+"checked": "2026-11-24",
+"tmdbChecked": "2026-11-24",
 "tv": 3,
-"conflict": [
-"tt12042730",
-"tt44090225"
+"tmdb": 1473148,
+"lang": "de"
+},
+"fw-EDI20261874": {
+"v": 4,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-11-27",
+"tv": 3,
+"tmdb": 1046771,
+"lang": "pl",
+"imdb": null,
+"en": "Tears of Neon",
+"enFrom": "tmdb"
+},
+"fw-EDI20261877": {
+"imdb": "tt36629665",
+"imdbAll": [
+"tt36629665",
+"tt36629891"
+],
+"lb": "her-private-hell-2026",
+"rt": "m/her_private_hell",
+"mc": "movie/her-private-hell",
+"en": "Her Private Hell",
+"v": 4,
+"checked": "2026-12-22",
+"tmdbChecked": "2026-12-22",
+"tv": 3,
+"tmdb": 1469342,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20261883": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-27"
+},
+"fw-EDI20261885": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-28"
+},
+"fw-EDI20261899": {
+"v": 4,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1840554,
+"lang": "lt",
+"imdb": "tt52569906",
+"en": "Dad",
+"enFrom": "tmdb"
+},
+"fw-EDI20261909": {
+"v": 4,
+"checked": "2026-11-26",
+"tmdbChecked": "2026-11-26",
+"tv": 3,
+"tmdb": 1318824,
+"lang": "el",
+"imdb": "tt36840995",
+"en": null,
+"theirs": {
+"tmdb": 1318824,
+"year": "2026",
+"directors": [
+"Myrsini Aristidou"
 ]
+}
+},
+"fw-EDI20261911": {
+"imdb": "tt36958806",
+"imdbAll": [
+"tt36958806"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": null,
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1472679,
+"lang": "sv"
+},
+"fw-EDI20261912": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1736399,
+"lang": "en",
+"imdb": "tt43704294",
+"en": "Burgundy",
+"enFrom": "tmdb"
+},
+"fw-EDI20261913": {
+"imdb": "tt15437998",
+"imdbAll": [
+"tt15437998"
+],
+"lb": null,
+"rt": "m/titanic_ocean",
+"mc": null,
+"en": "Titanic Ocean",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1000843,
+"lang": "ja"
+},
+"fw-EDI20261914": {
+"imdb": "tt38066158",
+"imdbAll": [
+"tt38066158"
+],
+"lb": "the-young-people",
+"rt": "m/the_young_people",
+"mc": "movie/the-young-people",
+"en": "The Young People",
+"v": 4,
+"checked": "2026-12-19",
+"tmdbChecked": "2026-12-19",
+"tv": 3,
+"tmdb": 1534061,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-EDI20261917": {
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 1799716,
+"lang": "en",
+"imdb": "tt35672897",
+"en": "The Trip to the Northern Lights",
+"enFrom": "tmdb"
+},
+"fw-EDI20261922": {
+"imdb": "tt0015861",
+"imdbAll": [
+"tt0015861"
+],
+"lb": "the-bride-of-glomdal",
+"rt": "m/770803324",
+"mc": null,
+"en": "Bride of Glomdal",
+"v": 4,
+"checked": "2026-12-11",
+"tmdbChecked": "2026-12-11",
+"tv": 3,
+"tmdb": 148845,
+"lang": "no"
+},
+"fw-EDI20261929": {
+"imdb": "tt22084616",
+"imdbAll": [
+"tt22084616"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Spider-Man: (Brand New) Brand New Day",
+"v": 4,
+"checked": "2026-12-14",
+"tmdbChecked": "2026-12-14",
+"tv": 3,
+"tmdb": 969681,
+"lang": "en"
+},
+"fw-EDI20261938": {
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"v": 4,
+"checked": "2026-12-31",
+"tmdb": 1887706,
+"lang": "ur",
+"imdb": null,
+"en": null
+},
+"fw-EDI20261939": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1762637,
+"lang": "da",
+"imdb": "tt43616172",
+"en": null
+},
+"fw-EDI20261940": {
+"imdb": "tt7081280",
+"imdbAll": [
+"tt7081280"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "Yugly",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1218069,
+"lang": "fr"
+},
+"fw-EDI20261941": {
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1480792,
+"lang": "en",
+"imdb": "tt7634896",
+"en": "Sirius",
+"enFrom": "tmdb"
+},
+"fw-EDI20261942": {
+"imdb": "tt31036416",
+"imdbAll": [
+"tt31036416"
+],
+"lb": "love-and-war-2027",
+"rt": null,
+"mc": null,
+"en": "Love & War",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1235057,
+"lang": "hi"
+},
+"fw-EDI20261943": {
+"imdb": "tt39110207",
+"imdbAll": [
+"tt39110207"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": "The Apothecary Diaries: The Deceased Empress' Treasure",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1566920,
+"lang": "ja"
+},
+"fw-EDI20261948": {
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1638257,
+"lang": "pl",
+"imdb": null,
+"en": null
+},
+"fw-EDI20261950": {
+"v": 4,
+"checked": "2027-01-02",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1873086,
+"lang": "lt",
+"imdb": null,
+"en": null
+},
+"fw-EDI20261951": {
+"v": 4,
+"checked": "2027-01-02",
+"tmdbChecked": "2026-12-17",
+"tv": 3,
+"tmdb": 1873102,
+"lang": "lt",
+"imdb": null,
+"en": null
+},
+"fw-EDI20261959": {
+"imdb": "tt41802342",
+"imdbAll": [
+"tt41802342"
+],
+"lb": null,
+"rt": "m/a_good_little_soldier",
+"mc": "movie/a-good-little-soldier",
+"en": "A Good Little Soldier",
+"v": 4,
+"checked": "2026-12-18",
+"tmdbChecked": "2026-12-18",
+"tv": 3,
+"tmdb": 1430815,
+"lang": "fr"
+},
+"fw-EDI20261962": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-29"
+},
+"fw-EDI20261982": {
+"v": 4,
+"checked": "2026-12-30",
+"tmdbChecked": "2026-12-30",
+"tv": 4,
+"tmdb": 1684408,
+"lang": "en",
+"imdb": "tt42204071",
+"en": "We, the Hated",
+"enFrom": "tmdb"
 },
 "fw-FID20210220": {
 "imdb": "tt13322726",
@@ -4481,105 +5801,59 @@
 "lang": "ru",
 "enFrom": "tmdb"
 },
-"fw-FOP20220172": {
-"imdb": "tt16445248",
-"imdbAll": [
-"tt16445248"
-],
-"lb": "oink-2022",
-"rt": "m/oink",
-"mc": null,
-"en": "Oink",
+"fw-KUL20260943": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 2,
-"tmdb": 916423,
-"lang": "nl",
-"enFrom": "tmdb"
+"checked": "2027-01-01"
 },
-"fw-KUL20182847": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-KUL20260944": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-20"
+"checked": "2027-01-01"
 },
-"fw-KUL20260528": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-KUL20260945": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-20"
+"checked": "2027-01-01"
 },
-"fw-KUL20260648": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-KUL20260946": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-23"
+"checked": "2027-01-01"
 },
-"fw-KUL20260879": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"fw-KUL20260947": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
+},
+"fw-KUL20260948": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2027-01-01"
 },
 "fw-LIV20200059": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-MER20240096": {
-"imdb": "tt37496603",
-"imdbAll": [
-"tt37496603"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Butterfly",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1261032
+"checked": "2027-01-01"
 },
 "fw-MMF20210051": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "fw-MMF20210053": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-MMF20220064": {
-"v": 4,
-"checked": "2026-11-07",
-"tmdbChecked": "2026-11-07",
-"tv": 2,
-"tmdb": 1063963,
-"lang": "no",
-"imdb": "tt15164340",
-"en": null
-},
-"fw-NFD20230388": {
-"imdb": "tt0075128",
-"imdbAll": [
-"tt0075128"
-],
-"lb": "journey-to-the-christmas-star-1976",
-"rt": null,
-"mc": null,
-"en": "Journey to the Christmas Star",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 60767,
-"enFrom": "tmdb"
+"checked": "2027-01-01"
 },
 "fw-NFD20240410": {
 "tmdbChecked": "2026-10-25",
@@ -4592,60 +5866,48 @@
 "en": "No Paradise If You Are Killed by a Woman",
 "enFrom": "tmdb"
 },
-"fw-NOR20230617": {
-"imdb": "tt35727399",
-"imdbAll": [
-"tt35727399"
-],
-"lb": "a-mouse-hunt-for-christmas",
-"rt": "m/a_mouse_hunt_for_christmas",
-"mc": null,
-"en": "A Mouse Hunt for Christmas",
+"fw-NFD20240431": {
 "v": 4,
-"checked": "2026-11-12",
-"tmdbChecked": "2026-11-12",
-"tv": 2,
-"tmdb": 1427833,
+"checked": "2026-12-08",
+"tmdbChecked": "2026-12-08",
+"tv": 3,
+"tmdb": 1565742,
 "lang": "no",
-"enFrom": "tmdb"
+"imdb": "tt38792356",
+"en": null
 },
 "fw-NOR20230680": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-NOR20230682": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
-"tmdb": 1653383,
-"lang": "no",
-"imdb": "tt36726913",
-"en": "The Murder of Benjamin",
-"enFrom": "tmdb",
-"v": 4
+"checked": "2027-01-01"
 },
 "fw-NOR20240691": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1578318,
 "lang": "no",
 "imdb": "tt41475646",
-"en": "Santa's Workshop",
-"enFrom": "tmdb",
-"v": 4
+"en": "Santa’s Workshop",
+"v": 4,
+"imdbAll": [
+"tt41475646"
+],
+"lb": "santas-workshop-2026",
+"rt": null,
+"mc": null
 },
 "fw-NOR20240710": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1455011,
 "imdb": "tt37187878",
 "en": "The Brothers Gruff go on a Holiday",
 "enFrom": "tmdb",
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-10-04",
+"lang": "no"
 },
 "fw-NOR20240712": {
 "tmdbChecked": "2026-10-25",
@@ -4658,13 +5920,14 @@
 "en": null
 },
 "fw-NOR20240724": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1570733,
 "imdb": "tt37183529",
 "en": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "no"
 },
 "fw-NOR20240726": {
 "tmdbChecked": "2026-11-02",
@@ -4678,76 +5941,10 @@
 "enFrom": "tmdb"
 },
 "fw-NOR20240728": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
-},
-"fw-OKI20171302": {
-"imdb": "tt0099785",
-"imdbAll": [
-"tt0099785"
-],
-"lb": "home-alone",
-"rt": "m/home_alone",
-"mc": "movie/home-alone",
-"en": "Home Alone",
-"v": 4,
-"checked": "2026-11-04",
-"tmdbChecked": "2026-11-04",
-"tv": 2,
-"tmdb": 771,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-SBX20040038": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 615,
-"imdb": "tt0335345",
-"en": "The Passion of the Christ",
-"imdbAll": [
-"tt0335345"
-],
-"lb": "the-passion-of-the-christ",
-"rt": "m/passion_of_the_christ",
-"mc": "movie/the-passion-of-the-christ",
-"v": 4,
-"checked": "2026-10-05"
-},
-"fw-SFN20131352": {
-"imdb": "tt1631867",
-"imdbAll": [
-"tt1631867"
-],
-"lb": "edge-of-tomorrow",
-"rt": "m/live_die_repeat_edge_of_tomorrow",
-"mc": "movie/edge-of-tomorrow",
-"en": "Edge of Tomorrow",
-"v": 4,
-"checked": "2026-11-10",
-"tmdbChecked": "2026-11-10",
-"tv": 2,
-"tmdb": 137113,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-SFN20191100": {
-"imdb": "tt1160419",
-"imdbAll": [
-"tt1160419"
-],
-"lb": "dune-2021",
-"rt": "m/dune_2021",
-"mc": "movie/dune-part-one",
-"en": "Dune",
-"v": 4,
-"checked": "2026-10-05",
-"tmdbChecked": "2026-10-05",
-"tv": 2,
-"tmdb": 438631,
-"lang": "en",
-"enFrom": "tmdb"
+"checked": "2027-01-01"
 },
 "fw-SFN20201260": {
 "imdb": "tt4540534",
@@ -4765,26 +5962,9 @@
 "tmdb": 1798442,
 "lang": "en"
 },
-"fw-SFN20211456": {
-"imdb": "tt15239678",
-"imdbAll": [
-"tt15239678"
-],
-"lb": "dune-part-two",
-"rt": "m/dune_part_two",
-"mc": "movie/dune-part-two",
-"en": "Dune: Part Two",
-"v": 4,
-"checked": "2026-10-05",
-"tmdbChecked": "2026-10-05",
-"tv": 2,
-"tmdb": 693134,
-"lang": "en",
-"enFrom": "tmdb"
-},
 "fw-SFN20221545": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 911916,
 "imdb": "tt16360004",
 "en": "Spider-Man: Beyond the Spider-Verse",
@@ -4795,63 +5975,7 @@
 "rt": "m/spider_man_beyond_the_spider_verse",
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
-},
-"fw-SFN20231642": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1173147,
-"imdb": "tt29010529",
-"en": "Brightly Shining",
-"enFrom": "tmdb",
-"v": 4,
-"checked": "2026-10-03"
-},
-"fw-SFN20241749": {
-"imdb": "tt32375006",
-"imdbAll": [
-"tt32375006"
-],
-"lb": null,
-"rt": null,
-"mc": null,
-"en": "Nation's Gambit",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1052577
-},
-"fw-SFN20241760": {
-"imdb": "tt32810662",
-"imdbAll": [
-"tt32810662"
-],
-"lb": "lilla-spoket-laban-spokar-igen",
-"rt": null,
-"mc": null,
-"en": null,
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1360718,
-"lang": "sv"
-},
-"fw-SMN20051022": {
-"imdb": "tt0407887",
-"imdbAll": [
-"tt0407887"
-],
-"lb": "the-departed",
-"rt": "m/departed",
-"mc": "movie/the-departed",
-"en": "The Departed",
-"v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
-"tmdb": 1422,
+"checked": "2026-10-05",
 "lang": "en",
 "enFrom": "tmdb"
 },
@@ -4872,146 +5996,67 @@
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-UAV20180266": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 5961,
-"imdb": "tt0083922",
-"en": "Fanny and Alexander",
+"fw-UIP20120756": {
+"imdb": "tt2194499",
 "imdbAll": [
-"tt0083922"
+"tt2194499"
 ],
-"lb": "fanny-and-alexander",
-"rt": "m/fanny_and_alexander",
-"mc": "movie/fanny-and-alexander",
+"lb": "about-time",
+"rt": "m/about_time",
+"mc": "movie/about-time",
+"en": "About Time",
 "v": 4,
-"checked": "2026-10-03"
-},
-"fw-UAV20190694": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-21",
+"tmdbChecked": "2026-12-21",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-20"
+"tmdb": 122906,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 122906,
+"year": "2013",
+"directors": [
+"Richard Curtis"
+]
+}
 },
-"fw-UAV20191573": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-23"
-},
-"fw-UAV20191951": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-18"
-},
-"fw-UAV20192209": {
-"imdb": "tt0104431",
+"fw-UIP20191108": {
+"imdb": "tt7984734",
 "imdbAll": [
-"tt0104431"
+"tt7984734"
 ],
-"lb": "home-alone-2-lost-in-new-york",
-"rt": "m/home_alone_2_lost_in_new_york",
-"mc": "movie/home-alone-2-lost-in-new-york",
-"en": "Home Alone 2: Lost in New York",
+"lb": "the-lighthouse-2019",
+"rt": "m/the_lighthouse_2019",
+"mc": "movie/the-lighthouse-2019",
+"en": "The Lighthouse",
 "v": 4,
-"checked": "2026-11-04",
-"tmdbChecked": "2026-11-04",
-"tv": 2,
-"tmdb": 772,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 503919,
 "lang": "en",
 "enFrom": "tmdb"
 },
-"fw-UAV20225811": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 345,
-"imdb": "tt0120663",
-"en": "Eyes Wide Shut",
+"fw-UIP20211269": {
+"imdb": "tt11138512",
 "imdbAll": [
-"tt0120663"
+"tt11138512"
 ],
-"lb": "eyes-wide-shut",
-"rt": "m/eyes_wide_shut",
-"mc": "movie/eyes-wide-shut",
+"lb": "the-northman",
+"rt": "m/the_northman",
+"mc": "movie/the-northman",
+"en": "The Northman",
 "v": 4,
-"checked": "2026-10-03"
-},
-"fw-UAV20237568": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-22"
-},
-"fw-UAV20247821": {
-"imdb": "tt30953759",
-"imdbAll": [
-"tt30953759"
-],
-"lb": "no-other-land",
-"rt": "m/no_other_land",
-"mc": "movie/no-other-land",
-"en": "No Other Land",
-"v": 4,
-"checked": "2026-11-16",
-"tmdbChecked": "2026-11-16",
-"tv": 2,
-"tmdb": 1232493,
-"lang": "ar"
-},
-"fw-UAV20248442": {
-"imdb": "tt4772188",
-"imdbAll": [
-"tt4772188"
-],
-"lb": "flow-2024",
-"rt": "m/flow_2024",
-"mc": "movie/flow",
-"en": "Flow",
-"v": 4,
-"checked": "2026-11-18",
-"tmdbChecked": "2026-11-18",
-"tv": 3,
-"tmdb": 823219,
-"lang": "lv"
-},
-"fw-UIP20030473": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"fw-UIP20060085": {
-"imdb": "tt0457939",
-"imdbAll": [
-"tt0457939"
-],
-"lb": "the-holiday",
-"rt": "m/the_holiday",
-"mc": "movie/the-holiday",
-"en": "The Holiday",
-"v": 4,
-"checked": "2026-10-21",
-"tmdbChecked": "2026-10-21",
-"tv": 2,
-"tmdb": 1581,
+"tmdb": 639933,
 "lang": "en",
 "enFrom": "tmdb"
 },
 "fw-UIP20221468": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 421892,
 "imdb": "tt6113186",
 "en": "Shrek 5",
@@ -5022,26 +6067,41 @@
 "rt": "m/shrek_5",
 "mc": "movie/shrek-5",
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
-"fw-UIP20241718": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1078446,
-"imdb": "tt32432428",
-"en": "Violent Night 2",
-"imdbAll": [
-"tt32432428"
-],
-"lb": "violent-night-2",
-"rt": "m/violent_night_2",
-"mc": null,
+"fw-UIP20241647": {
 "v": 4,
-"checked": "2026-10-04"
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 426063,
+"lang": "en",
+"imdb": "tt5040012",
+"en": "Nosferatu",
+"enFrom": "tmdb"
+},
+"fw-UIP20241680": {
+"imdb": "tt33764258",
+"imdbAll": [
+"tt33764258"
+],
+"lb": "the-odyssey-2026",
+"rt": "m/the_odyssey_2026",
+"mc": "movie/the-odyssey-2026",
+"en": "The Odyssey",
+"v": 4,
+"checked": "2026-12-16",
+"tmdbChecked": "2026-12-16",
+"tv": 3,
+"tmdb": 1368337,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "fw-UIP20241768": {
-"tmdbChecked": "2026-10-01",
-"tv": 2,
+"tmdbChecked": "2026-12-31",
+"tv": 4,
 "tmdb": 1458319,
 "imdb": "tt36416299",
 "en": "How to Train Your Dragon 2",
@@ -5052,34 +6112,88 @@
 "rt": null,
 "mc": null,
 "v": 4,
-"checked": "2026-10-05"
+"checked": "2026-10-05",
+"lang": "en",
+"enFrom": "tmdb"
 },
-"fw-WAB20240262": {
-"imdb": "tt34890576",
+"fw-WAB20240223": {
+"imdb": "tt2321555",
 "imdbAll": [
-"tt34890576"
+"tt2321555"
 ],
-"lb": "clayface",
-"rt": "m/clayface",
-"mc": null,
-"en": "Clayface",
+"lb": "the-cat-in-the-hat-2026",
+"rt": "m/the_cat_in_the_hat",
+"mc": "movie/the-cat-in-the-hat-2026",
+"en": "The Cat in the Hat",
 "v": 4,
-"checked": "2026-10-12",
-"tmdbChecked": "2026-10-12",
-"tv": 2,
-"tmdb": 1400940,
+"checked": "2026-11-24",
+"tmdbChecked": "2026-11-24",
+"tv": 3,
+"tmdb": 1117898,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-WAB20240277": {
+"imdb": "tt32561550",
+"imdbAll": [
+"tt32561550"
+],
+"lb": "godzilla-x-kong-supernova",
+"rt": null,
+"mc": "movie/godzilla-x-kong-supernova",
+"en": "Godzilla x Kong: Supernova",
+"v": 4,
+"checked": "2026-12-09",
+"tmdbChecked": "2026-12-09",
+"tv": 3,
+"tmdb": 1288438,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-WAB20240298": {
+"imdb": "tt34900169",
+"imdbAll": [
+"tt34900169"
+],
+"lb": "panic-carefully",
+"rt": null,
+"mc": null,
+"en": "Panic Carefully",
+"v": 4,
+"checked": "2026-12-07",
+"tmdbChecked": "2026-12-07",
+"tv": 3,
+"tmdb": 1397972,
+"lang": "en",
+"enFrom": "tmdb"
+},
+"fw-WAB20240310": {
+"imdb": "tt32328070",
+"imdbAll": [
+"tt32328070",
+"tt32328541"
+],
+"lb": "lord-of-the-rings-the-hunt-for-gollum",
+"rt": null,
+"mc": "movie/the-lord-of-the-rings-the-hunt-for-gollum",
+"en": "The Lord of the Rings: The Hunt for Gollum",
+"v": 4,
+"checked": "2026-12-15",
+"tmdbChecked": "2026-12-15",
+"tv": 3,
+"tmdb": 1090869,
 "lang": "en",
 "enFrom": "tmdb"
 },
 "fw-YME20240132": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"tmdbChecked": "2026-12-29",
+"tv": 4,
 "v": 4,
-"checked": "2026-11-22"
+"checked": "2027-01-01"
 },
 "https-moviescout-ca-movies-10002913": {
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "tmdb": 1003596,
 "imdb": "tt21357150",
 "en": "Avengers: Doomsday",
@@ -5088,7 +6202,7 @@
 "tt21357150"
 ],
 "v": 4,
-"checked": "2026-11-22",
+"checked": "2027-01-01",
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003032": {
@@ -5098,57 +6212,9 @@
 "tt38773219"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003070": {
-"imdb": "tt34890576",
-"tmdb": 1400940,
-"imdbAll": [
-"tt34890576"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003072": {
-"imdb": "tt28535715",
-"tmdb": 1255833,
-"imdbAll": [
-"tt28535715"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003073": {
-"imdb": "tt29611136",
-"tmdb": 1195803,
-"imdbAll": [
-"tt29611136"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003074": {
-"imdb": "tt14371256",
-"tmdb": 858035,
-"imdbAll": [
-"tt14371256"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003196": {
@@ -5158,21 +6224,9 @@
 "tt2321555"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003197": {
-"imdb": "tt34384661",
-"tmdb": 1381071,
-"imdbAll": [
-"tt34384661"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003199": {
@@ -5182,9 +6236,9 @@
 "tt34966140"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003200": {
@@ -5194,45 +6248,9 @@
 "tt32558705"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003201": {
-"imdb": "tt35866986",
-"tmdb": 1437511,
-"imdbAll": [
-"tt35866986"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003202": {
-"imdb": "tt15799564",
-"tmdb": 891621,
-"imdbAll": [
-"tt15799564"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003203": {
-"imdb": "tt38686316",
-"tmdb": 1562642,
-"imdbAll": [
-"tt38686316"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003204": {
@@ -5242,45 +6260,48 @@
 "tt11995650"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"https-moviescout-ca-movies-10003230": {
-"imdb": "tt13609648",
-"tmdb": 1503762,
+"https-moviescout-ca-movies-10003238": {
+"imdb": "tt36415529",
+"tmdb": 1452168,
 "imdbAll": [
-"tt13609648"
+"tt36415529"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"https-moviescout-ca-movies-10003231": {
-"imdb": "tt2056785",
-"tmdb": 791523,
+"https-moviescout-ca-movies-10003241": {
+"imdb": "tt34385689",
+"tmdb": 1381273,
 "imdbAll": [
-"tt2056785"
+"tt34385689"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003243": {
-"imdb": "tt45368240",
+"v": 4,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "tmdb": 1765072,
+"lang": "en",
+"imdb": "tt45368240",
+"en": "You Can See Everything",
+"enFrom": "tmdb",
 "imdbAll": [
 "tt45368240"
 ],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003250": {
@@ -5290,31 +6311,21 @@
 "tt35514120"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"https-moviescout-ca-movies-10003332": {
-"imdb": "tt36408401",
-"tmdb": 1457866,
+"https-moviescout-ca-movies-10003251": {
+"imdb": "tt34718200",
+"tmdb": 1391239,
 "imdbAll": [
-"tt36408401"
+"tt34718200"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003336": {
-"imdb": null,
-"tmdb": 1748404,
-"imdbAll": [],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003354": {
@@ -5324,9 +6335,9 @@
 "tt26735127"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003355": {
@@ -5336,21 +6347,9 @@
 "tt30093348"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003357": {
-"imdb": "tt32432428",
-"tmdb": 1078446,
-"imdbAll": [
-"tt32432428"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003364": {
@@ -5360,9 +6359,9 @@
 "tt35606013"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003365": {
@@ -5372,16 +6371,10 @@
 "tt6779038"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
-},
-"https-moviescout-ca-movies-10003375": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-21"
 },
 "https-moviescout-ca-movies-10003388": {
 "imdb": "tt5500064",
@@ -5390,9 +6383,9 @@
 "tt5500064"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003389": {
@@ -5402,9 +6395,9 @@
 "tt36593129"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003390": {
@@ -5414,9 +6407,9 @@
 "tt34512981"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003411": {
@@ -5426,9 +6419,9 @@
 "tt32557122"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
 "https-moviescout-ca-movies-10003453": {
@@ -5438,90 +6431,21 @@
 "tt38077943"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"https-moviescout-ca-movies-10003471": {
-"imdb": null,
-"tmdb": 1710024,
-"imdbAll": [],
+"https-moviescout-ca-movies-10003593": {
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
+"checked": "2026-12-01",
+"tmdbChecked": "2026-12-01",
 "tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003472": {
-"imdb": null,
-"tmdb": 1770183,
-"imdbAll": [],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003543": {
-"imdb": "tt17055444",
-"tmdb": 1461490,
-"imdbAll": [
-"tt17055444"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003557": {
-"imdb": "tt1324999",
-"tmdb": 50619,
-"imdbAll": [
-"tt1324999"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003558": {
-"imdb": "tt1673434",
-"tmdb": 50620,
-"imdbAll": [
-"tt1673434"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003610": {
-"imdb": "tt46666063",
-"tmdb": 1778515,
-"imdbAll": [
-"tt46666063"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-10003623": {
-"imdb": "tt41902195",
-"tmdb": 1828101,
-"imdbAll": [
-"tt41902195"
-],
-"v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
-"source": "moviescout"
+"tmdb": 1287520,
+"lang": "en",
+"imdb": "tt9219630",
+"en": "November 1963",
+"enFrom": "tmdb"
 },
 "https-moviescout-ca-movies-359230": {
 "imdb": "tt31378509",
@@ -5530,78 +6454,101 @@
 "tt31378509"
 ],
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
-"tv": 3,
+"checked": "2027-01-01",
+"tmdbChecked": "2027-01-01",
+"tv": 4,
 "source": "moviescout"
 },
-"https-moviescout-ca-movies-39816": {
-"imdb": "tt0319343",
-"tmdb": 10719,
-"imdbAll": [
-"tt0319343"
-],
+"mk-2001-una-odisea-del-espacio": {
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"source": "moviescout"
-},
-"https-moviescout-ca-movies-403590": {
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
-"tv": 3
-},
-"https-moviescout-ca-movies-5748": {
-"imdb": "tt0062622",
 "tmdb": 62,
+"lang": "en",
+"imdb": "tt0062622",
+"en": "2001: A Space Odyssey",
+"enFrom": "tmdb"
+},
+"mk-angry-birds-3-la-pelicula1": {
+"imdb": "tt32557122",
 "imdbAll": [
-"tt0062622"
+"tt32557122"
 ],
+"lb": "the-angry-birds-movie-3",
+"rt": "m/the_angry_birds_movie_3",
+"mc": null,
+"en": "The Angry Birds Movie 3",
 "v": 4,
-"checked": "2026-11-22",
-"tmdbChecked": "2026-11-22",
+"checked": "2026-12-28",
+"tmdbChecked": "2026-12-28",
 "tv": 3,
-"source": "moviescout"
-},
-"mk-blade-runner": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 78,
+"tmdb": 1300926,
 "lang": "en",
-"imdb": "tt0083658",
-"en": "Blade Runner",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1300926,
+"year": "2026",
+"directors": [
+"John Rice"
+]
+}
+},
+"mk-ano-cero-el-nacimiento-de-cristo": {
+"imdb": "tt34491649",
+"imdbAll": [
+"tt34491649"
+],
+"lb": "zero-ad",
+"rt": "m/zero_ad",
+"mc": null,
+"en": "Zero A.D.: The Birth of Christ",
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1408207,
+"lang": "en",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1408207,
+"year": "2026",
+"directors": [
+"Alejandro Monteverde"
+]
+}
+},
+"mk-call-me-by-your-name": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 398818,
+"lang": "en",
+"imdb": "tt5726616",
+"en": "Call Me by Your Name",
 "enFrom": "tmdb"
 },
-"mk-bts-world-tour-arirang-in-jakarta": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"mk-cleo-de-5-a-7": {
 "v": 4,
-"checked": "2026-11-20"
-},
-"mk-campamento-miasma": {
-"v": 4,
-"checked": "2026-11-17",
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"tmdb": 1240889,
-"lang": "en",
-"imdb": "tt35298123",
-"en": "Teenage Sex and Death at Camp Miasma",
+"tmdb": 499,
+"lang": "fr",
+"imdb": "tt0055852",
+"en": "Cléo from 5 to 7",
 "enFrom": "tmdb"
 },
-"mk-delitos-y-faltas": {
-"tmdbChecked": "2026-11-17",
-"tv": 3,
+"mk-doce-hombres-sin-piedad": {
 "v": 4,
-"checked": "2026-11-13",
-"tmdb": 11562,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 389,
 "lang": "en",
-"imdb": "tt0097123",
-"en": "Crimes and Misdemeanors",
+"imdb": "tt0050083",
+"en": "12 Angry Men",
 "enFrom": "tmdb"
 },
 "mk-dune-parte-3": {
@@ -5613,102 +6560,217 @@
 "lang": "en",
 "imdb": "tt31378509",
 "en": "Dune: Part Three",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1170608,
+"year": "2026",
+"directors": [
+"Denis Villeneuve"
+]
+}
 },
-"mk-el-apartamento-cine": {
-"tmdbChecked": "2026-11-17",
+"mk-el-senor-de-los-anillos-la-comunidad-del-anillo107": {
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"v": 4,
+"checked": "2026-12-31"
+},
+"mk-el-viaje-de-chihiro": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 284,
-"lang": "en",
-"imdb": "tt0053604",
-"en": "The Apartment",
+"tmdb": 129,
+"lang": "ja",
+"imdb": "tt0245429",
+"en": "Spirited Away",
 "enFrom": "tmdb"
 },
-"mk-el-bazar-de-las-sorpresas": {
-"tmdbChecked": "2026-11-17",
+"mk-gilda": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 20334,
+"tmdb": 3767,
 "lang": "en",
-"imdb": "tt0033045",
-"en": "The Shop Around the Corner",
+"imdb": "tt0038559",
+"en": "Gilda",
 "enFrom": "tmdb"
 },
-"mk-el-buscavidas": {
-"tmdbChecked": "2026-11-17",
+"mk-harakiri": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 990,
-"lang": "en",
-"imdb": "tt0054997",
-"en": "The Hustler",
-"enFrom": "tmdb"
+"tmdb": 14537,
+"lang": "ja",
+"imdb": "tt0056058",
+"en": null
 },
-"mk-el-gato-con-sombrero3": {
-"imdb": "tt2321555",
-"imdbAll": [
-"tt2321555"
-],
-"lb": "the-cat-in-the-hat-2026",
-"rt": "m/the_cat_in_the_hat",
-"mc": null,
-"en": "The Cat in the Hat",
+"mk-ink-el-escandalo-es-noticia": {
 "v": 4,
-"checked": "2026-10-23",
-"tmdbChecked": "2026-10-23",
-"tv": 2,
-"tmdb": 1117898,
+"checked": "2026-12-29",
+"tmdbChecked": "2026-12-29",
+"tv": 4,
+"tmdb": 1532610,
 "lang": "en",
-"enFrom": "tmdb"
+"imdb": "tt37967547",
+"en": "INK",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1532610,
+"year": "2026",
+"directors": [
+"Danny Boyle"
+]
+}
 },
-"mk-fargo": {
-"tmdbChecked": "2026-11-17",
+"mk-jumanji-mundo-abierto": {
+"v": 4,
+"checked": "2026-12-17",
+"tmdbChecked": "2026-12-17",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 275,
+"tmdb": 1260649,
 "lang": "en",
-"imdb": "tt0116282",
-"en": "Fargo",
-"enFrom": "tmdb"
+"imdb": "tt26735127",
+"en": "Jumanji: Open World",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1260649,
+"year": "2026",
+"directors": [
+"Jake Kasdan"
+]
+}
 },
-"mk-gremlins": {
-"tmdbChecked": "2026-11-17",
+"mk-la-aventura": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
-"v": 4,
-"checked": "2026-11-13",
-"tmdb": 927,
-"lang": "en",
-"imdb": "tt0087363",
-"en": "Gremlins",
-"enFrom": "tmdb"
+"tmdb": 5165,
+"lang": "it",
+"imdb": "tt0053619",
+"en": null
 },
-"mk-los-juegos-del-hambre-amanecer-en-la-cosecha": {
-"imdb": "tt32558705",
-"imdbAll": [
-"tt32558705"
-],
-"lb": "the-hunger-games-sunrise-on-the-reaping",
-"rt": "m/the_hunger_games_sunrise_on_the_reaping",
-"mc": "movie/the-hunger-games-sunrise-on-the-reaping",
-"en": "The Hunger Games: Sunrise on the Reaping",
+"mk-luces-de-la-ciudad": {
 "v": 4,
-"checked": "2026-11-13",
-"tmdbChecked": "2026-11-13",
-"tv": 2,
-"tmdb": 1300968,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"mk-scrooge-y-los-fantasmas-de-la-navidad": {
-"tmdbChecked": "2026-11-17",
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
 "tv": 3,
+"tmdb": 901,
+"lang": "en",
+"imdb": "tt0021749",
+"en": "City Lights",
+"enFrom": "tmdb"
+},
+"mk-misterioso-asesinato-en-manhattan": {
 "v": 4,
-"checked": "2026-11-16"
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 10440,
+"lang": "en",
+"imdb": "tt0107507",
+"en": "Manhattan Murder Mystery",
+"enFrom": "tmdb"
+},
+"mk-ninotchka": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1859,
+"lang": "en",
+"imdb": "tt0031725",
+"en": "Ninotchka",
+"enFrom": "tmdb"
+},
+"mk-persona": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 797,
+"lang": "sv",
+"imdb": "tt0060827",
+"en": null
+},
+"mk-por-un-punado-de-dolares": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 391,
+"lang": "it",
+"imdb": "tt0058461",
+"en": "A Fistful of Dollars",
+"enFrom": "tmdb"
+},
+"mk-retrato-de-una-mujer-en-llamas": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 531428,
+"lang": "fr",
+"imdb": "tt8613070",
+"en": "Portrait of a Lady on Fire",
+"enFrom": "tmdb"
+},
+"mk-rocky": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1366,
+"lang": "en",
+"imdb": "tt0075148",
+"en": "Rocky",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1366,
+"year": "1976",
+"directors": [
+"John G. Avildsen"
+]
+}
+},
+"mk-taxi-driver": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 103,
+"lang": "en",
+"imdb": "tt0075314",
+"en": "Taxi Driver",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 103,
+"year": "1976",
+"directors": [
+"Martin Scorsese"
+]
+}
+},
+"mk-testigo-de-cargo": {
+"v": 4,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 37257,
+"lang": "en",
+"imdb": "tt0051201",
+"en": "Witness for the Prosecution",
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 37257,
+"year": "1957",
+"directors": [
+"Billy Wilder"
+]
+}
 },
 "mk-vengadores-doomsday4": {
 "tmdbChecked": "2026-11-17",
@@ -5719,139 +6781,49 @@
 "lang": "en",
 "imdb": "tt21357150",
 "en": "Avengers: Doomsday",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 1003596,
+"year": "2026",
+"directors": [
+"Joe Russo",
+"Anthony Russo"
+]
+}
 },
-"mk-wild-horse-nine": {
-"imdb": "tt15799564",
-"imdbAll": [
-"tt15799564"
-],
-"lb": "wild-horse-nine",
-"rt": "m/wild_horse_nine",
-"mc": "movie/wild-horse-nine",
-"en": "Wild Horse Nine",
+"mk-west-side-story1": {
 "v": 4,
-"checked": "2026-11-11",
-"tmdbChecked": "2026-11-11",
-"tv": 2,
-"tmdb": 891621,
+"checked": "2026-12-23",
+"tmdbChecked": "2026-12-23",
+"tv": 3,
+"tmdb": 1725,
 "lang": "en",
+"imdb": "tt0055614",
+"en": "West Side Story",
 "enFrom": "tmdb"
 },
-"sr-brunsj-filmklassiker-10-holiday-inn-1942": {
-"imdb": "tt0034862",
+"rv-die-hard-1988": {
+"imdb": "tt0095016",
 "imdbAll": [
-"tt0034862"
+"tt0095016"
 ],
-"lb": "holiday-inn",
-"rt": "m/holiday_inn",
-"mc": "movie/holiday-inn",
-"en": "Holiday Inn",
+"lb": "die-hard",
+"rt": "m/die_hard",
+"mc": "movie/die-hard",
+"en": "Die Hard",
 "v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 13485,
+"checked": "2026-12-31",
+"tmdbChecked": "2026-12-31",
+"tv": 4,
+"tmdb": 562,
 "lang": "en",
-"enFrom": "tmdb"
-},
-"sr-brunsj-filmklassiker-10-it-s-a-wonderful-life-1946": {
-"imdb": "tt0038650",
-"imdbAll": [
-"tt0038650"
-],
-"lb": "its-a-wonderful-life",
-"rt": "m/its_a_wonderful_life",
-"mc": "movie/its-a-wonderful-life",
-"en": "It's a Wonderful Life",
-"v": 4,
-"checked": "2026-10-01",
-"tmdbChecked": "2026-10-01",
-"tv": 2,
-"tmdb": 1585,
-"enFrom": "tmdb"
-},
-"sr-brunsj-filmklassiker-10-love-actually-2003": {
-"imdb": "tt0314331",
-"imdbAll": [
-"tt0314331"
-],
-"lb": "love-actually",
-"rt": "m/love_actually",
-"mc": "movie/love-actually",
-"en": "Love Actually",
-"v": 4,
-"checked": "2026-10-02",
-"tmdbChecked": "2026-10-02",
-"tv": 2,
-"tmdb": 508,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"sr-brunsj-filmklassiker-10-white-christmas-1954": {
-"imdb": "tt0047673",
-"imdbAll": [
-"tt0047673"
-],
-"lb": "white-christmas",
-"rt": "m/1023543-white_christmas",
-"mc": "movie/white-christmas",
-"en": "White Christmas",
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 13368,
-"lang": "en",
-"enFrom": "tmdb"
-},
-"sr-izakaya-ghibli-nights-my-neighbor-totoro-1988": {
-"imdb": "tt0096283",
-"imdbAll": [
-"tt0096283"
-],
-"lb": "my-neighbor-totoro",
-"rt": "m/my_neighbor_totoro",
-"mc": "movie/my-neighbor-totoro",
-"en": "My Neighbor Totoro",
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 8392,
-"lang": "ja"
-},
-"sr-tea-treats-tales-billy-elliot-the-musical-2014": {
-"imdb": "tt4085696",
-"imdbAll": [
-"tt4085696"
-],
-"lb": "billy-elliot-the-musical-live",
-"rt": "m/billy_elliot_the_musical_live",
-"mc": null,
-"en": "Billy Elliot the Musical Live",
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 298931,
-"lang": "en"
-},
-"sr-tea-treats-tales-bridget-jones-s-diary-2001": {
-"imdb": "tt0243155",
-"imdbAll": [
-"tt0243155"
-],
-"lb": "bridget-joness-diary",
-"rt": "m/bridget_jones_diary",
-"mc": "movie/bridget-joness-diary",
-"en": "Bridget Jones's Diary",
-"v": 4,
-"checked": "2026-10-06",
-"tmdbChecked": "2026-10-06",
-"tv": 2,
-"tmdb": 634,
-"lang": "en",
-"enFrom": "tmdb"
+"enFrom": "tmdb",
+"theirs": {
+"tmdb": 562,
+"year": "1988",
+"directors": [
+"John McTiernan"
+]
+}
 }
 }

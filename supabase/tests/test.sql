@@ -141,6 +141,42 @@ do $$ begin
   assert public.prune_showings('2020-03-01') = 0, 'nothing left to prune';
 end $$;
 
+-- ---------------------------------------------------------------- going: shown to friends, or only to the party
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-00000000000b', 'b@example.com');
+insert into public.friendships (a, b) values ('00000000-0000-0000-0000-00000000000a', '00000000-0000-0000-0000-00000000000b');
+select set_config('test.uid', '00000000-0000-0000-0000-00000000000a', false);
+set role authenticated;
+select public.save_plan('fw-klara|2099-01-01T19:00|Cinematheque', null, null, false);   -- just this showing
+reset role;
+select set_config('test.uid', '00000000-0000-0000-0000-00000000000b', false);
+set role authenticated;
+do $$ begin
+  assert (select count(*) from public.friends_plans('2000-01-01') where showing_id like 'fw-klara%') = 0, 'a plan not shown to friends is not in their list';
+end $$;
+reset role;
+select set_config('test.uid', '00000000-0000-0000-0000-00000000000a', false);
+set role authenticated;
+select public.save_plan('fw-klara|2099-01-01T19:00|Cinematheque', '4|7', null);   -- a client that doesn't send p_tell: left as it is
+do $$ begin
+  assert not (select tell_friends from public.plans where showing_id = 'fw-klara|2099-01-01T19:00|Cinematheque'), 'no p_tell keeps it';
+end $$;
+select public.save_plan('fw-klara|2099-01-01T19:00|Cinematheque', '4|7', null, true);   -- shown to friends
+reset role;
+select set_config('test.uid', '00000000-0000-0000-0000-00000000000b', false);
+set role authenticated;
+do $$ begin
+  assert (select count(*) from public.friends_plans('2000-01-01') where showing_id like 'fw-klara%') = 1, 'now friends see it';
+end $$;
+-- A friend going too joins the same party, so they see the plan through their own link either way.
+select public.save_plan('fw-klara|2099-01-01T19:00|Cinematheque', null, null, false);
+do $$ begin
+  assert (select count(*) from public.plan_by_invite((select invite_token from public.plans where showing_id = 'fw-klara|2099-01-01T19:00|Cinematheque'
+    and user_id = '00000000-0000-0000-0000-00000000000b'))) = 2, 'one party: both see each other';
+end $$;
+reset role;
+delete from public.plans where showing_id = 'fw-klara|2099-01-01T19:00|Cinematheque';
+select set_config('test.uid', '00000000-0000-0000-0000-00000000000a', false);
+
 -- ---------------------------------------------------------------- watchlists keep stable ids (existing behaviour)
 update public.profiles set watchlist = array['fw-EDI1', 'cm-klara', 'fw-klara', 'unknown-id']
   where id = '00000000-0000-0000-0000-00000000000a';
@@ -196,5 +232,32 @@ do $$ begin
 end $$;
 -- Saving a watchlist still works without them.
 update public.profiles set watchlist = array['fw-klara'] where id = '00000000-0000-0000-0000-00000000000a';
+
+-- ---------------------------------------------------------------- the extension's ratings
+insert into public.lb_keys values (encode(sha256(convert_to('the-key', 'UTF8')), 'hex'));
+set role anon;
+do $$ begin
+  begin
+    perform public.save_lb_rating('wrong', 'a-film', 7, 'tt7', 4);
+    assert false, 'a wrong key must not save';
+  exception when insufficient_privilege then null;
+  end;
+  perform public.save_lb_rating('the-key', 'a-film', 7, 'tt7', 3.82);
+  perform public.save_lb_rating('the-key', 'a-film', 7, 'tt7', null);
+  assert (select rating from public.lb_ratings_for('{7}', '{}')) = 3.82, 'found by TMDB id; no rating keeps the old one';
+  assert (select slug from public.lb_ratings_for('{}', '{tt7}')) = 'a-film', 'found by IMDb id';
+  assert not exists (select 1 from public.lb_ratings_for('{8}', '{tt8}')), 'only what was asked for';
+  begin
+    perform 1 from public.lb_ratings;
+    assert false, 'anon must not list the ratings';
+  exception when insufficient_privilege then null;
+  end;
+  begin
+    perform 1 from public.lb_keys;
+    assert false, 'anon must not read the keys';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+reset role;
 
 \echo 'database tests passed'

@@ -80,7 +80,7 @@ def filmweb_film(m, shows):
 def fetch_filmweb(location):
     q = """query ($locations: [String]) { movieQuery {
       current: getCurrentMovies(locations: $locations, removePastShows: true) { %s
-        shows { showStart theaterName screenName ticketSaleUrl showType showInfo versionTags { tag } } }
+        shows { showStart theaterName screenName ticketSaleUrl showType showInfo isKinoklubb versionTags { tag } } }
       upcoming: getUpcomingMovies(locations: $locations, includeIndependent: true) { %s }
     } }""" % (MOVIE_FIELDS, MOVIE_FIELDS)
     data = filmweb_query(q, {"locations": [location]})["movieQuery"]
@@ -104,6 +104,7 @@ def fetch_filmweb(location):
                 "ticket": s.get("ticketSaleUrl") or "",
                 "dub": "Norsk tale" in tags and not norwegian,
                 "en": "Engelsk tekst" in tags,
+                **({"kk": True} if s.get("isKinoklubb") or "Kinoklubben" in tags else {}),
             })
         films.append(filmweb_film(m, shows))
     # Filmweb's upcoming list is national (the city is ignored), so for films premiering around now,
@@ -161,7 +162,8 @@ def cine_film(url, listing):
     title = text((re.search(r'<h1 class="page-film__heading[^"]*">(.*?)</h1>', h, re.S) or [None, listing["title"]])[1])
     facts = {text(k): text(v) for k, v in re.findall(
         r'data-table__key">(.*?)</td>\s*<td class="data-table__value">(.*?)</td>', h, re.S)}
-    series = [text(s) for s in re.findall(r'page-film__concepts-link"[^>]*>(.*?)</a>', h, re.S)]
+    # The page links each series more than once (e.g. Die Hard: "Mannsroller", "Jul på Cinemateket", then both again): keep the first of each.
+    series = list(dict.fromkeys(text(s) for s in re.findall(r'page-film__concepts-link"[^>]*>(.*?)</a>', h, re.S)))
     og = html.unescape((re.search(r'property="og:image" content="([^"]+)"', h) or [None, ""])[1])
     runtime = re.search(r"\((\d+) minutter\)", facts.get("Spilletid", ""))
     produced = facts.get("Produsert", "")

@@ -5,13 +5,17 @@
 # a scratch server (as in CI). Never the real Supabase project.
 set -eu
 cd "$(dirname "$0")/.."
-echo "== scraper (film ids, cards, details, Letterboxd, where to watch, recovery)"
+echo "== scraper (film ids, cards, details, Letterboxd, where to watch, recovery, Cinemateket)"
 python3 scraper/test_filmids.py | tail -1
 python3 scraper/test_watch.py | tail -1
 python3 scraper/test_details.py | tail -1
 python3 scraper/test_letterboxd.py | tail -1
+python3 scraper/test_ratings_manual.py | tail -1
 python3 scraper/test_recover.py | tail -1
+python3 scraper/test_sources.py | tail -1
+python3 scraper/test_prices.py | tail -1
 echo "== app (syntax)"
+for f in extension/*.js; do node --check "$f"; done
 node --check site/app.js && echo "site/app.js ok"
 echo "== database (schema, cards, resolve_films, pruning, plans)"
 sh supabase/tests/run.sh

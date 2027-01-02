@@ -9,7 +9,12 @@ When a film is asked:
   - otherwise: again after OTHER_DAYS (ratings of films no longer showing barely move).
 At most BUDGET a run; if Letterboxd refuses (403, 429), no more this run. A film Letterboxd doesn't have (404) counts as asked.
 
+Letterboxd refuses the update job (a Cloudflare check), so ratings also come from extension/: it reads the film pages the
+repository's owner opens in their own browser and saves each to the database's lb_ratings table (supabase/schema.sql), by TMDB /
+IMDb id, which the site reads directly. manual() puts them on the matching films' cards too, for the daily email and the data files.
+
 Usage from build.py, after details.update and before the films are written:
+    letterboxd.manual(reg)                           # never raises
     letterboxd.update(reg, listed, legacy)   # never raises
     letterboxd.apply(reg, films)                     # each region's listed films
 """
@@ -18,6 +23,7 @@ import urllib.error
 from datetime import datetime, timedelta, timezone
 
 import external
+import filmids
 
 BUDGET = 120
 LISTED_DAYS = 7
@@ -49,6 +55,35 @@ def migrate(reg, legacy, today):
         n += 1
     if n:
         print(f"  letterboxd: {n} films' earlier ratings moved to their cards")
+
+
+def manual(reg, rows=None):
+    """Put the extension's ratings (lb_ratings) on the cards of the films with their TMDB / IMDb id, also films that turned up
+    after the page was opened, unless a card was asked later. Never raises."""
+    try:
+        if rows is None:
+            if reg.source != "supabase":
+                return
+            rows = filmids._rows("lb_ratings", "select=slug,tmdb,imdb,rating,at&order=slug")
+        n = 0
+        for r in rows:
+            fid = reg.by_ext("tmdb", r.get("tmdb")) or reg.by_ext("imdb", r.get("imdb"))
+            f = reg.films.get(fid)
+            day = r["at"][:10]
+            if not f or (f.get("meta") or {}).get("lbAt", "") > day:
+                continue
+            m = dict(f.get("meta") or {})
+            new = {**m, "lb": r["slug"], "lbAt": day}
+            if r.get("rating"):
+                new["lbRating"] = round(float(r["rating"]), 2)
+            if new != m:
+                f["meta"] = new
+                reg.touched.add(fid)
+                n += 1
+        if n:
+            print(f"  letterboxd: {n} films updated from the extension")
+    except Exception as e:  # e.g. schema.sql not re-run yet
+        print(f"  ! reading the extension's ratings failed: {e}", file=sys.stderr)
 
 
 def due(reg, listed, today, budget=BUDGET):
