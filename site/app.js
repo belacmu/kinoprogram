@@ -1919,6 +1919,17 @@ function pinPage() {
   }
 }
 new MutationObserver(pinPage).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["open"] });
+// The status bar's dimming (style.css, #statusdim). Shown again at each change, so it stays above the newest dialog.
+function dimStatus() {
+  const el = $("statusdim");
+  if (!el.showPopover) return;
+  if (el.matches(":popover-open")) el.hidePopover();
+  if (document.querySelector("dialog[open]") || document.body.classList.contains("filters-open")) el.showPopover();
+}
+new MutationObserver(dimStatus).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["open"] });
+let wasFiltering = false;  // the filter sheet isn't a dialog
+new MutationObserver(() => { const on = document.body.classList.contains("filters-open"); if (on !== wasFiltering) { wasFiltering = on; dimStatus(); } })
+  .observe(document.body, { attributes: true, attributeFilter: ["class"] });
 
 // Close a modal dialog only on a click on its backdrop. A click on the dialog's own empty space also
 // has the dialog as its target, so check that the point lies outside the dialog's box.
