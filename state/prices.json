@@ -11,10 +11,6 @@
 "price": 150,
 "at": "2026-12-30"
 },
-"https://checkout.ebillett.no/261/events/6546/purchase?kanal=dxf": {
-"price": 150,
-"at": "2026-12-30"
-},
 "https://checkout.ebillett.no/261/events/6547/purchase?kanal=dxf": {
 "price": 150,
 "at": "2026-12-30"
@@ -195,14 +191,6 @@
 "price": 350,
 "at": "2026-12-30"
 },
-"https://checkout.ebillett.no/287/events/62893/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/62894/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
 "https://checkout.ebillett.no/287/events/62895/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
@@ -224,10 +212,6 @@
 "at": "2026-12-30"
 },
 "https://checkout.ebillett.no/287/events/62901/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/62968/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -292,10 +276,6 @@
 "at": "2026-12-30"
 },
 "https://checkout.ebillett.no/287/events/63414/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63415/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -407,15 +387,7 @@
 "price": 180,
 "at": "2026-12-30"
 },
-"https://checkout.ebillett.no/287/events/63510/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
 "https://checkout.ebillett.no/287/events/63511/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63512/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -440,10 +412,6 @@
 "at": "2026-12-30"
 },
 "https://checkout.ebillett.no/287/events/63518/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63523/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -843,10 +811,6 @@
 "price": 60,
 "at": "2026-12-30"
 },
-"https://www.cinemateket.no/billetter?show=322344": {
-"price": 60,
-"at": "2026-12-30"
-},
 "https://www.cinemateket.no/billetter?show=322345": {
 "price": 60,
 "at": "2026-12-30"
@@ -872,10 +836,6 @@
 "at": "2026-12-30"
 },
 "https://www.cinemateket.no/billetter?show=322359": {
-"price": 60,
-"at": "2026-12-30"
-},
-"https://www.cinemateket.no/billetter?show=322360": {
 "price": 60,
 "at": "2026-12-30"
 },
@@ -923,10 +883,6 @@
 "price": 100,
 "at": "2026-12-30"
 },
-"https://www.cinemateket.no/billetter?show=322433": {
-"price": 100,
-"at": "2026-12-30"
-},
 "https://www.cinemateket.no/billetter?show=322434": {
 "price": 100,
 "at": "2026-12-30"
@@ -968,10 +924,6 @@
 "at": "2026-12-30"
 },
 "https://www.cinemateket.no/billetter?show=322447": {
-"price": 100,
-"at": "2026-12-30"
-},
-"https://www.cinemateket.no/billetter?show=322462": {
 "price": 100,
 "at": "2026-12-30"
 },

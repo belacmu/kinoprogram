@@ -1,74 +1,74 @@
 {
  "baseline": "2026-10-01T07:04",
- "lastDigest": "2027-01-01T13:54",
+ "lastDigest": "2027-01-02T12:27",
  "films": {
   "cc-kabhi-khushi-kabhie-gham-2001": {
    "since": "2026-12-29T13:50",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cc-pendulum-2026": {
    "since": "2026-12-29T13:50",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cc-the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
    "since": "2027-01-01T07:37",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cl-hechizo-bienvenidos-hexe": {
    "since": "2026-10-24T12:05",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "since": "2026-10-28T11:53",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "ev-dancing-on-the-elephant": {
    "since": "2026-11-30T23:42",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "ev-the-stunt-driver": {
    "since": "2026-11-30T23:42",
-   "last": "2026-12-27T12:24"
+   "last": "2027-01-02T12:25"
   },
   "fw-BVI20200545": {
    "since": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20240689": {
    "since": "2026-12-18T11:47",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250146": {
    "since": "2026-12-27T12:24",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250282": {
    "since": "2026-12-17T12:14",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250806": {
    "since": "2026-11-05T13:24",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20251026": {
    "since": "2026-10-22T10:44",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20260251": {
    "since": "2026-12-27T12:24",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261256": {
    "since": "2026-12-19T10:55",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261484": {
    "since": "2027-01-01T07:37",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261752": {
    "since": "2026-11-30T23:42",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-UIP20241718": {
    "since": "2026-11-12T13:39",
@@ -76,7 +76,7 @@
   },
   "https-moviescout-ca-movies-10003355": {
    "since": "2026-12-23T12:54",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "https-moviescout-ca-movies-10003552": {
    "since": "2026-12-04T11:59",
@@ -186,7 +186,7 @@
   },
   "cc-kabhi-khushi-kabhie-gham-2001": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cc-king-of-salangpur-2026": {
    "first": "2026-10-01T07:04",
@@ -214,7 +214,7 @@
   },
   "cc-pendulum-2026": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cc-practical-magic-2-2026": {
    "first": "2026-10-01T07:04",
@@ -262,15 +262,11 @@
   },
   "cc-the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cc-the-nightmare-before-christmas-1993": {
    "first": "2026-10-16T12:45",
    "last": "2026-11-02T15:35"
-  },
-  "cc-the-president-s-cake-2025": {
-   "first": "2026-10-01T07:04",
-   "last": "2026-10-04T10:33"
   },
   "cc-the-salt-path-2024": {
    "first": "2026-10-01T07:04",
@@ -322,7 +318,7 @@
   },
   "cl-hechizo-bienvenidos-hexe": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cl-hope": {
    "first": "2026-10-01T07:04",
@@ -330,7 +326,7 @@
   },
   "cl-juegos-hambre-amanecer-cosecha": {
    "first": "2026-10-01T08:12",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "cl-spider-man-brand-new-day": {
    "first": "2026-10-01T07:04",
@@ -354,7 +350,7 @@
   },
   "ev-dancing-on-the-elephant": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "ev-once-upon-a-time-in-a-cinema": {
    "first": "2026-10-01T07:04",
@@ -368,13 +364,9 @@
    "first": "2026-10-01T07:04",
    "last": "2026-11-08T11:50"
   },
-  "ev-the-presidents-cake": {
-   "first": "2026-10-01T07:04",
-   "last": "2026-10-04T10:33"
-  },
   "ev-the-stunt-driver": {
    "first": "2026-10-01T07:04",
-   "last": "2026-12-27T12:24"
+   "last": "2027-01-02T12:25"
   },
   "ev-tow": {
    "first": "2026-10-01T07:04",
@@ -382,31 +374,31 @@
   },
   "fw-BVI20200545": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20240689": {
    "first": "2026-10-08T12:40",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20240731": {
    "first": "2026-10-15T12:57",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250047": {
    "first": "2026-10-08T12:40",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250146": {
    "first": "2026-10-01T08:12",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250282": {
    "first": "2026-10-20T13:12",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20250806": {
    "first": "2026-10-01T08:12",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20251018": {
    "first": "2026-10-01T07:04",
@@ -414,7 +406,7 @@
   },
   "fw-EDI20251026": {
    "first": "2026-10-01T08:12",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20251675": {
    "first": "2026-10-24T12:05",
@@ -426,15 +418,15 @@
   },
   "fw-EDI20260132": {
    "first": "2026-10-15T12:57",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20260251": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20260432": {
    "first": "2026-10-08T12:40",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20260848": {
    "first": "2026-10-01T07:04",
@@ -446,7 +438,7 @@
   },
   "fw-EDI20261052": {
    "first": "2026-10-15T12:57",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261191": {
    "first": "2026-10-01T07:04",
@@ -458,11 +450,11 @@
   },
   "fw-EDI20261256": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261484": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261593": {
    "first": "2026-10-01T07:04",
@@ -474,7 +466,7 @@
   },
   "fw-EDI20261752": {
    "first": "2026-10-01T07:04",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "fw-EDI20261844": {
    "first": "2026-10-01T07:04",
@@ -594,7 +586,7 @@
   },
   "https-moviescout-ca-movies-10003355": {
    "first": "2026-10-08T12:40",
-   "last": "2027-01-01T13:52"
+   "last": "2027-01-02T12:25"
   },
   "https-moviescout-ca-movies-10003378": {
    "first": "2026-10-01T07:04",
@@ -725,21 +717,19 @@
    "last": "2026-11-20T16:50"
   }
  },
- "lastRun": "2027-01-01T13:52",
+ "lastRun": "2027-01-02T12:25",
  "lastWeekly": "2027-01-01T13:54",
  "shows": {
   "cc-kabhi-khushi-kabhie-gham-2001": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T18:10|Landmark Brandon": "",
     "2027-01-02T18:10|Landmark Brandon": "",
     "2027-01-04T18:10|Landmark Brandon": ""
    }
   },
   "cc-pendulum-2026": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T22:30|Landmark Brandon": "",
     "2027-01-02T22:30|Landmark Brandon": "",
     "2027-01-03T22:30|Landmark Brandon": "",
     "2027-01-04T22:30|Landmark Brandon": "",
@@ -749,13 +739,13 @@
    }
   },
   "cc-the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-07T18:00|Landmark Brandon": ""
    }
   },
   "cl-hechizo-bienvenidos-hexe": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-08T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
     "2027-01-09T13:30|Gaiety (Glenboro)": "2026-12-20T11:09",
@@ -764,17 +754,14 @@
     "2027-01-09T14:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-09T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-10T13:30|Gaiety (Glenboro)": "2026-12-21T15:14",
-    "2027-01-01T19:30|Avalon (Souris)": "2026-12-26T11:51",
     "2027-01-02T19:30|Avalon (Souris)": "2026-12-27T12:24",
     "2027-01-03T14:00|Avalon (Souris)": "2026-12-28T18:49"
    }
   },
   "cl-juegos-hambre-amanecer-cosecha": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
     "2027-01-02T20:00|Moosomin Community Theatre": "2026-12-21T15:14",
-    "2027-01-01T14:45|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T14:45|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-03T14:45|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-03T18:10|Landmark Brandon": "2026-12-29T13:50",
@@ -787,7 +774,7 @@
    }
   },
   "ev-dancing-on-the-elephant": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-15T19:30|Evans Theatre": "",
     "2027-01-16T19:30|Evans Theatre": "",
@@ -795,7 +782,7 @@
    }
   },
   "ev-the-stunt-driver": {
-   "last": "2026-12-27T12:24",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-22T19:30|Evans Theatre": "",
     "2027-01-23T19:30|Evans Theatre": "",
@@ -803,11 +790,8 @@
    }
   },
   "fw-EDI20250146": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T16:00|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-01T19:10|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-01T22:00|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T12:50|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T16:00|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T19:10|Landmark Brandon": "2026-12-29T13:50",
@@ -831,11 +815,8 @@
    }
   },
   "fw-EDI20250282": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T15:50|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-01T18:20|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-02T11:00|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T12:40|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T15:50|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T18:20|Landmark Brandon": "2026-12-29T13:50",
@@ -853,23 +834,20 @@
     "2027-01-06T15:40|Landmark Brandon": "2026-12-31T04:09",
     "2027-01-06T18:20|Landmark Brandon": "2026-12-31T04:09",
     "2027-01-07T15:40|Landmark Brandon": "2027-01-01T07:37",
-    "2027-01-07T18:20|Landmark Brandon": "2027-01-01T07:37"
+    "2027-01-07T18:20|Landmark Brandon": "2027-01-01T07:37",
+    "2027-01-22T19:30|Gaiety (Glenboro)": "2027-01-02T12:25",
+    "2027-01-22T20:00|Moosomin Community Theatre": "2027-01-02T12:25"
    }
   },
   "fw-EDI20250806": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-02T10:15|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-03T10:15|Landmark Brandon": "2026-12-29T13:50"
    }
   },
   "fw-EDI20251026": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T15:40|Landmark Brandon": "",
-    "2027-01-01T19:00|Landmark Brandon": "",
-    "2027-01-01T22:20|Landmark Brandon": "",
-    "2027-01-02T11:15|Landmark Brandon": "",
     "2027-01-02T15:40|Landmark Brandon": "",
     "2027-01-02T19:00|Landmark Brandon": "",
     "2027-01-02T22:20|Landmark Brandon": "",
@@ -898,9 +876,8 @@
    }
   },
   "fw-EDI20260251": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T20:50|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T20:50|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-03T20:50|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-04T20:50|Landmark Brandon": "2026-12-29T13:50",
@@ -910,7 +887,7 @@
    }
   },
   "fw-EDI20261256": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-02T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
     "2027-01-03T19:30|Gaiety (Glenboro)": "2026-12-19T10:55",
@@ -918,14 +895,14 @@
    }
   },
   "fw-EDI20261484": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-07T18:40|Landmark Brandon": "",
     "2027-01-07T22:10|Landmark Brandon": ""
    }
   },
   "fw-EDI20261752": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
     "2027-01-08T19:30|Evans Theatre": "",
     "2027-01-09T19:30|Evans Theatre": "",
@@ -939,11 +916,8 @@
    }
   },
   "https-moviescout-ca-movies-10003355": {
-   "last": "2027-01-01T13:52",
+   "last": "2027-01-02T12:25",
    "shows": {
-    "2027-01-01T16:25|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-01T19:30|Landmark Brandon": "2026-12-29T13:50",
-    "2027-01-01T22:25|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T13:30|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T16:25|Landmark Brandon": "2026-12-29T13:50",
     "2027-01-02T19:30|Landmark Brandon": "2026-12-29T13:50",
@@ -992,6 +966,34 @@
    "at": "2027-01-01T07:37"
   },
   {
+   "id": "showings|fw-EDI20260251|2026-12-31T04:09",
+   "type": "showings",
+   "film": "fw-EDI20260251",
+   "at": "2026-12-31T04:09",
+   "before": 4,
+   "n": 1,
+   "cinemas": [
+    "Landmark Brandon"
+   ],
+   "keys": [
+    "2027-01-06T20:50|Landmark Brandon"
+   ]
+  },
+  {
+   "id": "showings|cc-pendulum-2026|2026-12-31T04:09",
+   "type": "showings",
+   "film": "cc-pendulum-2026",
+   "at": "2026-12-31T04:09",
+   "before": 4,
+   "n": 1,
+   "cinemas": [
+    "Landmark Brandon"
+   ],
+   "keys": [
+    "2027-01-06T22:30|Landmark Brandon"
+   ]
+  },
+  {
    "id": "showings|fw-EDI20260251|2026-12-30T08:59",
    "type": "showings",
    "film": "fw-EDI20260251",
@@ -1025,14 +1027,11 @@
    "film": "https-moviescout-ca-movies-10003355",
    "at": "2026-12-29T13:50",
    "before": 4,
-   "n": 14,
+   "n": 11,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-01T16:25|Landmark Brandon",
-    "2027-01-01T19:30|Landmark Brandon",
-    "2027-01-01T22:25|Landmark Brandon",
     "2027-01-02T13:30|Landmark Brandon",
     "2027-01-02T16:25|Landmark Brandon",
     "2027-01-02T19:30|Landmark Brandon",
@@ -1052,12 +1051,11 @@
    "film": "fw-EDI20260251",
    "at": "2026-12-29T13:50",
    "before": 4,
-   "n": 4,
+   "n": 3,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-01T20:50|Landmark Brandon",
     "2027-01-02T20:50|Landmark Brandon",
     "2027-01-03T20:50|Landmark Brandon",
     "2027-01-04T20:50|Landmark Brandon"
@@ -1069,12 +1067,11 @@
    "film": "fw-EDI20250806",
    "at": "2026-12-29T13:50",
    "before": 3,
-   "n": 2,
+   "n": 1,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-02T10:15|Landmark Brandon",
     "2027-01-03T10:15|Landmark Brandon"
    ]
   },
@@ -1084,15 +1081,12 @@
    "film": "fw-EDI20250282",
    "at": "2026-12-29T13:50",
    "before": 4,
-   "n": 15,
+   "n": 12,
    "cinemas": [
     "Derrick (Virden)",
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-01T15:50|Landmark Brandon",
-    "2027-01-01T18:20|Landmark Brandon",
-    "2027-01-02T11:00|Landmark Brandon",
     "2027-01-02T12:40|Landmark Brandon",
     "2027-01-02T15:50|Landmark Brandon",
     "2027-01-02T18:20|Landmark Brandon",
@@ -1113,14 +1107,11 @@
    "film": "fw-EDI20250146",
    "at": "2026-12-29T13:50",
    "before": 4,
-   "n": 14,
+   "n": 11,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-01T16:00|Landmark Brandon",
-    "2027-01-01T19:10|Landmark Brandon",
-    "2027-01-01T22:00|Landmark Brandon",
     "2027-01-02T12:50|Landmark Brandon",
     "2027-01-02T16:00|Landmark Brandon",
     "2027-01-02T19:10|Landmark Brandon",
@@ -1140,12 +1131,11 @@
    "film": "cl-juegos-hambre-amanecer-cosecha",
    "at": "2026-12-29T13:50",
    "before": 4,
-   "n": 5,
+   "n": 4,
    "cinemas": [
     "Landmark Brandon"
    ],
    "keys": [
-    "2027-01-01T14:45|Landmark Brandon",
     "2027-01-02T14:45|Landmark Brandon",
     "2027-01-03T14:45|Landmark Brandon",
     "2027-01-03T18:10|Landmark Brandon",
@@ -1400,12 +1390,11 @@
    "film": "cl-juegos-hambre-amanecer-cosecha",
    "at": "2026-12-21T15:14",
    "before": 4,
-   "n": 2,
+   "n": 1,
    "cinemas": [
     "Moosomin Community Theatre"
    ],
    "keys": [
-    "2027-01-01T20:00|Moosomin Community Theatre",
     "2027-01-02T20:00|Moosomin Community Theatre"
    ]
   },
@@ -4490,62 +4479,6 @@
    ],
    "keys": [
     "2026-11-08T19:00|Community Theatre (Carnduff)"
-   ]
-  },
-  {
-   "id": "leaving|fw-EDI20261222|2026-11-03T00:00",
-   "type": "leaving",
-   "film": "fw-EDI20261222",
-   "at": "2026-11-03T00:00"
-  },
-  {
-   "id": "leaving|cl-wildwood-bosque-salvaje|2026-11-03T00:00",
-   "type": "leaving",
-   "film": "cl-wildwood-bosque-salvaje",
-   "at": "2026-11-03T00:00"
-  },
-  {
-   "id": "showings|https-moviescout-ca-movies-10003460|2026-11-02T15:35",
-   "type": "showings",
-   "film": "https-moviescout-ca-movies-10003460",
-   "at": "2026-11-02T15:35",
-   "before": 3,
-   "n": 3,
-   "cinemas": [
-    "Landmark Brandon"
-   ],
-   "keys": [
-    "2026-11-08T14:00|Landmark Brandon",
-    "2026-11-08T16:20|Landmark Brandon",
-    "2026-11-08T18:40|Landmark Brandon"
-   ]
-  },
-  {
-   "id": "showings|https-moviescout-ca-movies-10003179|2026-11-02T15:35",
-   "type": "showings",
-   "film": "https-moviescout-ca-movies-10003179",
-   "at": "2026-11-02T15:35",
-   "before": 4,
-   "n": 1,
-   "cinemas": [
-    "Avalon (Souris)"
-   ],
-   "keys": [
-    "2026-11-08T14:00|Avalon (Souris)"
-   ]
-  },
-  {
-   "id": "showings|https-moviescout-ca-movies-10003072|2026-11-02T15:35",
-   "type": "showings",
-   "film": "https-moviescout-ca-movies-10003072",
-   "at": "2026-11-02T15:35",
-   "before": 2,
-   "n": 1,
-   "cinemas": [
-    "Gaiety (Glenboro)"
-   ],
-   "keys": [
-    "2026-11-22T19:30|Gaiety (Glenboro)"
    ]
   }
  ]
