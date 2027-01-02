@@ -1625,7 +1625,7 @@ function showingPage(f, s, dlg) {
     // You, once going: a row like everyone else's, marked "You" with a ring round your circle, then whether it's in your friends'
     // feeds and an Edit at the right; tapping it anywhere opens the plan box in its place.
     if (p.me) return `<button class="mytile" data-goedit="1"><span class="prow2 me"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span><span class="pwho"><span class="pname">${esc(p.name)}${p.name === "You" ? "" : ` <span class="youtag">You</span>`}</span>${sub ? `<span class="psub">${esc(sub)}</span>` : ""}</span><span class="edit">${PENCIL}Edit</span></span>
-      <span class="mfoot"><span class="vis">${!state.user ? "" : plan?.tell !== false ? ICON_FRIENDS : ICON_LOCK}<span>${!state.user ? "Visible on this showing" : plan?.tell !== false ? "Visible on this showing and in friends' feeds" : "Visible on this showing only"}</span></span></span></button>`;
+      <span class="mfoot"><span class="vis">${!state.user ? "" : plan?.tell !== false ? ICON_FRIENDS : ICON_LOCK}<span>${!state.user ? "Visible on this showing" : plan?.tell !== false ? "Visible here and in friends' feeds" : "Visible on this showing only"}</span></span></span></button>`;
     return `<div class="prow2"><span class="av" style="background:${avatarColor(p.name)}">${esc(p.name[0].toUpperCase())}</span>${who}</div>`;
   };
   // Your line is always the first row of the list, with the I'm going button at its right end (same words either way):
