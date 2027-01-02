@@ -508,8 +508,8 @@ left and its control at the right (Show in friends' feeds; Seats, "Optional", wi
 example as placeholder, "4" / "7-9"), then a footer under a
 hairline with **Cancel** / **Save**, and once going also a red text **Not going** at the left. Nothing saves until Save (a guest's anonymous account is made
 on their first Save); Enter in a seat box is Save. Show in friends' feeds starts where you left it last time (kept on the device).
-Once going, your tile shows your name, seats under it, an outlined **✎ Edit** pill at the right, and under it "Visible on this showing
-and in friends' feeds" (people icon) or "Visible on this showing only" (lock); guests just "Visible on this showing"; tapping the tile anywhere opens the box. `save_plan` takes `p_tell`
+Once going, your row looks like everyone else's (no box of its own), marked by a ring round your circle and a "You" tag: your name, seats under it, an outlined **✎ Edit** pill at the right, and under the seats "Visible on this showing
+and in friends' feeds" (people icon) or "Visible on this showing only" (lock); guests just "Visible on this showing"; tapping the row anywhere opens the box. `save_plan` takes `p_tell`
 (null leaves it as it is, so an older page changing seats never shows friends a plan that wasn't).
 
 **Invite** is an action: it copies your private link (`?inv=<token>`), and joining through it puts
