@@ -486,12 +486,19 @@ dialog { overscroll-behavior: contain; }
   #film[open]::backdrop { animation: fade-in .3s backwards; }
   #film.closing::backdrop { opacity: 0; transition: opacity .22s; }
   #film .dlg-close { display: none; }
-  /* the handle stays put over a soft glass fade: what scrolls under it blurs and melts away, with no hard edge */
-  .sgrab { display: block; position: sticky; top: 0; height: 44px; margin-bottom: -8px; z-index: 6; pointer-events: none; }
-  .sgrab::after { content: ""; position: absolute; inset: 0; z-index: -1;
-    background: linear-gradient(to bottom, color-mix(in srgb, var(--surface) 88%, transparent), color-mix(in srgb, var(--surface) 55%, transparent) 50%, transparent);
-    -webkit-backdrop-filter: blur(10px) saturate(160%); backdrop-filter: blur(10px) saturate(160%);
-    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent); mask-image: linear-gradient(to bottom, #000 45%, transparent); }
+  /* The handle stays put over a glass edge, there once you've scrolled: what goes under it blurs more the higher it gets
+     (three layers, each blurrier and shorter than the last), with only a light tint, so there's no line where it starts. */
+  .sgrab { display: block; position: sticky; top: 0; height: 60px; margin-bottom: -24px; z-index: 6; pointer-events: none; }
+  .sgrab i, .sgrab::after { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .2s; }
+  .scrolled .sgrab i, .scrolled .sgrab::after { opacity: 1; }
+  .sgrab i { -webkit-backdrop-filter: blur(var(--b)); backdrop-filter: blur(var(--b));
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(var(--to) * .35), transparent var(--to)); mask-image: linear-gradient(to bottom, #000 calc(var(--to) * .35), transparent var(--to)); }
+  .sgrab i:nth-child(1) { --b: 1.5px; --to: 100%; }
+  .sgrab i:nth-child(2) { --b: 4px; --to: 75%; }
+  .sgrab i:nth-child(3) { --b: 10px; --to: 55%; }
+  .sgrab::after { background: linear-gradient(to bottom,
+    color-mix(in srgb, var(--surface) 72%, transparent), color-mix(in srgb, var(--surface) 55%, transparent) 25%,
+    color-mix(in srgb, var(--surface) 30%, transparent) 50%, color-mix(in srgb, var(--surface) 10%, transparent) 75%, transparent); }
   .sgrab::before { content: ""; position: absolute; top: 14px; left: calc(50% - 20px); width: 40px; height: 4px; border-radius: 99px; background: var(--edge); }
   #film .fhead { padding-top: 6px; }
   .slide-on { animation: slide-on .26s cubic-bezier(.32, .72, 0, 1); }

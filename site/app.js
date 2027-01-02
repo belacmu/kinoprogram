@@ -1340,7 +1340,7 @@ function extLinks(f) {
 function setSheet(dlg, html) {
   const old = dlg.querySelector(".fhead img"), view = () => dlg.querySelector(".showpage") ? "show" : dlg.querySelector(".days") ? "film" : "";
   const title = () => dlg.querySelector("#filmTitle")?.textContent, was = dlg.open ? view() : "", wasTitle = title();
-  dlg.innerHTML = `<div class="sgrab" aria-hidden="true"></div>${html}`;
+  dlg.innerHTML = `<div class="sgrab" aria-hidden="true"><i></i><i></i><i></i></div>${html}`;
   if (was && view() && was !== view() && title() === wasTitle)
     dlg.querySelector(".showpage, .days").classList.add(view() === "show" ? "slide-on" : "slide-back");
   const fresh = dlg.querySelector(".fhead img");
@@ -2237,6 +2237,7 @@ function closeFilm() {
   setTimeout(done, 220);
 }
 dragToClose($("film"), $("film"), () => phoneSheet.matches, closeFilm);
+$("film").addEventListener("scroll", () => $("film").classList.toggle("scrolled", $("film").scrollTop > 4), { passive: true });
 $("film").addEventListener("cancel", (e) => { e.preventDefault(); closeFilm(); });  // Escape, Android's back gesture
 $("film").addEventListener("submit", (e) => { if (e.target.method === "dialog") { e.preventDefault(); closeFilm(); } });  // × and Close
 $("filtersShow").addEventListener("click", () => { setFiltersOpen(false); window.scrollTo({ top: 0 }); });
