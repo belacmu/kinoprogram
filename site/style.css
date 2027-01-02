@@ -2,7 +2,7 @@
 :root {
   --bg: #eef0f2; --surface: #ffffff; --ink: #16181d; --muted: #5d6470; --line: #d6dae1;
   --accent: #a3213a; --accent-ink: #ffffff; --chip: #e2e5ea; --chip-on: #16181d; --chip-on-ink: #f3f4f6;
-  --soon: #1f7a45; --scrim: rgba(10, 12, 16, .55); --edge: #a9b0bb; --stick-shadow: rgba(0, 0, 0, .2); --band: #ffffff;
+  --soon: #1f7a45; --scrim: rgba(10, 12, 16, .55); --dim: color-mix(in srgb, #0a0c10 55%, var(--band)); --edge: #a9b0bb; --stick-shadow: rgba(0, 0, 0, .2); --band: #ffffff;
   --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
   --body: "IBM Plex Sans", -apple-system, "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -12,14 +12,14 @@
   :root:not([data-theme="light"]) {
     --bg: #101216; --surface: #191c22; --ink: #e9ebef; --muted: #9097a3; --line: #2b2f37;
     --accent: #f0647d; --accent-ink: #101216; --chip: #23272e; --chip-on: #e9ebef; --chip-on-ink: #101216;
-    --soon: #6fd198; --scrim: rgba(0, 0, 0, .7); --edge: #4a515d; --stick-shadow: rgba(0, 0, 0, .6); --band: #0a0c0f;
+    --soon: #6fd198; --scrim: rgba(0, 0, 0, .7); --dim: color-mix(in srgb, #000 70%, var(--band)); --edge: #4a515d; --stick-shadow: rgba(0, 0, 0, .6); --band: #0a0c0f;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #101216; --surface: #191c22; --ink: #e9ebef; --muted: #9097a3; --line: #2b2f37;
   --accent: #f0647d; --accent-ink: #101216; --chip: #23272e; --chip-on: #e9ebef; --chip-on-ink: #101216;
-  --soon: #6fd198; --scrim: rgba(0, 0, 0, .7); --edge: #4a515d; --stick-shadow: rgba(0, 0, 0, .6); --band: #0a0c0f;
+  --soon: #6fd198; --scrim: rgba(0, 0, 0, .7); --dim: color-mix(in srgb, #000 70%, var(--band)); --edge: #4a515d; --stick-shadow: rgba(0, 0, 0, .6); --band: #0a0c0f;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -504,6 +504,12 @@ dialog { overscroll-behavior: contain; }
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes slide-on { from { transform: translateX(40px); opacity: 0; } }
 @keyframes slide-back { from { transform: translateX(-40px); opacity: 0; } }
+/* The installed app on a phone: iOS colours the strip by the status bar from what's at the very top of the page, not from the dimming
+   behind a card. While one is open, this sliver (the header's colour, already dimmed) is what's at the top. */
+#statusdim { display: none; }
+@media (display-mode: standalone) and (max-width: 560px) {
+  #statusdim:popover-open { display: block; position: fixed; inset: 0 0 auto 0; width: 100%; height: 12px; margin: 0; padding: 0; border: 0; background-color: var(--dim); pointer-events: none; }
+}
 /* Short confirmation message (a popover, so it shows above open dialogs): one line, bottom centre, Undo on the right. */
 #toast { position: fixed; inset: auto 0 calc(20px + env(safe-area-inset-bottom)) 0; margin: 0 auto; width: max-content; max-width: calc(100vw - 32px);
   display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 16px; border: 0; border-radius: 12px;
