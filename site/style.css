@@ -486,9 +486,10 @@ dialog { overscroll-behavior: contain; }
   #film[open]::backdrop { animation: fade-in .3s backwards; }
   #film.closing::backdrop { opacity: 0; transition: opacity .22s; }
   #film .dlg-close { display: none; }
-  .sgrab { display: block; position: sticky; top: 0; height: 0; z-index: 6; }
-  .sgrab::before { content: ""; position: absolute; top: 8px; left: calc(50% - 20px); width: 40px; height: 4px; border-radius: 99px; background: var(--edge); }
-  #film .fhead { padding-top: 24px; }
+  /* the handle has a band of its own, which stays put so nothing scrolls up against it */
+  .sgrab { display: block; position: sticky; top: 0; height: 36px; z-index: 6; background: var(--surface); }
+  .sgrab::before { content: ""; position: absolute; top: 14px; left: calc(50% - 22px); width: 44px; height: 5px; border-radius: 99px; background: var(--edge); }
+  #film .fhead { padding-top: 6px; }
   .slide-on { animation: slide-on .26s cubic-bezier(.32, .72, 0, 1); }
   .slide-back { animation: slide-back .26s cubic-bezier(.32, .72, 0, 1); }
   .sheetbar { display: block; position: sticky; bottom: 0; z-index: 3; padding: 10px 16px calc(12px + env(safe-area-inset-bottom, 0px));
