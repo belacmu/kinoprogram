@@ -2311,7 +2311,7 @@
 "tmdbChecked": "2026-12-29",
 "tv": 4,
 "v": 4,
-"checked": "2026-12-25"
+"checked": "2027-01-02"
 },
 "cm-pusher-ii": {
 "imdb": "tt0396184",
@@ -3379,10 +3379,21 @@
 "checked": "2026-12-27"
 },
 "dm-3107866130": {
-"tmdbChecked": "2026-12-29",
-"tv": 4,
+"imdb": "tt10954718",
+"imdbAll": [
+"tt10954718"
+],
+"lb": "dog-man",
+"rt": "m/dog_man",
+"mc": "movie/dog-man",
+"en": "Dog Man",
 "v": 4,
-"checked": "2026-12-25"
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
+"tmdb": 774370,
+"lang": "en",
+"enFrom": "tmdb"
 },
 "dm-3436852735": {
 "v": 4,
@@ -3708,9 +3719,9 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20250183": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1498743,
 "lang": "nb",
 "imdb": "tt39453840",
@@ -4084,14 +4095,20 @@
 "enFrom": "tmdb"
 },
 "fw-EDI20251703": {
+"imdb": "tt44272926",
+"imdbAll": [
+"tt44272926"
+],
+"lb": null,
+"rt": null,
+"mc": null,
+"en": null,
 "v": 4,
-"checked": "2026-12-25",
-"tmdbChecked": "2026-10-30",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1751226,
-"lang": "no",
-"imdb": null,
-"en": null
+"lang": "no"
 },
 "fw-EDI20251749": {
 "tmdbChecked": "2026-12-29",
@@ -5329,16 +5346,6 @@
 "tmdb": 1437981,
 "lang": "fr"
 },
-"fw-EDI20261830": {
-"v": 4,
-"checked": "2026-12-30",
-"tmdbChecked": "2026-11-17",
-"tv": 3,
-"tmdb": 1764175,
-"lang": "tr",
-"imdb": null,
-"en": null
-},
 "fw-EDI20261831": {
 "v": 4,
 "checked": "2026-12-31",
@@ -5378,7 +5385,7 @@
 },
 "fw-EDI20261853": {
 "v": 4,
-"checked": "2026-12-25",
+"checked": "2027-01-02",
 "tmdbChecked": "2026-11-23",
 "tv": 3,
 "tmdb": 1821892,
@@ -5726,7 +5733,7 @@
 },
 "fw-EDI20261950": {
 "v": 4,
-"checked": "2026-12-25",
+"checked": "2027-01-02",
 "tmdbChecked": "2026-12-17",
 "tv": 3,
 "tmdb": 1873086,
@@ -5736,7 +5743,7 @@
 },
 "fw-EDI20261951": {
 "v": 4,
-"checked": "2026-12-25",
+"checked": "2027-01-02",
 "tmdbChecked": "2026-12-17",
 "tv": 3,
 "tmdb": 1873102,
@@ -5876,39 +5883,20 @@
 "checked": "2027-01-01"
 },
 "fw-NOR20240691": {
-"checked": "2026-10-03",
-"tmdbChecked": "2026-10-03",
-"tv": 2,
+"checked": "2027-01-02",
+"tmdbChecked": "2027-01-02",
+"tv": 4,
 "tmdb": 1578318,
 "lang": "no",
 "imdb": "tt41475646",
-"en": "Santa's Workshop",
-"enFrom": "tmdb",
-"v": 4
-},
-"fw-NOR20240704": {
-"imdb": "tt27714581",
-"imdbAll": [
-"tt27714581"
-],
-"lb": "sentimental-value-2025",
-"rt": "m/sentimental_value",
-"mc": "movie/sentimental-value",
-"en": "Sentimental Value",
+"en": "Santa’s Workshop",
 "v": 4,
-"checked": "2026-12-11",
-"tmdbChecked": "2026-12-11",
-"tv": 3,
-"tmdb": 1124566,
-"lang": "no",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 1124566,
-"year": "2025",
-"directors": [
-"Joachim Trier"
-]
-}
+"imdbAll": [
+"tt41475646"
+],
+"lb": "santas-workshop-2026",
+"rt": null,
+"mc": null
 },
 "fw-NOR20240710": {
 "tmdbChecked": "2026-12-31",
@@ -6813,30 +6801,6 @@
 "imdb": "tt0055614",
 "en": "West Side Story",
 "enFrom": "tmdb"
-},
-"rv-about-time-2013": {
-"imdb": "tt2194499",
-"imdbAll": [
-"tt2194499"
-],
-"lb": "about-time",
-"rt": "m/about_time",
-"mc": "movie/about-time",
-"en": "About Time",
-"v": 4,
-"checked": "2026-12-21",
-"tmdbChecked": "2026-12-21",
-"tv": 3,
-"tmdb": 122906,
-"lang": "en",
-"enFrom": "tmdb",
-"theirs": {
-"tmdb": 122906,
-"year": "2013",
-"directors": [
-"Richard Curtis"
-]
-}
 },
 "rv-die-hard-1988": {
 "imdb": "tt0095016",

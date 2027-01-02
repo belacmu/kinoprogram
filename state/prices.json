@@ -195,10 +195,6 @@
 "price": 350,
 "at": "2026-12-30"
 },
-"https://checkout.ebillett.no/287/events/62892/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
 "https://checkout.ebillett.no/287/events/62893/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
@@ -292,10 +288,6 @@
 "at": "2026-12-30"
 },
 "https://checkout.ebillett.no/287/events/63373/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63407/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -412,10 +404,6 @@
 "at": "2026-12-30"
 },
 "https://checkout.ebillett.no/287/events/63508/purchase?kanal=dxf": {
-"price": 180,
-"at": "2026-12-30"
-},
-"https://checkout.ebillett.no/287/events/63509/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
 },
@@ -778,6 +766,10 @@
 "https://checkout.ebillett.no/287/events/63682/purchase?kanal=dxf": {
 "price": 180,
 "at": "2026-12-30"
+},
+"https://checkout.ebillett.no/287/events/63683/purchase?kanal=dxf": {
+"price": 180,
+"at": "2027-01-02"
 },
 "https://checkout.ebillett.no/287/events/63684/purchase?kanal=dxf": {
 "price": 180,
