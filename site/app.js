@@ -1336,9 +1336,13 @@ function extLinks(f) {
 
 // The film's header (poster, title, details, actions): the film sheet and a showing's page both start with this, so they match.
 // Redrawing the sheet keeps the poster image that is already loaded, so it doesn't blink on every tap.
+// Going between a film and one of its showings slides what's under the header, forwards or back.
 function setSheet(dlg, html) {
-  const old = dlg.querySelector(".fhead img");
-  dlg.innerHTML = html;
+  const old = dlg.querySelector(".fhead img"), view = () => dlg.querySelector(".showpage") ? "show" : dlg.querySelector(".days") ? "film" : "";
+  const title = () => dlg.querySelector("#filmTitle")?.textContent, was = dlg.open ? view() : "", wasTitle = title();
+  dlg.innerHTML = `<div class="sgrab" aria-hidden="true"></div>${html}`;
+  if (was && view() && was !== view() && title() === wasTitle)
+    dlg.querySelector(".showpage, .days").classList.add(view() === "show" ? "slide-on" : "slide-back");
   const fresh = dlg.querySelector(".fhead img");
   if (old && fresh && old.src === fresh.src && old.complete && old.naturalWidth) fresh.replaceWith(old);
 }
@@ -1922,7 +1926,7 @@ function closeOnBackdrop(dlg) {
   dlg.addEventListener("click", (e) => {
     if (e.target !== dlg) return;
     const r = dlg.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.id === "film" ? closeFilm() : dlg.close();
   });
 }
 closeOnBackdrop($("film"));
@@ -2175,22 +2179,23 @@ $("filtersBtn").addEventListener("click", () => {
 });
 $("filtersDone").addEventListener("click", () => { setFiltersOpen(false); $("filtersBtn").focus(); });
 $("scrim").addEventListener("click", () => setFiltersOpen(false));
-// The bottom sheet can also be dragged down to close: by its handle or heading, or by its contents once they are at the top.
-(() => {
-  const sheet = $("filters"), body = $("filtersBody");
+// A bottom sheet can also be dragged down to close: by its handle or heading, or by its contents once they are at the top.
+// `scroller` is the part that scrolls; `active` says whether it is a bottom sheet just now.
+function dragToClose(sheet, scroller, active, close) {
   let start = null;  // {x, y, t, dragging} from touchstart
   const end = (e) => {
     if (!start) return;
     const { y, t, dragging } = start, dy = e.changedTouches[0].clientY - y;
     start = null;
     if (!dragging) return;
-    sheet.style.transition = ""; sheet.style.transform = "";  // the stylesheet takes it from where the finger left it
-    if (e.type === "touchend" && (dy > 100 || (dy > 30 && dy / (e.timeStamp - t) > 0.5))) setFiltersOpen(false);  // far, or a flick
+    sheet.style.transition = "";
+    if (e.type === "touchend" && (dy > 100 || (dy > 30 && dy / (e.timeStamp - t) > 0.5))) close();  // far, or a flick
+    else sheet.style.transform = "";  // back up from where the finger left it
   };
   sheet.addEventListener("touchstart", (e) => {
     const p = e.touches[0];
-    start = !wideScreen.matches && e.touches.length === 1 && (!body.contains(e.target) || body.scrollTop <= 0)
-      && !e.target.closest("button") ? { x: p.clientX, y: p.clientY, t: e.timeStamp, dragging: false } : null;
+    start = active() && e.touches.length === 1 && (!scroller.contains(e.target) || scroller.scrollTop <= 0)
+      && !e.target.closest("input:not([type=checkbox]):not([type=radio]), textarea, select") ? { x: p.clientX, y: p.clientY, t: e.timeStamp, dragging: false } : null;
   }, { passive: true });
   sheet.addEventListener("touchmove", (e) => {
     if (!start) return;
@@ -2205,7 +2210,24 @@ $("scrim").addEventListener("click", () => setFiltersOpen(false));
   }, { passive: false });
   sheet.addEventListener("touchend", end);
   sheet.addEventListener("touchcancel", end);
-})();
+}
+dragToClose($("filters"), $("filtersBody"), () => !wideScreen.matches, () => { $("filters").style.transform = ""; setFiltersOpen(false); });
+
+// The film's page on phones is a card that slides up; closing it by hand slides it down first.
+const phoneSheet = matchMedia("(max-width: 560px)"), stillPlease = matchMedia("(prefers-reduced-motion: reduce)");
+function closeFilm() {
+  const dlg = $("film"), at = location.hash;
+  const done = () => {
+    dlg.classList.remove("closing"); dlg.style.transform = "";
+    if (dlg.open && location.hash === at) dlg.close();  // not if another page was asked for meanwhile
+  };
+  if (!phoneSheet.matches || stillPlease.matches) { done(); return; }
+  dlg.classList.add("closing"); dlg.style.transform = "translateY(100%)";
+  setTimeout(done, 220);
+}
+dragToClose($("film"), $("film"), () => phoneSheet.matches, closeFilm);
+$("film").addEventListener("cancel", (e) => { e.preventDefault(); closeFilm(); });  // Escape, Android's back gesture
+$("film").addEventListener("submit", (e) => { if (e.target.method === "dialog") { e.preventDefault(); closeFilm(); } });  // × and Close
 $("filtersShow").addEventListener("click", () => { setFiltersOpen(false); window.scrollTo({ top: 0 }); });
 
 // Search: always a field in the bar. Escape or the × button clears it.

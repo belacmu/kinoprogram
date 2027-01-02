@@ -471,6 +471,9 @@ Design and reasoning: [docs/stable-ids.md](docs/stable-ids.md).
 
 ## Showings and "I'm going"
 
+On phones the film sheet is a card: it slides up, and is closed by dragging it down (from its top, or from anywhere once scrolled to
+the top), by its backdrop or by its Close button; a handle stands in for the ×. Going to a showing and back slides sideways.
+
 Clicking a showing no longer jumps to the ticket site. It opens that showing's own page inside the film sheet.
 This is the agreed design, and it is built: the pages, the Going card (I'm going, Seats, Invite), plans saved to the
 account (`plans`, see `supabase/schema.sql`: run it once in Supabase), friends' plans on showing pages and in the Feed's Coming up,

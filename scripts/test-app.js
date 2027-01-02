@@ -383,6 +383,7 @@ async function site() {
     }));
     await inView.click();
     await page.waitForSelector("#film[open]");
+    await page.waitForTimeout(450);  // the card slides up
     const opened = await page.evaluate(() => ({ pinnedAt, height: parseInt(document.body.style.top) && document.body.scrollHeight }));
     const kb = async (height) => {
       await page.evaluate((h) => { __vv.height = h; __vv.dispatchEvent(new Event("resize")); }, height);
@@ -404,7 +405,7 @@ async function site() {
     check(typing.bottom === 844, `typing (keyboard up): the sheet isn't moved; iOS scrolls to the box itself (${JSON.stringify(typing)})`);
     await kb(844);
     await page.keyboard.press("Escape");
-    await page.waitForTimeout(200);
+    await page.waitForTimeout(450);  // the card slides down, then closes
     const after = await page.evaluate(() => ({ pinned: document.body.style.position, y: window.scrollY }));
     // (The detail after "was": this has failed now and then in CI only, and says whether the page was short or moved.)
     const detail = await page.evaluate(() => ({ height: document.documentElement.scrollHeight, cards: document.querySelectorAll("#grid .card").length }));
